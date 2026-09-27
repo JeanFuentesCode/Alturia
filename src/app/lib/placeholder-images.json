@@ -1,11 +1,10 @@
-
 {
   "hero": {
-    "url": "https://picsum.photos/seed/onyx-hero/1200/800",
-    "width": 1200,
-    "height": 800,
-    "alt": "Onyx Studio Creative Space",
-    "data-ai-hint": "modern studio workspace"
+    "url": "https://picsum.photos/seed/onyx-isometric/800/600",
+    "width": 800,
+    "height": 600,
+    "alt": "Onyx Studio Development Illustration",
+    "data-ai-hint": "isometric software development"
   },
   "project1": {
     "url": "https://picsum.photos/seed/project1/600/400",
@@ -20,12 +19,5 @@
     "height": 400,
     "alt": "Branding Strategy",
     "data-ai-hint": "abstract branding"
-  },
-  "project3": {
-    "url": "https://picsum.photos/seed/project3/600/400",
-    "width": 600,
-    "height": 400,
-    "alt": "Web Development",
-    "data-ai-hint": "code screen"
   }
 }
