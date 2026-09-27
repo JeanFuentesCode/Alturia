@@ -24,8 +24,8 @@ export default function HomePage() {
             <Image 
               src={logo} 
               alt="Onyx Studio Logo" 
-              width={220} 
-              height={60} 
+              width={130} 
+              height={35} 
               className="h-auto w-auto object-contain"
               priority
             />
