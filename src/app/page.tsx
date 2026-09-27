@@ -1,7 +1,7 @@
-
 'use client';
 
 import { useState, useEffect } from 'react';
+import Image from 'next/image';
 
 export default function HomePage() {
   const [isMounted, setIsMounted] = useState(false);
@@ -15,20 +15,25 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      {/* Header Estático - Se queda arriba y desaparece al bajar */}
       <header className="w-full py-7 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           
-          {/* Espaciador para mantener equilibrio sin logo */}
-          <div className="w-10 h-10 invisible" />
+          <div className="flex items-center">
+            <Image 
+              src="/src/assets/logo.webp" 
+              alt="Onyx Studio Logo" 
+              width={160} 
+              height={45} 
+              className="h-auto w-auto object-contain"
+              priority
+            />
+          </div>
 
           <nav className="hidden lg:flex items-center space-x-8 text-sm font-medium">
             <a className="gradient-slate-text font-semibold transition-colors duration-200" href="#">Inicio</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
-            <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#how-it-works">Mentores</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#contact-section">Precios</a>
-            <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#">Blog</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
           </nav>
 
@@ -41,8 +46,7 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* Hero Section con textos actualizados y posición elevada */}
-      <section className="flex-grow flex items-center pt-2 pb-16 md:pb-24 lg:pb-28 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
+      <section className="flex-grow flex items-center min-h-[calc(100vh-110px)] pt-2 pb-16 md:pb-24 lg:pb-28 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         <div className="max-w-7xl mx-auto w-full z-10">
           <div className="max-w-3xl flex flex-col items-start text-left space-y-8">
@@ -82,7 +86,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Beneficios */}
       <section className="py-20 px-6 md:px-12 lg:px-16 relative bg-[#090c10] border-t border-slate-900/60" id="benefits">
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center max-w-2xl mx-auto mb-16">
@@ -140,7 +143,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Formulario y Footer */}
       <section className="py-16 md:py-24 px-6 md:px-12 lg:px-16 bg-[#06080b] relative" id="contact-section">
         <div className="max-w-7xl mx-auto rounded-3xl bg-[#0f131a] border border-slate-800/80 p-8 sm:p-12 lg:p-16 shadow-2xl relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 relative z-10">
