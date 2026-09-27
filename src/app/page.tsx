@@ -56,12 +56,12 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* Contenido principal (Hero) */}
-      <section className="flex-grow flex flex-col justify-between h-[calc(100vh-100px)] pt-12 pb-6 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
+      {/* Contenido principal (Hero) con alturas optimizadas */}
+      <section className="flex-grow flex flex-col justify-between h-[calc(100vh-180px)] pt-2 pb-6 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
         <div className="max-w-7xl mx-auto w-full z-10 flex-grow flex flex-col justify-between">
-          <div className="max-w-3xl flex flex-col items-start text-left space-y-6 pt-16">
+          <div className="max-w-3xl flex flex-col items-start text-left space-y-5 pt-2">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] text-left">
               Automatiza tu negocio <br />
               <span className="gradient-slate-text font-display">con software a medida</span>, trabaja sin tareas manuales
@@ -70,7 +70,7 @@ export default function HomePage() {
               Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
             </p>
             
-            <div className="pt-2">
+            <div className="pt-1">
               <a className="group relative inline-flex items-center gap-3 px-6 py-3 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-400 transition-all duration-300 shadow-lg shadow-sky-950/40 overflow-hidden" href="#benefits">
                 <span className="relative z-10 text-white text-sm sm:text-base font-bold">Explorar Soluciones</span>
                 <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-sky-400 relative z-10 transition-transform duration-300 group-hover:translate-x-1">
@@ -81,7 +81,8 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-6 mt-auto pb-4">
+          {/* Números fijos al final de la pantalla inicial */}
+          <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-6 mt-auto pb-2">
             <div className="text-left">
               <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
               <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Sistemas desplegados</p>
