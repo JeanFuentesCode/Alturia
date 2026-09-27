@@ -8,11 +8,10 @@ import logoImg from '@/assets/logo.webp';
 export default function HomePage() {
   return (
     <div className="min-h-screen bg-[#030304] text-white">
-      {/* Navegación */}
-      <nav className="sticky top-0 w-full z-50 bg-[#030304]/80 backdrop-blur-md border-b border-white/5">
+      <nav className="sticky top-0 w-full z-50 bg-[#030304]/80 backdrop-blur-md">
         <div className="container mx-auto px-6 py-2 flex items-center justify-between">
           <Link href="/" className="flex items-center">
-            <div className="relative w-32 h-20 flex items-center justify-start overflow-hidden">
+            <div className="relative w-32 h-20 flex items-center justify-start">
               <Image 
                 src={logoImg} 
                 alt="Onyx Design Logo" 
@@ -39,7 +38,6 @@ export default function HomePage() {
       </nav>
 
       <main>
-        {/* Hero Section */}
         <section className="relative pt-24 pb-20 lg:pt-36 lg:pb-32 overflow-hidden">
           <div className="container mx-auto px-6">
             <div className="max-w-4xl space-y-6">
@@ -66,7 +64,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Sección de Servicios */}
         <section id="servicios" className="py-24 border-t border-white/5 bg-[#060608]">
           <div className="container mx-auto px-6">
             <div className="max-w-xl mb-16">
@@ -108,7 +105,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Portafolio */}
         <section id="proyectos" className="py-24 bg-[#030304]">
           <div className="container mx-auto px-6">
             <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-4">
@@ -158,7 +154,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Sección de Contacto */}
         <section id="contacto" className="py-32 border-t border-white/5 bg-[#060608]">
           <div className="container mx-auto px-6 max-w-4xl text-center space-y-8">
             <h2 className="text-4xl sm:text-6xl font-bold tracking-tighter">Hablemos de tu próximo proyecto.</h2>
@@ -174,7 +169,6 @@ export default function HomePage() {
         </section>
       </main>
 
-      {/* Footer */}
       <footer className="py-16 border-t border-white/5 bg-[#030304] text-xs text-white/40">
         <div className="container mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-8">
           <div className="flex flex-col items-center sm:items-start gap-2">
