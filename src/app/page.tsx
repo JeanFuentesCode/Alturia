@@ -7,7 +7,7 @@ import logoImg from '@/assets/logo.webp';
 export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black">
-      {/* Header: Relative para que no persiga el scroll */}
+      {/* Header: Relative para que se quede arriba al bajar */}
       <header className="w-full py-3 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           
@@ -49,7 +49,7 @@ export default function HomePage() {
           <div className="max-w-3xl flex flex-col items-start text-left space-y-8">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.15] text-left">
               Automatiza tu negocio <br />
-              <span className="gradient-slate-text font-semibold">con software a medida</span>
+              <span className="gradient-slate-text font-semibold">con software a medida</span> y deja de perder tiempo en tareas manuales
             </h1>
             <p className="text-gray-300 text-base sm:text-lg font-normal max-w-2xl leading-relaxed text-left">
               Onyx Studio crea sistemas para pedidos, citas, inventario y más. Menos tareas manuales, más resultados.
@@ -263,7 +263,6 @@ export default function HomePage() {
               </div>
 
               <div className="w-full flex justify-center lg:justify-start items-center pt-4">
-                {/* Ilustración técnica adaptada */}
                 <svg className="w-full max-w-sm h-auto opacity-95 drop-shadow-xl" fill="none" viewBox="0 0 460 380" xmlns="http://www.w3.org/2000/svg">
                   <defs>
                     <linearGradient id="laptopGrad" x1="0%" x2="100%" y1="0%" y2="100%">
