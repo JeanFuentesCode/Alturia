@@ -20,12 +20,12 @@ export default function HomePage() {
       <header className="w-full pt-4 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto grid grid-cols-3 items-center">
           
-          {/* Contenedor del Logo con Resplandor de Alta Intensidad y Posicionado a la Derecha */}
+          {/* Contenedor del Logo con Resplandor de Alta Intensidad Corregido */}
           <div className="flex items-center justify-start relative select-none pointer-events-none">
-            {/* Capa de resplandor externo amplio desplazada a la derecha */}
-            <div className="absolute left-24 -top-12 w-[450px] h-64 bg-sky-500/40 blur-[70px] rounded-full mix-blend-screen opacity-100 z-0"></div>
-            {/* Capa de resplandor interno intenso desplazada a la derecha */}
-            <div className="absolute left-32 -top-4 w-[350px] h-40 bg-cyan-400/50 blur-[30px] rounded-full mix-blend-screen opacity-95 z-0"></div>
+            {/* Capa de resplandor externo amplio desplazada más a la derecha y centrada */}
+            <div className="absolute left-40 -top-16 w-[600px] h-80 bg-sky-500/45 blur-[90px] rounded-full mix-blend-screen opacity-100 z-0"></div>
+            {/* Capa de resplandor interno intenso desplazada más a la derecha y centrada */}
+            <div className="absolute left-48 -top-8 w-[450px] h-56 bg-cyan-400/55 blur-[45px] rounded-full mix-blend-screen opacity-95 z-0"></div>
             
             {/* Logo masivo */}
             <div className="relative z-10 block h-[160px] w-[580px]">
@@ -34,14 +34,14 @@ export default function HomePage() {
                 alt="Onyx Studio Logo" 
                 width={580} 
                 height={160} 
-                className="h-full w-full object-contain filter drop-shadow-[0_0_35px_rgba(56,189,248,0.7)]"
+                className="h-full w-full object-contain filter drop-shadow-[0_0_40px_rgba(56,189,248,0.75)]"
                 priority
               />
             </div>
           </div>
 
-          {/* Menú de Navegación Centrado estilo Referencia */}
-          <nav className="flex items-center justify-center space-x-7 text-[15px] font-medium tracking-normal text-slate-300 bg-transparent -mt-8">
+          {/* Menú de Navegación Centrado */}
+          <nav className="flex items-center justify-center space-x-8 text-[15px] font-medium tracking-wide text-slate-300 bg-transparent -mt-8">
             <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
             <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
             <a className="hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
@@ -49,12 +49,12 @@ export default function HomePage() {
             <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
           </nav>
 
-          {/* Botones de Acción Alineados y Elevados */}
+          {/* Botones de Acción */}
           <div className="flex items-center justify-end space-x-6 justify-self-end -mt-8 z-10">
             <a className="text-[15px] font-medium text-slate-200 hover:text-white transition-colors tracking-normal" href="#">
               Registrarse
             </a>
-            <a className="gradient-slate-button text-slate-950 font-bold text-[15px] px-7 py-3 rounded-2xl transition-all duration-300 hover:opacity-95 shadow-lg shadow-sky-500/20 tracking-normal block" href="#">
+            <a className="gradient-slate-button text-slate-950 font-bold text-[15px] px-8 py-3 rounded-2xl transition-all duration-300 hover:opacity-95 shadow-lg shadow-sky-500/20 tracking-normal block" href="#">
               Iniciar Sesión
             </a>
           </div>
@@ -66,7 +66,6 @@ export default function HomePage() {
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
         <div className="max-w-7xl mx-auto w-full z-10 flex-grow flex flex-col justify-between">
-          {/* Texto principal con separación del logo */}
           <div className="max-w-3xl flex flex-col items-start text-left space-y-6 pt-16">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] text-left">
               Automatiza tu negocio <br />
@@ -87,7 +86,6 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Números tocando firmemente el final de la primera pantalla */}
           <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-6 mt-auto pb-4">
             <div className="text-left">
               <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
