@@ -16,10 +16,10 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      <header className="w-full pt-2 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+      <header className="w-full pt-1 pb-1 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex flex-col lg:grid lg:grid-cols-3 lg:items-center gap-4">
           
-          <div className="flex items-center justify-center lg:justify-start -ml-2 -mt-1">
+          <div className="flex items-center justify-center lg:justify-start -ml-2">
             <Image 
               src={logo} 
               alt="Onyx Studio Logo" 
@@ -30,29 +30,29 @@ export default function HomePage() {
             />
           </div>
 
-          <nav className="flex items-center justify-center space-x-8 text-lg font-bold tracking-tight lg:justify-self-center">
-            <a className="gradient-slate-text transition-colors duration-200" href="#">Inicio</a>
-            <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
-            <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
-            <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#contact-section">Precios</a>
-            <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
+          <nav className="flex items-center justify-center space-x-10 text-[15px] font-medium tracking-wide lg:justify-self-center">
+            <a className="text-[#38bdf8] transition-colors duration-200" href="#">Inicio</a>
+            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
+            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
+            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#contact-section">Precios</a>
+            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
           </nav>
 
-          <div className="flex items-center justify-center lg:justify-end space-x-6 lg:justify-self-end">
-            <a className="text-base font-bold text-white hover:text-gray-200 transition-colors tracking-tight" href="#">
+          <div className="flex items-center justify-center lg:justify-end space-x-8 lg:justify-self-end">
+            <a className="text-[15px] font-medium text-slate-300 hover:text-white transition-colors tracking-tight" href="#">
               Registrarse
             </a>
-            <a className="gradient-slate-button text-slate-950 font-bold text-base px-6 py-2.5 rounded-xl transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/20 tracking-tight block" href="#">
+            <a className="gradient-slate-button text-slate-950 font-bold text-[15px] px-7 py-2.5 rounded-xl transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/20 tracking-tight block" href="#">
               Iniciar Sesión
             </a>
           </div>
         </div>
       </header>
 
-      <section className="flex-grow flex items-center min-h-[calc(100vh-60px)] pt-0 pb-8 px-6 md:px-12 lg:px-16 relative -mt-16" data-purpose="hero-content">
+      <section className="flex-grow flex items-center min-h-[calc(100vh-60px)] pt-0 pb-8 px-6 md:px-12 lg:px-16 relative -mt-32" data-purpose="hero-content">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
-        <div className="max-w-7xl mx-auto w-full z-10 -mt-8">
+        <div className="max-w-7xl mx-auto w-full z-10">
           <div className="max-w-3xl flex flex-col items-start text-left space-y-6">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] text-left">
               Automatiza tu negocio <br />
