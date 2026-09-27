@@ -7,11 +7,11 @@ import logoImg from '@/assets/logo.webp';
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white">
-      {/* NAVEGACIÓN PRINCIPAL */}
-      <header className="w-full border-b border-white/5 py-5 px-6 md:px-12 lg:px-16 sticky top-0 z-50 bg-[#080a0d]/90 backdrop-blur-md">
+    <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black">
+      {/* NAVEGACIÓN PRINCIPAL SIN LÍNEA DIVISORIA */}
+      <header className="w-full py-5 px-6 md:px-12 lg:px-16 sticky top-0 z-50 bg-[#080a0d]/90 backdrop-blur-md">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
-          {/* Logo Oficial sin texto adicional */}
+          {/* Logo Oficial */}
           <Link className="flex items-center gap-2.5 group" href="/">
             <Image 
               src={logoImg} 
@@ -44,8 +44,8 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* HERO SECTION */}
-      <section className="flex-grow flex items-center py-16 md:py-24 lg:py-28 px-6 md:px-12 lg:px-16 relative">
+      {/* HERO SECTION CON TEXTO MÁS ARRIBA */}
+      <section className="flex-grow flex items-center pt-6 pb-16 md:pt-10 md:pb-24 lg:pt-12 lg:pb-28 px-6 md:px-12 lg:px-16 relative">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         <div className="max-w-7xl mx-auto w-full z-10">
           <div className="max-w-3xl flex flex-col items-start text-left space-y-8">
@@ -55,7 +55,7 @@ export default function HomePage() {
               con Garantía de Empleo
             </h1>
             <p className="text-gray-300 text-base sm:text-lg font-normal max-w-2xl leading-relaxed text-left">
-              Impulsa tus habilidades y despega tu carrera tecnológica con nuestro programa de alto rendimiento liderado por expertos de la industria.
+              Impulsa tus habilidades y despega tu career tecnológica con nuestro programa de alto rendimiento liderado por expertos de la industria.
             </p>
             <div className="pt-2">
               <Link className="inline-flex items-center justify-between pl-7 pr-2 py-2 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-500 transition-all duration-300 group shadow-lg shadow-sky-950/40" href="#benefits">
@@ -106,7 +106,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-24">
             <div className="glass-card rounded-2xl p-7 flex flex-col justify-between hover:-translate-y-1">
               <div>
-                <h3 class="text-xl font-bold text-white mb-4 leading-snug">
+                <h3 className="text-xl font-bold text-white mb-4 leading-snug">
                   Garantía de Empleo o<br />Devolución de Dinero
                 </h3>
                 <p className="text-slate-400 text-sm leading-relaxed">
@@ -121,7 +121,7 @@ export default function HomePage() {
 
             <div className="glass-card rounded-2xl p-7 flex flex-col justify-between hover:-translate-y-1">
               <div>
-                <h3 class="text-xl font-bold text-white mb-4 leading-snug">
+                <h3 className="text-xl font-bold text-white mb-4 leading-snug">
                   Opciones de Pago<br />Flexibles
                 </h3>
                 <p className="text-slate-400 text-sm leading-relaxed">
@@ -136,7 +136,7 @@ export default function HomePage() {
 
             <div className="glass-card rounded-2xl p-7 flex flex-col justify-between hover:-translate-y-1">
               <div>
-                <h3 class="text-xl font-bold text-white mb-4 leading-snug">
+                <h3 className="text-xl font-bold text-white mb-4 leading-snug">
                   Formación Técnica de<br />Alto Rendimiento
                 </h3>
                 <p className="text-slate-400 text-sm leading-relaxed">
@@ -151,7 +151,7 @@ export default function HomePage() {
 
             <div className="glass-card rounded-2xl p-7 flex flex-col justify-between hover:-translate-y-1">
               <div>
-                <h3 class="text-xl font-bold text-white mb-4 leading-snug">
+                <h3 className="text-xl font-bold text-white mb-4 leading-snug">
                   Acceso Exclusivo a<br />Eventos y Red
                 </h3>
                 <p className="text-slate-400 text-sm leading-relaxed">
@@ -188,7 +188,7 @@ export default function HomePage() {
             <div className="lg:col-span-6 flex flex-col justify-center space-y-6 lg:pl-6">
               <p className="text-sky-400 font-semibold text-sm tracking-wider uppercase">¿Cómo Funciona?</p>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white leading-[1.15]">
-                Tu camino hacia una career tecnológica <br />empieza aquí
+                Tu camino hacia una carrera tecnológica <br />empieza aquí
               </h2>
               <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
                 Sigue nuestra metodología de aprendizaje estructurada desde la selección de tu ruta hasta conseguir el empleo de tus sueños con acompañamiento experto y proyectos reales.
@@ -308,20 +308,8 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Lado Derecho: Logo Oficial Corporativo & Formulario */}
-            <div className="lg:col-span-6 flex flex-col justify-between">
-              <div className="flex justify-end mb-6">
-                <Link href="/">
-                  <Image 
-                    src={logoImg} 
-                    alt="Onyx Logo" 
-                    width={120} 
-                    height={120} 
-                    className="object-contain"
-                  />
-                </Link>
-              </div>
-
+            {/* Lado Derecho: Formulario */}
+            <div className="lg:col-span-6 flex flex-col justify-end">
               <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-6">
                 ¡Comienza Tu Formación Hoy Mismo!
               </h3>
@@ -339,7 +327,7 @@ export default function HomePage() {
                 
                 <div className="relative">
                   <select className="w-full bg-[#161a22] border border-slate-700/80 rounded-xl px-5 py-3.5 text-sm text-slate-300 appearance-none focus:outline-none focus:border-sky-400 focus:ring-1 focus:ring-sky-400 transition-colors pr-10">
-                    <option className="bg-[#161a22] text-slate-400" disabled selected value="">Selecciona tu programa</option>
+                    <option className="bg-[#161a22] text-slate-400" disabled defaultValue="">Selecciona tu programa</option>
                     <option className="bg-[#161a22] text-white" value="fullstack">Desarrollo Web Full Stack</option>
                     <option className="bg-[#161a22] text-white" value="frontend">Frontend con React &amp; Next.js</option>
                     <option className="bg-[#161a22] text-white" value="backend">Backend &amp; Arquitectura Cloud</option>
@@ -352,7 +340,7 @@ export default function HomePage() {
 
                 <div className="relative">
                   <select className="w-full bg-[#161a22] border border-slate-700/80 rounded-xl px-5 py-3.5 text-sm text-slate-300 appearance-none focus:outline-none focus:border-sky-400 focus:ring-1 focus:ring-sky-400 transition-colors pr-10">
-                    <option className="bg-[#161a22] text-slate-400" disabled selected value="">Modalidad o Ubicación</option>
+                    <option className="bg-[#161a22] text-slate-400" disabled defaultValue="">Modalidad o Ubicación</option>
                     <option className="bg-[#161a22] text-white" value="remote">100% Online / Remoto en Vivo</option>
                     <option className="bg-[#161a22] text-white" value="madrid">Campus Madrid</option>
                     <option className="bg-[#161a22] text-white" value="barcelona">Hub Barcelona</option>
