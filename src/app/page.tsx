@@ -8,7 +8,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black">
       {/* Header: Relative para que se quede arriba al bajar */}
-      <header className="w-full py-3 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+      <header className="w-full py-5 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           
           <Link className="flex items-center group shrink-0" href="/">
@@ -49,10 +49,10 @@ export default function HomePage() {
           <div className="max-w-3xl flex flex-col items-start text-left space-y-8">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.15] text-left">
               Automatiza tu negocio <br />
-              <span className="gradient-slate-text font-semibold">con software a medida</span> y deja de perder tiempo en tareas manuales
+              <span className="gradient-slate-text font-semibold">con software a medida</span>, trabaja sin tareas manuales
             </h1>
             <p className="text-gray-300 text-base sm:text-lg font-normal max-w-2xl leading-relaxed text-left">
-              Onyx Studio crea sistemas para pedidos, citas, inventario y más. Menos tareas manuales, más resultados.
+              Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
             </p>
             <div className="pt-2">
               <Link className="inline-flex items-center justify-between pl-7 pr-2 py-2 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-500 transition-all duration-300 group shadow-lg shadow-sky-950/40" href="#benefits">
