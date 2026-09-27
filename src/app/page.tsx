@@ -29,13 +29,13 @@ export default function HomePage() {
                 alt="Onyx Studio Logo" 
                 width={360} 
                 height={110} 
-                className="h-full w-full object-contain object-left"
+                className="h-full w-full object-contain object-left scale-110"
                 priority
               />
             </div>
 
             {/* Columna Central: Menú Centrado Absoluto */}
-            <nav className="hidden lg:flex items-center justify-center space-x-10 text-base font-semibold text-slate-300 bg-transparent flex-grow">
+            <nav className="hidden lg:flex items-center justify-center space-x-10 text-[13px] font-bold text-slate-300 bg-transparent flex-grow uppercase tracking-widest">
               <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
               <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
               <a className="hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
@@ -45,10 +45,10 @@ export default function HomePage() {
 
             {/* Columna Derecha: Accesos */}
             <div className="flex items-center justify-end space-x-8 flex-shrink-0">
-              <a className="text-base font-semibold text-slate-200 hover:text-white transition-colors" href="#">
+              <a className="text-[13px] font-bold text-slate-200 hover:text-white transition-colors uppercase tracking-widest" href="#">
                 Registrarse
               </a>
-              <a className="gradient-slate-button text-slate-950 font-bold text-base px-8 py-3.5 rounded-full transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/10 block" href="#">
+              <a className="gradient-slate-button text-slate-950 font-bold text-[13px] px-8 py-3.5 rounded-full transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/10 block uppercase tracking-widest" href="#">
                 Iniciar Sesión
               </a>
             </div>
@@ -59,7 +59,7 @@ export default function HomePage() {
           <div className="max-w-7xl mx-auto w-full flex-grow flex flex-col justify-between">
             
             <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-4">
-              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tighter text-white leading-[1.1] text-left font-sans">
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter text-white leading-[1.1] text-left font-sans">
                 Automatiza tu negocio <br />
                 <span className="gradient-slate-text">con software a medida</span>,<br />
                 trabaja sin tareas manuales
@@ -69,18 +69,18 @@ export default function HomePage() {
               </p>
               
               <div className="pt-4">
-                <a className="inline-flex items-center justify-start pl-8 rounded-full border border-slate-800/80 bg-[#080a0d] hover:border-sky-400 transition-all duration-500 group min-w-[310px] shadow-2xl relative overflow-hidden h-14" href="#benefits">
+                <a className="inline-flex items-center justify-start pl-8 rounded-full border border-slate-800/80 bg-[#080a0d] hover:border-sky-400 transition-colors duration-300 group min-w-[310px] shadow-2xl relative overflow-hidden h-14" href="#benefits">
                   
-                  {/* Círculo azul uniforme que se expande deslizando hacia la izquierda al hacer hover */}
-                  <div className="absolute right-0 top-0 w-14 h-14 rounded-full bg-sky-400 transition-all duration-500 ease-out group-hover:w-full z-0" />
+                  {/* Fondo azul que inunda el botón - Optimizado con transform */}
+                  <div className="absolute inset-y-0 right-0 w-full bg-sky-400 transition-transform duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] translate-x-[calc(100%-3.5rem)] group-hover:translate-x-0 z-0 will-change-transform" />
                   
-                  {/* Texto que desaparece con transicion y desvanecimiento al hacer hover */}
-                  <span className="relative z-10 text-white group-hover:opacity-0 group-hover:-translate-x-4 transition-all duration-500 text-sm font-semibold tracking-wide select-none">
+                  {/* Texto que desaparece */}
+                  <span className="relative z-10 text-white group-hover:opacity-0 group-hover:-translate-x-6 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] text-sm font-semibold tracking-wide select-none will-change-[opacity,transform]">
                     Explorar Soluciones
                   </span>
                   
-                  {/* Contenedor de la flecha que se desplaza exactamente hacia el centro del botón */}
-                  <div className="absolute right-0 top-0 w-14 h-14 flex items-center justify-center text-slate-950 transition-all duration-500 ease-out group-hover:right-[calc(50%-1.75rem)] z-10">
+                  {/* Flecha animada al centro */}
+                  <div className="absolute right-0 top-0 w-14 h-14 flex items-center justify-center text-slate-950 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] group-hover:right-[calc(50%-1.75rem)] z-10 will-change-[right]">
                     <svg fill="none" height="20" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} viewBox="0 0 24 24" width="20">
                       <line x1="5" x2="19" y1="12" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
@@ -91,7 +91,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-8 pb-10 mt-auto">
+            <div className="w-full max-w-7xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-8 pb-10 mt-auto">
               <div className="text-left">
                 <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter font-sans">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
                 <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-widest">Sistemas desplegados</p>
