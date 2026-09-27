@@ -16,44 +16,53 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      <header className="w-full pt-2 pb-1 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
-        <div className="max-w-7xl mx-auto flex flex-col lg:grid lg:grid-cols-3 lg:items-center gap-2">
+      <header className="w-full pt-4 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+        <div className="max-w-7xl mx-auto grid grid-cols-3 items-center">
           
-          <div className="flex items-center justify-center lg:justify-start -ml-2">
+          {/* Contenedor del Logo con Resplandor de Alta Intensidad */}
+          <div className="flex items-center justify-start -ml-2 relative">
+            {/* Capa de resplandor externo amplio */}
+            <div className="absolute -left-8 -top-12 w-64 h-64 bg-sky-500/40 blur-[60px] rounded-full pointer-events-none mix-blend-screen opacity-100 z-0"></div>
+            {/* Capa de resplandor interno intenso */}
+            <div className="absolute -left-2 -top-4 w-40 h-40 bg-cyan-400/50 blur-[30px] rounded-full pointer-events-none mix-blend-screen opacity-90 z-0"></div>
+            
             <Image 
               src={logo} 
               alt="Onyx Studio Logo" 
-              width={480} 
-              height={132} 
-              className="h-[150px] w-auto object-contain block"
+              width={210} 
+              height={58} 
+              className="h-[46px] w-auto object-contain block relative z-10 filter drop-shadow-[0_0_20px_rgba(56,189,248,0.6)]"
               priority
             />
           </div>
 
-          <nav className="flex items-center justify-center space-x-8 text-[14px] font-medium tracking-tight lg:justify-self-center">
+          {/* Menú de Navegación Centrado */}
+          <nav className="flex items-center justify-center space-x-8 text-[13px] font-medium tracking-[0.05em] uppercase text-slate-400">
             <a className="text-[#38bdf8] transition-colors duration-200" href="#">Inicio</a>
-            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
-            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
-            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#contact-section">Precios</a>
-            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
+            <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
+            <a className="hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
+            <a className="hover:text-white transition-colors duration-200" href="#contact-section">Precios</a>
+            <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
           </nav>
 
-          <div className="flex items-center justify-center lg:justify-end space-x-6 lg:justify-self-end">
-            <a className="text-[14px] font-medium text-slate-300 hover:text-white transition-colors tracking-tight" href="#">
+          {/* Botones de Acción Elevados */}
+          <div className="flex items-center justify-end space-x-6 justify-self-end -mt-1">
+            <a className="text-[13px] font-medium text-slate-300 hover:text-white transition-colors tracking-tight uppercase" href="#">
               Registrarse
             </a>
-            <a className="gradient-slate-button text-slate-950 font-bold text-[14px] px-6 py-2 rounded-xl transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/20 tracking-tight block" href="#">
+            <a className="gradient-slate-button text-slate-950 font-bold text-[13px] px-5 py-2 rounded-xl transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/10 tracking-tight block uppercase" href="#">
               Iniciar Sesión
             </a>
           </div>
         </div>
       </header>
 
-      <section className="flex-grow flex flex-col justify-between h-[calc(100vh-160px)] pt-14 pb-4 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
+      <section className="flex-grow flex flex-col justify-between h-[calc(100vh-100px)] pt-24 pb-6 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
         <div className="max-w-7xl mx-auto w-full z-10 flex-grow flex flex-col justify-between">
-          <div className="max-w-3xl flex flex-col items-start text-left space-y-5 pt-8">
+          {/* Texto con separación armónica del encabezado */}
+          <div className="max-w-3xl flex flex-col items-start text-left space-y-6 pt-10">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] text-left">
               Automatiza tu negocio <br />
               <span className="gradient-slate-text font-display">con software a medida</span>, trabaja sin tareas manuales
@@ -62,7 +71,7 @@ export default function HomePage() {
               Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
             </p>
             
-            <div className="pt-1">
+            <div className="pt-2">
               <a className="group relative inline-flex items-center gap-3 px-6 py-3 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-400 transition-all duration-300 shadow-lg shadow-sky-950/40 overflow-hidden" href="#benefits">
                 <span className="relative z-10 text-white text-sm sm:text-base font-bold">Explorar Soluciones</span>
                 <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-sky-400 relative z-10 transition-transform duration-300 group-hover:translate-x-1">
@@ -73,7 +82,8 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-4 mt-auto pb-2">
+          {/* Números tocando firmemente el final de la primera pantalla */}
+          <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-6 mt-auto pb-4">
             <div className="text-left">
               <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
               <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Sistemas desplegados</p>
@@ -102,7 +112,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { title: "Garantía de Resultados", desc: "Optimizamos tus flujos de trabajo con software que realmente funciona, o ajustamos hasta lograrlo." },
-              { title: "Pagos Flexibles", desc: "Modelos de inversión adaptados al tamaño de tu negocio y retorno de inversión claro." },
+              { title: "Pagos Flexibles", desc: "Modelos de inversión adaptados al tamaño de tu negocio and retorno de inversión claro." },
               { title: "Arquitectura Cloud", desc: "Sistemas escalables y seguros en la nube para que nunca te detengas por fallos técnicos." },
               { title: "Soporte Continuo", desc: "Acompañamiento técnico 24/7 tras el despliegue para asegurar que todo fluya correctamente." }
             ].map((item, i) => (
