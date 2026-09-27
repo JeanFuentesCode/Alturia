@@ -16,45 +16,45 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      {/* Header */}
-      <header className="w-full py-5 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
-        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-6">
+      <header className="w-full pt-2 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+        <div className="max-w-7xl mx-auto flex flex-col lg:grid lg:grid-cols-3 lg:items-center gap-4">
           
-          <div className="flex items-center">
+          <div className="flex items-center justify-center lg:justify-start -ml-2 -mt-1">
             <Image 
               src={logo} 
               alt="Onyx Studio Logo" 
-              width={140} 
-              height={38} 
+              width={240} 
+              height={66} 
               className="h-[140px] w-auto object-contain block"
               priority
             />
           </div>
 
-          <nav className="flex items-center space-x-8 text-sm font-medium">
-            <a className="gradient-slate-text font-semibold transition-colors duration-200" href="#">Inicio</a>
+          <nav className="flex items-center justify-center space-x-8 text-lg font-bold tracking-tight lg:justify-self-center">
+            <a className="gradient-slate-text transition-colors duration-200" href="#">Inicio</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#contact-section">Precios</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
           </nav>
 
-          <div className="flex items-center space-x-6">
-            <a className="text-sm font-semibold text-white hover:text-sky-300 transition-colors" href="#">Registrarse</a>
-            <a className="gradient-slate-button hover:opacity-95 text-slate-950 font-bold text-sm px-7 py-2.5 rounded-full transition-all duration-300 shadow-md shadow-sky-500/20" href="#">
+          <div className="flex items-center justify-center lg:justify-end space-x-6 lg:justify-self-end">
+            <a className="text-base font-bold text-white hover:text-gray-200 transition-colors tracking-tight" href="#">
+              Registrarse
+            </a>
+            <a className="gradient-slate-button text-slate-950 font-bold text-base px-6 py-2.5 rounded-xl transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/20 tracking-tight block" href="#">
               Iniciar Sesión
             </a>
           </div>
         </div>
       </header>
 
-      {/* Hero Section */}
-      <section className="flex-grow flex items-center min-h-[calc(100vh-90px)] pt-2 pb-12 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
-        <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
+      <section className="flex-grow flex items-center min-h-[calc(100vh-60px)] pt-0 pb-8 px-6 md:px-12 lg:px-16 relative -mt-16" data-purpose="hero-content">
+        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
-        <div className="max-w-7xl mx-auto w-full z-10 -mt-8 md:-mt-12">
+        <div className="max-w-7xl mx-auto w-full z-10 -mt-8">
           <div className="max-w-3xl flex flex-col items-start text-left space-y-6">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.12] text-left">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] text-left">
               Automatiza tu negocio <br />
               <span className="gradient-slate-text font-display">con software a medida</span>, trabaja sin tareas manuales
             </h1>
@@ -62,17 +62,17 @@ export default function HomePage() {
               Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
             </p>
             
-            <div className="pt-1">
-              <a className="group relative inline-flex items-center gap-3 px-6 py-3 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-400 transition-all duration-300 shadow-lg shadow-sky-950/40 overflow-hidden" href="#benefits">
-                <span className="relative z-10 text-white text-sm sm:text-base font-semibold">Explorar Soluciones</span>
-                <svg fill="none" height="16" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="16" className="text-sky-400 relative z-10 transition-transform duration-300 group-hover:translate-x-1">
+            <div className="pt-2">
+              <a className="group relative inline-flex items-center gap-3 px-7 py-3.5 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-400 transition-all duration-300 shadow-lg shadow-sky-950/40 overflow-hidden" href="#benefits">
+                <span className="relative z-10 text-white text-sm sm:text-base font-bold">Explorar Soluciones</span>
+                <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-sky-400 relative z-10 transition-transform duration-300 group-hover:translate-x-1">
                   <line x1="5" x2="19" y1="12" y2="12"></line>
                   <polyline points="12 5 19 12 12 19"></polyline>
                 </svg>
               </a>
             </div>
 
-            <div className="pt-6 w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80">
+            <div className="pt-8 w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80">
               <div className="text-left">
                 <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
                 <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Sistemas desplegados</p>
@@ -90,7 +90,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Beneficios */}
       <section className="py-20 px-6 md:px-12 lg:px-16 relative bg-[#090c10] border-t border-slate-900/60" id="benefits">
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center max-w-2xl mx-auto mb-16">
@@ -122,7 +121,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Formulario y Contacto */}
       <section className="py-16 md:py-24 px-6 md:px-12 lg:px-16 bg-[#06080b] relative" id="contact-section">
         <div className="max-w-7xl mx-auto rounded-3xl bg-[#0f131a] border border-slate-800/80 p-8 sm:p-12 lg:p-16 shadow-2xl relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 relative z-10">
