@@ -16,17 +16,17 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      {/* Header - Anclado arriba */}
-      <header className="w-full py-7 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+      {/* Header */}
+      <header className="w-full py-6 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           
           <div className="flex items-center">
             <Image 
               src={logo} 
               alt="Onyx Studio Logo" 
-              width={75} 
-              height={20} 
-              className="h-4 w-auto max-h-[18px] object-contain block"
+              width={90} 
+              height={24} 
+              className="h-5 w-auto object-contain block"
               priority
             />
           </div>
