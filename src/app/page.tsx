@@ -20,35 +20,35 @@ export default function HomePage() {
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/5 blur-[140px] pointer-events-none -z-0"></div>
 
         <header className="w-full pt-8 pb-4 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
-          <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
+          <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 items-center gap-4">
             
             {/* Columna Izquierda: Logo */}
-            <div className="flex items-center justify-start relative select-none flex-shrink-0 w-80 h-24">
+            <div className="flex items-center justify-start relative select-none w-80 h-24 overflow-visible">
               <Image 
                 src={logo} 
                 alt="Onyx Studio Logo" 
                 width={360} 
                 height={110} 
-                className="h-full w-full object-contain object-left scale-110"
+                className="h-full w-full object-contain object-left scale-125 transition-transform duration-500"
                 priority
               />
             </div>
 
-            {/* Columna Central: Menú Centrado Absoluto */}
-            <nav className="hidden lg:flex items-center justify-center space-x-10 text-[13px] font-bold text-slate-300 bg-transparent flex-grow uppercase tracking-widest">
-              <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
-              <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
-              <a className="hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
-              <a className="hover:text-white transition-colors duration-200" href="#contact-section">Precios</a>
-              <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
+            {/* Columna Central: Menú Centrado */}
+            <nav className="hidden lg:flex items-center justify-center space-x-10 text-[13px] font-bold text-slate-300 bg-transparent uppercase tracking-[0.2em]">
+              <a className="text-[#38bdf8] hover:text-white transition-colors duration-300" href="#">Inicio</a>
+              <a className="hover:text-white transition-colors duration-300" href="#benefits">Nosotros</a>
+              <a className="hover:text-white transition-colors duration-300" href="#benefits">Servicios</a>
+              <a className="hover:text-white transition-colors duration-300" href="#contact-section">Precios</a>
+              <a className="hover:text-white transition-colors duration-300" href="#contact-section">Contacto</a>
             </nav>
 
             {/* Columna Derecha: Accesos */}
-            <div className="flex items-center justify-end space-x-8 flex-shrink-0">
-              <a className="text-[13px] font-bold text-slate-200 hover:text-white transition-colors uppercase tracking-widest" href="#">
+            <div className="flex items-center justify-end space-x-8">
+              <a className="text-[13px] font-bold text-slate-200 hover:text-white transition-colors uppercase tracking-[0.2em]" href="#">
                 Registrarse
               </a>
-              <a className="gradient-slate-button text-slate-950 font-bold text-[13px] px-8 py-3.5 rounded-full transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/10 block uppercase tracking-widest" href="#">
+              <a className="gradient-slate-button text-slate-950 font-bold text-[13px] px-8 py-3.5 rounded-full transition-all duration-300 hover:scale-105 shadow-md shadow-sky-500/10 block uppercase tracking-[0.2em]" href="#">
                 Iniciar Sesión
               </a>
             </div>
@@ -58,8 +58,8 @@ export default function HomePage() {
         <section className="flex-grow flex flex-col justify-between pt-2 pb-0 px-6 md:px-12 lg:px-16 relative z-10" data-purpose="hero-content">
           <div className="max-w-7xl mx-auto w-full flex-grow flex flex-col justify-between">
             
-            <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-4">
-              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter text-white leading-[1.1] text-left font-sans">
+            <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-12">
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter text-white leading-[1.1] text-left">
                 Automatiza tu negocio <br />
                 <span className="gradient-slate-text">con software a medida</span>,<br />
                 trabaja sin tareas manuales
@@ -68,30 +68,30 @@ export default function HomePage() {
                 Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
               </p>
               
-              <div className="pt-4">
-                <a className="inline-flex items-center justify-start pl-8 rounded-full border border-slate-800/80 bg-[#080a0d] hover:border-sky-400 transition-colors duration-300 group min-w-[310px] shadow-2xl relative overflow-hidden h-14" href="#benefits">
+              <div className="pt-6">
+                <a className="inline-flex items-center justify-start pl-9 rounded-full border border-slate-800/80 bg-[#080a0d] hover:border-sky-400/50 transition-colors duration-700 group min-w-[320px] shadow-2xl relative overflow-hidden h-14" href="#benefits">
                   
-                  {/* Fondo azul que inunda el botón desde la derecha de manera fluida */}
-                  <div className="absolute inset-0 bg-sky-400 translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] z-0 will-change-transform rounded-full" />
+                  {/* Fondo azul que inunda el botón - Animación Suavizada */}
+                  <div className="absolute inset-0 bg-sky-400 translate-x-full group-hover:translate-x-0 transition-transform duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] z-0 will-change-transform rounded-full" />
                   
                   {/* Círculo uniforme azul en reposo en la derecha */}
                   <div className="absolute right-0 top-0 w-14 h-14 bg-sky-400 rounded-full z-10" />
 
-                  {/* Texto que se desvanece de forma limpia */}
-                  <span className="relative z-20 text-white group-hover:opacity-0 transition-all duration-300 ease-out text-sm font-bold tracking-wide select-none will-change-opacity">
+                  {/* Texto que se desvanece suavemente */}
+                  <span className="relative z-20 text-white group-hover:opacity-0 transition-opacity duration-500 ease-out text-[13px] font-bold tracking-[0.15em] uppercase select-none will-change-opacity">
                     Explorar Soluciones
                   </span>
                   
-                  {/* Flecha 1: En el círculo uniforme (desaparece en hover) */}
-                  <div className="absolute right-0 top-0 w-14 h-14 flex items-center justify-center text-slate-950 transition-all duration-300 ease-out opacity-100 scale-100 group-hover:opacity-0 group-hover:scale-75 z-20 will-change-[transform,opacity]">
+                  {/* Flecha 1: Desvanece y escala suavemente en el círculo */}
+                  <div className="absolute right-0 top-0 w-14 h-14 flex items-center justify-center text-slate-950 transition-all duration-500 ease-out opacity-100 scale-100 group-hover:opacity-0 group-hover:scale-75 z-20 will-change-[transform,opacity]">
                     <svg fill="none" height="20" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} viewBox="0 0 24 24" width="20">
                       <line x1="5" x2="19" y1="12" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
                     </svg>
                   </div>
 
-                  {/* Flecha 2: Aparece en el centro exacto (se desvanece hacia adentro en hover) */}
-                  <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center text-slate-950 transition-all duration-300 ease-out opacity-0 scale-75 group-hover:opacity-100 group-hover:scale-100 z-20 will-change-[transform,opacity] delay-75">
+                  {/* Flecha 2: Aparece suavemente en el centro con un ligero retraso */}
+                  <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center text-slate-950 transition-all duration-500 ease-out opacity-0 scale-75 group-hover:opacity-100 group-hover:scale-100 z-20 will-change-[transform,opacity] delay-150">
                     <svg fill="none" height="20" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} viewBox="0 0 24 24" width="20">
                       <line x1="5" x2="19" y1="12" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
@@ -104,16 +104,16 @@ export default function HomePage() {
 
             <div className="w-full max-w-7xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-8 pb-10 mt-auto">
               <div className="text-left">
-                <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter font-sans">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
-                <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-widest">Sistemas desplegados</p>
+                <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
+                <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-[0.2em]">Sistemas desplegados</p>
               </div>
               <div className="text-left">
-                <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter font-sans">99.9<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
-                <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-widest">Uptime garantizado</p>
+                <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter">99.9<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
+                <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-[0.2em]">Uptime garantizado</p>
               </div>
               <div className="text-left">
-                <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter font-sans">40<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
-                <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-widest">Ahorro operativo</p>
+                <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter">40<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
+                <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-[0.2em]">Ahorro operativo</p>
               </div>
             </div>
 
@@ -125,7 +125,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center max-w-2xl mx-auto mb-20">
             <p className="text-sky-400 font-bold text-xs md:text-sm tracking-[0.25em] uppercase">¿Por Qué Elegirnos?</p>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white mt-4 font-sans">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white mt-4">
               Beneficios de nuestro programa
             </h2>
           </div>
@@ -137,12 +137,12 @@ export default function HomePage() {
               { title: "Arquitectura Cloud", desc: "Sistemas escalables y seguros en la nube para que nunca te detengas por fallos técnicos." },
               { title: "Soporte Continuo", desc: "Acompañamiento técnico 24/7 tras el despliegue para asegurar que todo fluya correctamente." }
             ].map((item, i) => (
-              <div key={i} className="glass-card rounded-2xl p-6 flex flex-col justify-between transition-all duration-300">
+              <div key={i} className="glass-card rounded-2xl p-7 flex flex-col justify-between transition-all duration-500 hover:-translate-y-1">
                 <div>
-                  <h3 className="text-lg font-bold text-white mb-3 leading-snug font-sans">{item.title}</h3>
+                  <h3 className="text-lg font-bold text-white mb-3 leading-snug">{item.title}</h3>
                   <p className="text-slate-400 text-xs sm:text-sm leading-relaxed">{item.desc}</p>
                 </div>
-                <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-[10px] font-bold text-sky-400 uppercase tracking-widest">
+                <div className="mt-8 pt-4 border-t border-slate-800/80 flex items-center justify-between text-[10px] font-bold text-sky-400 uppercase tracking-widest">
                   <span>Saber más</span>
                   <span>→</span>
                 </div>
@@ -179,7 +179,7 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-6">
-              <h3 className="text-2xl sm:text-3xl font-bold text-white mb-8 font-sans tracking-tight">
+              <h3 className="text-2xl sm:text-3xl font-bold text-white mb-8 tracking-tight">
                 ¡Comienza Hoy!
               </h3>
               <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
