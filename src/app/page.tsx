@@ -16,7 +16,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      {/* Header */}
+      {/* Header - Anclado arriba (se queda atrás al bajar) */}
       <header className="w-full py-7 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           
