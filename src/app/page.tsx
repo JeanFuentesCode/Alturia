@@ -27,11 +27,9 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black">
-      {/* HEADER: Con fondo ultra traslúcido para ver lo que hay detrás */}
-      <header className="w-full border-b border-white/5 py-3 px-6 md:px-12 lg:px-16 sticky top-0 z-50 bg-[#080a0d]/20 backdrop-blur-md transition-colors duration-300" data-purpose="main-navigation">
+      <header className="w-full py-3 px-6 md:px-12 lg:px-16 sticky top-0 z-50 bg-[#080a0d]/20 backdrop-blur-md transition-colors duration-300" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           
-          {/* Logo oficial: 100% estático, no se oculta ni se mueve con el scroll */}
           <Link className="flex items-center group shrink-0" href="/">
             <Image 
               src={logoImg} 
@@ -43,7 +41,6 @@ export default function HomePage() {
             />
           </Link>
 
-          {/* Enlaces de navegación centrales: Se ocultan/muestran fluidamente */}
           <nav className={`hidden lg:flex items-center space-x-8 text-sm font-medium transition-all duration-300 ${isMenuHidden ? 'opacity-0 -translate-y-4 pointer-events-none' : 'opacity-100 translate-y-0'}`}>
             <Link className="gradient-slate-text font-semibold transition-colors duration-200" href="#">Inicio</Link>
             <Link className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Nosotros</Link>
@@ -54,7 +51,6 @@ export default function HomePage() {
             <Link className="text-gray-300 hover:text-white transition-colors duration-200" href="#contact-section">Contacto</Link>
           </nav>
 
-          {/* Acciones de autenticación derechas: Se ocultan/muestran fluidamente */}
           <div className={`flex items-center space-x-6 transition-all duration-300 ${isMenuHidden ? 'opacity-0 -translate-y-4 pointer-events-none' : 'opacity-100 translate-y-0'}`}>
             <Link className="text-sm font-semibold text-white hover:text-sky-300 transition-colors" href="#">Registrarse</Link>
             <Link className="gradient-slate-button hover:opacity-95 text-slate-950 font-bold text-sm px-7 py-2.5 rounded-full transition-all duration-300 shadow-md shadow-sky-500/20" href="#">
@@ -65,7 +61,6 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* HERO SECTION */}
       <section className="flex-grow flex items-center pt-8 pb-16 md:pb-24 lg:pb-28 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         <div className="max-w-7xl mx-auto w-full z-10">
@@ -76,7 +71,7 @@ export default function HomePage() {
               con Garantía de Empleo
             </h1>
             <p className="text-gray-300 text-base sm:text-lg font-normal max-w-2xl leading-relaxed text-left">
-              Impulsa tus habilidades y despega tu carrera tecnológica con nuestro programa de alto rendimiento liderado por experts de la industria.
+              Impulsa tus habilidades y despega tu carrera tecnológica con nuestro programa de alto rendimiento liderado por expertos de la industria.
             </p>
             <div className="pt-2">
               <Link className="inline-flex items-center justify-between pl-7 pr-2 py-2 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-500 transition-all duration-300 group shadow-lg shadow-sky-950/40" href="#benefits">
@@ -114,7 +109,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SECTION 1: BENEFICIOS */}
       <section className="py-20 px-6 md:px-12 lg:px-16 relative bg-[#090c10] border-t border-slate-900" id="benefits">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[700px] h-[300px] bg-sky-600/5 blur-[150px] pointer-events-none"></div>
         <div className="max-w-7xl mx-auto relative z-10">
@@ -199,7 +193,6 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* ¿CÓMO FUNCIONA? */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pt-8" id="how-it-works">
             <div className="lg:col-span-6 relative">
               <div className="relative rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-2xl group">
@@ -256,7 +249,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SECTION 2: FORMULARIO Y ENLACES */}
       <section className="py-16 md:py-24 px-6 md:px-12 lg:px-16 bg-[#06080b] relative" id="contact-section">
         <div className="max-w-7xl mx-auto rounded-3xl bg-[#0f131a] border border-slate-800/80 p-8 sm:p-12 lg:p-16 shadow-2xl relative overflow-hidden">
           <div className="absolute top-0 right-0 w-96 h-96 bg-sky-500/5 blur-[120px] pointer-events-none"></div>
@@ -288,7 +280,6 @@ export default function HomePage() {
                 </div>
               </div>
 
-              {/* Arte vectorial adaptado */}
               <div className="w-full flex justify-center lg:justify-start items-center pt-4">
                 <svg className="w-full max-w-sm h-auto opacity-95 drop-shadow-xl" fill="none" viewBox="0 0 460 380" xmlns="http://www.w3.org/2000/svg">
                   <defs>
@@ -403,7 +394,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* FOOTER */}
       <footer className="w-full py-5 px-6 md:px-12 text-right border-t border-slate-900 bg-[#06080b]">
         <span className="text-xs text-slate-500 font-normal">Onyx © 2026. Todos los derechos reservados.</span>
       </footer>
