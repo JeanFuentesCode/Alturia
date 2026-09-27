@@ -10,14 +10,14 @@ export default function HomePage() {
     <div className="min-h-screen bg-[#030304] text-white">
       {/* Navegación */}
       <nav className="sticky top-0 w-full z-50 bg-[#030304]/80 backdrop-blur-md border-b border-white/5">
-        <div className="container mx-auto px-6 h-20 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-3 font-semibold tracking-wider text-sm uppercase">
-            <div className="relative w-8 h-8 flex items-center justify-center">
+        <div className="container mx-auto px-6 py-4 flex items-center justify-between">
+          <Link href="/" className="flex items-center gap-4 font-semibold tracking-wider text-sm uppercase">
+            <div className="relative w-40 h-40 flex items-center justify-center">
               <Image 
                 src={logoImg} 
                 alt="Onyx Design Logo" 
-                width={32} 
-                height={32} 
+                width={160} 
+                height={160} 
                 className="object-contain"
                 priority
               />
