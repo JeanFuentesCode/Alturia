@@ -16,44 +16,45 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      <header className="w-full pt-4 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
-        <div className="max-w-7xl mx-auto flex flex-col lg:grid lg:grid-cols-3 lg:items-center gap-4">
+      <header className="w-full pt-6 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+        <div className="max-w-7xl mx-auto grid grid-cols-3 items-center">
           
-          <div className="flex items-center justify-center lg:justify-start -ml-2">
+          <div className="flex items-center justify-start -ml-2 relative">
+            <div className="absolute inset-0 bg-sky-500/20 blur-xl rounded-full w-24 h-24 -left-4 -top-4 pointer-events-none -z-10 mix-blend-screen opacity-70"></div>
             <Image 
               src={logo} 
               alt="Onyx Studio Logo" 
-              width={240} 
-              height={66} 
-              className="h-[100px] w-auto object-contain block"
+              width={140} 
+              height={38} 
+              className="h-[32px] w-auto object-contain block relative z-10"
               priority
             />
           </div>
 
-          <nav className="flex items-center justify-center space-x-10 text-[15px] font-medium tracking-wide lg:justify-self-center">
+          <nav className="flex items-center justify-center space-x-8 text-[13px] font-medium tracking-[0.05em] uppercase text-slate-400">
             <a className="text-[#38bdf8] transition-colors duration-200" href="#">Inicio</a>
-            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
-            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
-            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#contact-section">Precios</a>
-            <a className="text-slate-400 hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
+            <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
+            <a className="hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
+            <a className="hover:text-white transition-colors duration-200" href="#contact-section">Precios</a>
+            <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
           </nav>
 
-          <div className="flex items-center justify-center lg:justify-end space-x-8 lg:justify-self-end">
-            <a className="text-[15px] font-medium text-slate-300 hover:text-white transition-colors tracking-tight" href="#">
+          <div className="flex items-center justify-end space-x-6 justify-self-end -mt-0.5">
+            <a className="text-[13px] font-medium text-slate-300 hover:text-white transition-colors tracking-tight uppercase" href="#">
               Registrarse
             </a>
-            <a className="gradient-slate-button text-slate-950 font-bold text-[15px] px-7 py-2.5 rounded-xl transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/20 tracking-tight block" href="#">
+            <a className="gradient-slate-button text-slate-950 font-bold text-[13px] px-5 py-2 rounded-xl transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/10 tracking-tight block uppercase" href="#">
               Iniciar Sesión
             </a>
           </div>
         </div>
       </header>
 
-      <section className="flex-grow flex flex-col justify-between min-h-[calc(100vh-140px)] pt-16 pb-12 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
+      <section className="flex-grow flex flex-col justify-between h-[calc(100vh-100px)] pt-20 pb-6 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
         <div className="max-w-7xl mx-auto w-full z-10 flex-grow flex flex-col justify-between">
-          <div className="max-w-3xl flex flex-col items-start text-left space-y-6 pt-4">
+          <div className="max-w-3xl flex flex-col items-start text-left space-y-6 pt-6">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] text-left">
               Automatiza tu negocio <br />
               <span className="gradient-slate-text font-display">con software a medida</span>, trabaja sin tareas manuales
@@ -63,7 +64,7 @@ export default function HomePage() {
             </p>
             
             <div className="pt-2">
-              <a className="group relative inline-flex items-center gap-3 px-7 py-3.5 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-400 transition-all duration-300 shadow-lg shadow-sky-950/40 overflow-hidden" href="#benefits">
+              <a className="group relative inline-flex items-center gap-3 px-6 py-3 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-400 transition-all duration-300 shadow-lg shadow-sky-950/40 overflow-hidden" href="#benefits">
                 <span className="relative z-10 text-white text-sm sm:text-base font-bold">Explorar Soluciones</span>
                 <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-sky-400 relative z-10 transition-transform duration-300 group-hover:translate-x-1">
                   <line x1="5" x2="19" y1="12" y2="12"></line>
@@ -73,7 +74,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="pt-8 w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 mt-auto">
+          <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-6 mt-auto pb-4">
             <div className="text-left">
               <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
               <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Sistemas desplegados</p>
