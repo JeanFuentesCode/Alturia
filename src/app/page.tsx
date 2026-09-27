@@ -7,7 +7,8 @@ import logoImg from '@/assets/logo.webp';
 export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black">
-      <header className="w-full py-3 px-6 md:px-12 lg:px-16 sticky top-0 z-50 bg-[#080a0d]/20 backdrop-blur-md transition-colors duration-300" data-purpose="main-navigation">
+      {/* Header: Ahora es relativo para que se quede en el inicio del documento y no persiga el scroll */}
+      <header className="w-full py-3 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           
           <Link className="flex items-center group shrink-0" href="/">
@@ -41,6 +42,7 @@ export default function HomePage() {
         </div>
       </header>
 
+      {/* Hero Section: pt-8 para subir el texto más cerca del menú */}
       <section className="flex-grow flex items-center pt-8 pb-16 md:pb-24 lg:pb-28 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         <div className="max-w-7xl mx-auto w-full z-10">
@@ -261,7 +263,7 @@ export default function HomePage() {
               </div>
 
               <div className="w-full flex justify-center lg:justify-start items-center pt-4">
-                <svg className="w-full max-w-sm h-auto opacity-95 drop-shadow-xl" fill="none" viewBox="0 0 460 380" xmlns="http://www.w3.org/2000/svg">
+                <svg className="w-full max-sm h-auto opacity-95 drop-shadow-xl" fill="none" viewBox="0 0 460 380" xmlns="http://www.w3.org/2000/svg">
                   <defs>
                     <linearGradient id="laptopGrad" x1="0%" x2="100%" y1="0%" y2="100%">
                       <stop offset="0%" stopColor="#38bdf8"></stop>
