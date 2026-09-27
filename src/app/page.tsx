@@ -55,27 +55,25 @@ export default function HomePage() {
         <div className="absolute top-1/3 left-0 w-[400px] h-[400px] bg-sky-500/5 blur-[120px] pointer-events-none -z-0 -translate-x-1/4"></div>
 
         <header className="w-full pt-10 pb-4 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
-          <div className="max-w-7xl mx-auto flex items-center justify-between relative">
+          <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 relative">
             
-            {/* Logo - Flex 1 para empujar al centro */}
-            <div className="flex-1 flex items-center justify-start z-10">
-              <div className="text-2xl font-bold tracking-tighter flex items-center gap-2">
-                <div className="w-8 h-8 bg-sky-400 rounded-lg rotate-12"></div>
-                <span className="text-white">ONYX</span>
-                <span className="text-sky-400">STUDIO</span>
-              </div>
+            {/* Logo */}
+            <div className="flex items-center justify-start gap-2 min-w-max">
+              <div className="w-8 h-8 bg-sky-400 rounded-lg rotate-12"></div>
+              <span className="text-white font-bold tracking-tighter text-2xl">ONYX</span>
+              <span className="text-sky-400 font-bold tracking-tighter text-2xl">STUDIO</span>
             </div>
 
-            {/* Menú Centrado Absoluto */}
-            <nav className="hidden lg:flex absolute left-1/2 -translate-x-1/2 items-center space-x-10 text-[13px] font-bold text-slate-300 bg-transparent uppercase tracking-[0.2em] z-0">
+            {/* Menú Centrado */}
+            <nav className="hidden lg:flex items-center space-x-10 text-[13px] font-bold text-slate-300 bg-transparent uppercase tracking-[0.2em]">
               <a className="text-[#38bdf8] hover:text-white transition-colors duration-300" href="#">Inicio</a>
               <a className="hover:text-white transition-colors duration-300" href="#benefits">Nosotros</a>
               <a className="hover:text-white transition-colors duration-300" href="#benefits">Servicios</a>
               <a className="hover:text-white transition-colors duration-300" href="#contact-section">Precios</a>
             </nav>
 
-            {/* Accesos - Flex 1 para empujar al centro */}
-            <div className="flex-1 flex items-center justify-end space-x-6 md:space-x-8 z-10">
+            {/* Accesos */}
+            <div className="flex items-center space-x-6 md:space-x-8 min-w-max">
               <a className="text-[13px] font-bold text-slate-200 hover:text-white transition-colors uppercase tracking-[0.2em] whitespace-nowrap" href="#">
                 Registrarse
               </a>
