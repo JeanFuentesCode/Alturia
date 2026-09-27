@@ -16,25 +16,23 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      {/* Primer pliegue de pantalla optimizado para contener las métricas en el fondo exacto */}
       <div className="min-h-screen flex flex-col justify-between relative">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/5 blur-[140px] pointer-events-none -z-0"></div>
 
         <header className="w-full pt-8 pb-4 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
           <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
             
-            <div className="flex items-center justify-start relative select-none flex-shrink-0 w-44 h-14">
+            <div className="flex items-center justify-start relative select-none flex-shrink-0 w-64 h-20">
               <Image 
                 src={logo} 
                 alt="Onyx Studio Logo" 
-                width={160} 
-                height={50} 
-                className="h-full w-full object-contain object-left"
+                width={320} 
+                height={90} 
+                className="absolute left-0 h-20 w-auto max-w-none object-contain object-left"
                 priority
               />
             </div>
 
-            {/* Estilo de fuente, tamaño y capitalización exacta de la referencia */}
             <nav className="hidden lg:flex items-center justify-center space-x-8 text-sm font-medium text-slate-300 bg-transparent">
               <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
               <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
@@ -43,7 +41,6 @@ export default function HomePage() {
               <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
             </nav>
 
-            {/* Botones estilizados según el formato de cápsula de la referencia */}
             <div className="flex items-center justify-end space-x-6 flex-shrink-0">
               <a className="text-sm font-medium text-slate-200 hover:text-white transition-colors" href="#">
                 Registrarse
@@ -59,7 +56,6 @@ export default function HomePage() {
           <div className="max-w-7xl mx-auto w-full flex-grow flex flex-col justify-between">
             
             <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-8">
-              {/* Titular con grosor semibold suavizado y estilo geométrico */}
               <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tighter text-white leading-[1.1] text-left font-sans">
                 Automatiza tu negocio <br />
                 <span className="gradient-slate-text">con software a medida</span>,<br />
@@ -84,7 +80,6 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Números 100% pegados a la parte inferior de la primera pantalla */}
             <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-8 pb-10 mt-auto">
               <div className="text-left">
                 <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter font-sans">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
