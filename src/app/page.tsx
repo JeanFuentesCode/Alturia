@@ -14,86 +14,95 @@ export default function HomePage() {
   if (!isMounted) return <div className="min-h-screen bg-[#080a0d]" />;
 
   return (
-    <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
+    <div className="min-h-screen flex flex-col bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      <header className="w-full pt-6 pb-4 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
-        <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
-          
-          <div className="flex items-center justify-start relative select-none flex-shrink-0 w-28 h-28">
-            <Image 
-              src={logo} 
-              alt="Onyx Studio Logo" 
-              width={112} 
-              height={112} 
-              className="h-full w-full object-contain object-left"
-              priority
-            />
-          </div>
-
-          <nav className="hidden lg:flex items-center justify-center space-x-8 text-xs font-bold tracking-[0.2em] text-slate-300 bg-transparent uppercase">
-            <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
-            <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
-            <a className="hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
-            <a className="hover:text-white transition-colors duration-200" href="#contact-section">Precios</a>
-            <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
-          </nav>
-
-          <div className="flex items-center justify-end space-x-6 flex-shrink-0">
-            <a className="text-xs font-bold text-slate-200 hover:text-white transition-colors tracking-widest uppercase" href="#">
-              Registrarse
-            </a>
-            <a className="gradient-slate-button text-slate-950 font-bold text-xs anonymity-btn px-6 py-3 rounded-xl transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/10 tracking-widest uppercase block" href="#">
-              Iniciar Sesión
-            </a>
-          </div>
-        </div>
-      </header>
-
-      <section className="flex-grow flex flex-col justify-between pt-4 pb-12 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
+      {/* Primer pliegue de pantalla optimizado para contener las métricas en el fondo exacto */}
+      <div className="min-h-screen flex flex-col justify-between relative">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/5 blur-[140px] pointer-events-none -z-0"></div>
-        
-        <div className="max-w-7xl mx-auto w-full z-10 flex-grow flex flex-col justify-between gap-12">
-          <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-4">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter text-white leading-[1.1] text-left font-sans">
-              Automatiza tu negocio <br />
-              <span className="gradient-slate-text">con software a medida</span>,<br />
-              trabaja sin tareas manuales
-            </h1>
-            <p className="text-slate-400 text-sm sm:text-base font-normal max-w-xl leading-relaxed text-left tracking-wide opacity-90">
-              Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
-            </p>
+
+        <header className="w-full pt-8 pb-4 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+          <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
             
-            <div className="pt-4">
-              <a className="inline-flex items-center justify-between pl-6 pr-2 py-2 rounded-full border border-slate-800 bg-[#080a0d] hover:border-slate-500 transition-all duration-300 group min-w-[280px] shadow-2xl" href="#benefits">
-                <span className="text-white text-xs sm:text-sm font-bold tracking-widest uppercase ml-2">
-                  Explorar Soluciones
-                </span>
-                <div className="w-10 h-10 rounded-full gradient-slate-button flex items-center justify-center ml-6 transition-transform duration-300 group-hover:scale-110">
-                  <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-slate-950">
-                    <line x1="5" x2="19" y1="12" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </div>
+            <div className="flex items-center justify-start relative select-none flex-shrink-0 w-44 h-14">
+              <Image 
+                src={logo} 
+                alt="Onyx Studio Logo" 
+                width={160} 
+                height={50} 
+                className="h-full w-full object-contain object-left"
+                priority
+              />
+            </div>
+
+            {/* Estilo de fuente, tamaño y capitalización exacta de la referencia */}
+            <nav className="hidden lg:flex items-center justify-center space-x-8 text-sm font-medium text-slate-300 bg-transparent">
+              <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
+              <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
+              <a className="hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
+              <a className="hover:text-white transition-colors duration-200" href="#contact-section">Precios</a>
+              <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
+            </nav>
+
+            {/* Botones estilizados según el formato de cápsula de la referencia */}
+            <div className="flex items-center justify-end space-x-6 flex-shrink-0">
+              <a className="text-sm font-medium text-slate-200 hover:text-white transition-colors" href="#">
+                Registrarse
+              </a>
+              <a className="gradient-slate-button text-slate-950 font-semibold text-sm px-6 py-2.5 rounded-full transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/10 block" href="#">
+                Iniciar Sesión
               </a>
             </div>
           </div>
+        </header>
 
-          <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-8 mt-auto">
-            <div className="text-left">
-              <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter font-sans">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
-              <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-widest">Sistemas desplegados</p>
+        <section className="flex-grow flex flex-col justify-between pt-4 pb-0 px-6 md:px-12 lg:px-16 relative z-10" data-purpose="hero-content">
+          <div className="max-w-7xl mx-auto w-full flex-grow flex flex-col justify-between">
+            
+            <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-8">
+              {/* Titular con grosor semibold suavizado y estilo geométrico */}
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tighter text-white leading-[1.1] text-left font-sans">
+                Automatiza tu negocio <br />
+                <span className="gradient-slate-text">con software a medida</span>,<br />
+                trabaja sin tareas manuales
+              </h1>
+              <p className="text-slate-400 text-sm sm:text-base font-normal max-w-xl leading-relaxed text-left tracking-wide opacity-90">
+                Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
+              </p>
+              
+              <div className="pt-4">
+                <a className="inline-flex items-center justify-between pl-6 pr-2 py-2 rounded-full border border-slate-800 bg-[#080a0d] hover:border-slate-500 transition-all duration-300 group min-w-[280px] shadow-2xl" href="#benefits">
+                  <span className="text-white text-xs sm:text-sm font-bold tracking-widest uppercase ml-2">
+                    Explorar Soluciones
+                  </span>
+                  <div className="w-10 h-10 rounded-full gradient-slate-button flex items-center justify-center ml-6 transition-transform duration-300 group-hover:scale-110">
+                    <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-slate-950">
+                      <line x1="5" x2="19" y1="12" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </div>
+                </a>
+              </div>
             </div>
-            <div className="text-left">
-              <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter font-sans">99.9<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
-              <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-widest">Uptime garantizado</p>
+
+            {/* Números 100% pegados a la parte inferior de la primera pantalla */}
+            <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-8 pb-10 mt-auto">
+              <div className="text-left">
+                <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter font-sans">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
+                <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-widest">Sistemas desplegados</p>
+              </div>
+              <div className="text-left">
+                <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter font-sans">99.9<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
+                <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-widest">Uptime garantizado</p>
+              </div>
+              <div className="text-left">
+                <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter font-sans">40<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
+                <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-widest">Ahorro operativo</p>
+              </div>
             </div>
-            <div className="text-left">
-              <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter font-sans">40<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
-              <p className="text-gray-400 text-[10px] sm:text-xs font-bold mt-1 uppercase tracking-widest">Ahorro operativo</p>
-            </div>
+
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
 
       <section className="py-24 px-6 md:px-12 lg:px-16 relative bg-[#090c10] border-t border-slate-900/60" id="benefits">
         <div className="max-w-7xl mx-auto relative z-10">
