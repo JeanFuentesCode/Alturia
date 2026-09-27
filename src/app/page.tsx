@@ -24,8 +24,8 @@ export default function HomePage() {
             <Image 
               src="/src/assets/logo.webp" 
               alt="Onyx Studio Logo" 
-              width={160} 
-              height={45} 
+              width={180} 
+              height={50} 
               className="h-auto w-auto object-contain"
               priority
             />
@@ -48,8 +48,8 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* Hero Section - Ocupa el 100% de la pantalla */}
-      <section className="flex-grow flex items-center min-h-[calc(100vh-110px)] pt-2 pb-16 md:pb-24 lg:pb-28 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
+      {/* Hero Section - Ocupa el 100% de la pantalla (Viewport Height) */}
+      <section className="flex-grow flex items-center min-h-[calc(100vh-104px)] pt-2 pb-16 md:pb-24 lg:pb-28 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
         <div className="max-w-7xl mx-auto w-full z-10">
