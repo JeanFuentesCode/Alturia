@@ -20,21 +20,16 @@ export default function HomePage() {
       <header className="w-full pt-4 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto grid grid-cols-3 items-center">
           
-          {/* Contenedor del Logo con Resplandor de Alta Intensidad Corregido */}
+          {/* Contenedor del Logo Limpio sin resplandores */}
           <div className="flex items-center justify-start relative select-none pointer-events-none">
-            {/* Capa de resplandor externo amplio desplazada más a la derecha y centrada */}
-            <div className="absolute left-40 -top-16 w-[600px] h-80 bg-sky-500/45 blur-[90px] rounded-full mix-blend-screen opacity-100 z-0"></div>
-            {/* Capa de resplandor interno intenso desplazada más a la derecha y centrada */}
-            <div className="absolute left-48 -top-8 w-[450px] h-56 bg-cyan-400/55 blur-[45px] rounded-full mix-blend-screen opacity-95 z-0"></div>
-            
-            {/* Logo masivo */}
+            {/* Logo de Onyx Studio */}
             <div className="relative z-10 block h-[160px] w-[580px]">
               <Image 
                 src={logo} 
                 alt="Onyx Studio Logo" 
                 width={580} 
                 height={160} 
-                className="h-full w-full object-contain filter drop-shadow-[0_0_40px_rgba(56,189,248,0.75)]"
+                className="h-full w-full object-contain"
                 priority
               />
             </div>
