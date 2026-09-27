@@ -17,21 +17,21 @@ export default function HomePage() {
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
       {/* Header */}
-      <header className="w-full py-6 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+      <header className="w-full py-10 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-8">
           
           <div className="flex items-center">
             <Image 
               src={logo} 
               alt="Onyx Studio Logo" 
-              width={90} 
-              height={24} 
-              className="h-5 w-auto object-contain block"
+              width={630} 
+              height={168} 
+              className="h-32 md:h-40 w-auto object-contain block"
               priority
             />
           </div>
 
-          <nav className="hidden lg:flex items-center space-x-8 text-sm font-medium">
+          <nav className="flex items-center space-x-8 text-sm font-medium">
             <a className="gradient-slate-text font-semibold transition-colors duration-200" href="#">Inicio</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
@@ -49,7 +49,7 @@ export default function HomePage() {
       </header>
 
       {/* Hero Section */}
-      <section className="flex-grow flex items-center min-h-[calc(100vh-110px)] pt-2 pb-16 md:pb-24 lg:pb-28 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
+      <section className="flex-grow flex items-center min-h-screen pt-2 pb-16 md:pb-24 lg:pb-28 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
         <div className="max-w-7xl mx-auto w-full z-10">
@@ -65,7 +65,7 @@ export default function HomePage() {
             <div className="pt-2">
               <a className="group relative inline-flex items-center gap-4 pl-7 pr-6 py-3.5 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-400 transition-all duration-300 shadow-lg shadow-sky-950/40 overflow-hidden" href="#benefits">
                 <span className="relative z-10 text-white text-sm sm:text-base font-semibold">Explorar Soluciones</span>
-                <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-sky-400 relative z-10 transition-transform group-hover:translate-x-1">
+                <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-sky-400 relative z-10">
                   <line x1="5" x2="19" y1="12" y2="12"></line>
                   <polyline points="12 5 19 12 12 19"></polyline>
                 </svg>
