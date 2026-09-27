@@ -16,7 +16,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      <header className="w-full pt-1 pb-1 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+      <header className="w-full pt-4 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex flex-col lg:grid lg:grid-cols-3 lg:items-center gap-4">
           
           <div className="flex items-center justify-center lg:justify-start -ml-2">
@@ -25,7 +25,7 @@ export default function HomePage() {
               alt="Onyx Studio Logo" 
               width={240} 
               height={66} 
-              className="h-[140px] w-auto object-contain block"
+              className="h-[100px] w-auto object-contain block"
               priority
             />
           </div>
@@ -49,11 +49,11 @@ export default function HomePage() {
         </div>
       </header>
 
-      <section className="flex-grow flex items-center min-h-[calc(100vh-60px)] pt-0 pb-8 px-6 md:px-12 lg:px-16 relative -mt-32" data-purpose="hero-content">
+      <section className="flex-grow flex flex-col justify-between min-h-[calc(100vh-140px)] pt-16 pb-12 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
-        <div className="max-w-7xl mx-auto w-full z-10">
-          <div className="max-w-3xl flex flex-col items-start text-left space-y-6">
+        <div className="max-w-7xl mx-auto w-full z-10 flex-grow flex flex-col justify-between">
+          <div className="max-w-3xl flex flex-col items-start text-left space-y-6 pt-4">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] text-left">
               Automatiza tu negocio <br />
               <span className="gradient-slate-text font-display">con software a medida</span>, trabaja sin tareas manuales
@@ -71,20 +71,20 @@ export default function HomePage() {
                 </svg>
               </a>
             </div>
+          </div>
 
-            <div className="pt-8 w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80">
-              <div className="text-left">
-                <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
-                <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Sistemas desplegados</p>
-              </div>
-              <div className="text-left">
-                <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">99.9<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
-                <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Uptime de automatización</p>
-              </div>
-              <div className="text-left">
-                <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">40<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
-                <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Ahorro en tiempo manual</p>
-              </div>
+          <div className="pt-8 w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 mt-auto">
+            <div className="text-left">
+              <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
+              <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Sistemas desplegados</p>
+            </div>
+            <div className="text-left">
+              <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">99.9<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
+              <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Uptime de automatización</p>
+            </div>
+            <div className="text-left">
+              <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">40<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
+              <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Ahorro en tiempo manual</p>
             </div>
           </div>
         </div>
