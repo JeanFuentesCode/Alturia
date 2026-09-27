@@ -16,26 +16,21 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      {/* Cabecera Principal */}
       <header className="w-full pt-8 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
-        <div className="max-w-7xl mx-auto grid grid-cols-3 items-center">
+        <div className="max-w-7xl mx-auto flex items-center justify-between gap-8">
           
-          {/* Contenedor del Logo - Mucho más grande */}
-          <div className="flex items-center justify-start relative select-none">
-            <div className="relative z-10 block h-[70px] w-[260px]">
-              <Image 
-                src={logo} 
-                alt="Onyx Studio Logo" 
-                width={260} 
-                height={70} 
-                className="h-full w-full object-contain object-left"
-                priority
-              />
-            </div>
+          <div className="flex items-center justify-start relative select-none flex-shrink-0 w-[260px] h-[70px]">
+            <Image 
+              src={logo} 
+              alt="Onyx Studio Logo" 
+              width={260} 
+              height={70} 
+              className="h-full w-full object-contain object-left"
+              priority
+            />
           </div>
 
-          {/* Menú de Navegación Centrado - Estilo Capitalizado */}
-          <nav className="flex items-center justify-center space-x-9 text-[13px] font-medium tracking-[0.1em] text-slate-300 bg-transparent uppercase">
+          <nav className="hidden lg:flex items-center justify-center space-x-9 text-[13px] font-medium tracking-[0.1em] text-slate-300 bg-transparent uppercase">
             <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
             <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
             <a className="hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
@@ -43,8 +38,7 @@ export default function HomePage() {
             <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
           </nav>
 
-          {/* Botones de Acción - Alineados con el menú */}
-          <div className="flex items-center justify-end space-x-6 justify-self-end z-10">
+          <div className="flex items-center justify-end space-x-6 flex-shrink-0">
             <a className="text-[13px] font-medium text-slate-200 hover:text-white transition-colors tracking-wider uppercase" href="#">
               Registrarse
             </a>
@@ -55,7 +49,6 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* Contenido principal (Hero) */}
       <section className="flex-grow flex flex-col justify-between h-[calc(100vh-100px)] pt-16 pb-6 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
@@ -85,7 +78,6 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Números tocando firmemente el final */}
           <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-8 mt-auto pb-6">
             <div className="text-left">
               <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tight font-sans">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
@@ -103,7 +95,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Beneficios */}
       <section className="py-24 px-6 md:px-12 lg:px-16 relative bg-[#090c10] border-t border-slate-900/60" id="benefits">
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center max-w-2xl mx-auto mb-20">
@@ -135,7 +126,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Contacto */}
       <section className="py-20 md:py-28 px-6 md:px-12 lg:px-16 bg-[#06080b] relative" id="contact-section">
         <div className="max-w-7xl mx-auto rounded-[2rem] bg-[#0f131a] border border-slate-800/80 p-8 sm:p-14 lg:p-20 shadow-2xl relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 relative z-10">
