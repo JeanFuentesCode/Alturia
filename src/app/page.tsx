@@ -71,16 +71,27 @@ export default function HomePage() {
               <div className="pt-4">
                 <a className="inline-flex items-center justify-start pl-8 rounded-full border border-slate-800/80 bg-[#080a0d] hover:border-sky-400 transition-colors duration-300 group min-w-[310px] shadow-2xl relative overflow-hidden h-14" href="#benefits">
                   
-                  {/* Fondo azul que inunda el botón - Optimizado con transform */}
-                  <div className="absolute inset-y-0 right-0 w-full bg-sky-400 transition-transform duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] translate-x-[calc(100%-3.5rem)] group-hover:translate-x-0 z-0 will-change-transform" />
+                  {/* Fondo azul que inunda el botón desde la derecha de manera fluida */}
+                  <div className="absolute inset-0 bg-sky-400 translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] z-0 will-change-transform rounded-full" />
                   
-                  {/* Texto que desaparece */}
-                  <span className="relative z-10 text-white group-hover:opacity-0 group-hover:-translate-x-6 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] text-sm font-semibold tracking-wide select-none will-change-[opacity,transform]">
+                  {/* Círculo uniforme azul en reposo en la derecha */}
+                  <div className="absolute right-0 top-0 w-14 h-14 bg-sky-400 rounded-full z-10" />
+
+                  {/* Texto que se desvanece de forma limpia */}
+                  <span className="relative z-20 text-white group-hover:opacity-0 transition-all duration-300 ease-out text-sm font-bold tracking-wide select-none will-change-opacity">
                     Explorar Soluciones
                   </span>
                   
-                  {/* Flecha animada al centro */}
-                  <div className="absolute right-0 top-0 w-14 h-14 flex items-center justify-center text-slate-950 transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)] group-hover:right-[calc(50%-1.75rem)] z-10 will-change-[right]">
+                  {/* Flecha 1: En el círculo uniforme (desaparece en hover) */}
+                  <div className="absolute right-0 top-0 w-14 h-14 flex items-center justify-center text-slate-950 transition-all duration-300 ease-out opacity-100 scale-100 group-hover:opacity-0 group-hover:scale-75 z-20 will-change-[transform,opacity]">
+                    <svg fill="none" height="20" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} viewBox="0 0 24 24" width="20">
+                      <line x1="5" x2="19" y1="12" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </div>
+
+                  {/* Flecha 2: Aparece en el centro exacto (se desvanece hacia adentro en hover) */}
+                  <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center text-slate-950 transition-all duration-300 ease-out opacity-0 scale-75 group-hover:opacity-100 group-hover:scale-100 z-20 will-change-[transform,opacity] delay-75">
                     <svg fill="none" height="20" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} viewBox="0 0 24 24" width="20">
                       <line x1="5" x2="19" y1="12" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
