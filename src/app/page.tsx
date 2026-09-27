@@ -61,7 +61,7 @@ export default function HomePage() {
         
         <div className="max-w-7xl mx-auto w-full z-10 flex-grow flex flex-col justify-between">
           <div className="max-w-4xl flex flex-col items-start text-left space-y-8 pt-8">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7.5xl font-bold tracking-tight text-white leading-[1.1] text-left font-sans">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7.5xl font-semibold tracking-tight text-white leading-[1.1] text-left font-sans">
               Automatiza tu negocio <br />
               <span className="gradient-slate-text">con software a medida</span>,<br />
               trabaja sin tareas manuales
