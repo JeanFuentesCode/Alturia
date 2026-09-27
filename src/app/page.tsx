@@ -29,7 +29,6 @@ export default function HomePage() {
         '--mouse-y': '-999px',
       } as React.CSSProperties}
     >
-      {/* Luz de seguimiento de mouse de alto rendimiento con CSS variables */}
       {isMounted && (
         <div 
           className="fixed pointer-events-none z-30 w-[750px] h-[750px] rounded-full opacity-75 blur-[100px] will-change-transform"
@@ -40,25 +39,22 @@ export default function HomePage() {
         />
       )}
 
-      {/* BEGIN: MainHeader (Anclado estático al inicio de la página, sin perseguir) */}
       <header className="w-full py-7 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           
-          {/* Brand Logo: Onyx con destello azul parpadeante de alta intensidad y mayor tamaño */}
           <a className="relative flex items-center gap-3.5 text-3xl font-extrabold tracking-tight text-white group" href="#">
             <div className="absolute inset-0 bg-sky-500/40 blur-3xl rounded-full scale-175 opacity-90 animate-pulse pointer-events-none"></div>
             
             <span className="inline-flex items-center justify-center relative z-10 transform scale-125">
               <svg fill="none" height="32" viewBox="0 0 34 26" width="40" xmlns="http://www.w3.org/2000/svg">
                 <rect fill="#38bdf8" height="9" rx="1.5" width="9" x="0" y="3"></rect>
-                <rect fill="#60a5fa" fill-opacity="0.8" height="9" rx="1.5" width="9" x="11" y="3"></rect>
+                <rect fill="#60a5fa" fillOpacity={0.8} height="9" rx="1.5" width="9" x="11" y="3"></rect>
                 <rect fill="#94a3b8" height="9" rx="1.5" width="9" x="6" y="14"></rect>
               </svg>
             </span>
             <span className="text-3xl font-black tracking-tight text-white font-sans relative z-10">Onyx</span>
           </a>
 
-          {/* Center Navigation Links */}
           <nav className="hidden lg:flex items-center space-x-8 text-sm font-medium">
             <a className="gradient-slate-text font-semibold transition-colors duration-200" href="#">Inicio</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
@@ -69,7 +65,6 @@ export default function HomePage() {
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
           </nav>
 
-          {/* Right Auth Actions */}
           <div className="flex items-center space-x-6">
             <a className="text-sm font-semibold text-white hover:text-sky-300 transition-colors" href="#">Registrarse</a>
             <a className="gradient-slate-button hover:opacity-95 text-slate-950 font-bold text-sm px-7 py-2.5 rounded-full transition-all duration-300 shadow-md shadow-sky-500/20" href="#">
@@ -78,9 +73,7 @@ export default function HomePage() {
           </div>
         </div>
       </header>
-      {/* END: MainHeader */}
 
-      {/* BEGIN: HeroSection (Texto más arriba, limpio y elevado) */}
       <section className="flex-grow flex items-center pt-2 pb-16 md:pb-24 lg:pb-28 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         <div className="max-w-7xl mx-auto w-full z-10">
@@ -93,7 +86,6 @@ export default function HomePage() {
               Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
             </p>
             
-            {/* Botón con animación interactiva avanzada de la flecha que se expande hacia adelante cubriendo el botón */}
             <div className="pt-2">
               <a className="inline-flex items-center justify-between pl-7 pr-2 py-2 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-400 transition-all duration-300 group shadow-lg shadow-sky-950/40 relative overflow-hidden" href="#benefits">
                 <span className="text-white text-sm sm:text-base font-semibold mr-5 select-none z-10 group-hover:opacity-20 transition-opacity duration-300">Explorar Programas</span>
@@ -112,7 +104,6 @@ export default function HomePage() {
                     <line x1="5" x2="19" y1="12" y2="12"></line>
                     <polyline points="12 5 19 12 12 19"></polyline>
                   </svg>
-                  {/* Flecha magnificada que señala firmemente el camino al expandirse */}
                   <svg 
                     fill="none" 
                     height="22" 
@@ -131,7 +122,6 @@ export default function HomePage() {
               </a>
             </div>
 
-            {/* Estadísticas adaptadas */}
             <div className="pt-10 w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80">
               <div className="text-left">
                 <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
@@ -149,9 +139,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      {/* END: HeroSection */}
 
-      {/* BEGIN: Section 1 - Benefits */}
       <section className="py-20 px-6 md:px-12 lg:px-16 relative bg-[#090c10] border-t border-slate-900/60" id="benefits">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[700px] h-[300px] bg-sky-600/5 blur-[150px] pointer-events-none"></div>
         <div className="max-w-7xl mx-auto relative z-10">
@@ -224,7 +212,6 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Cómo Funciona */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pt-8" id="how-it-works">
             <div className="lg:col-span-6 relative">
               <div className="relative rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-2xl group">
@@ -250,7 +237,7 @@ export default function HomePage() {
                 Tu camino hacia una estructura automatizada
               </h2>
               <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-                Sigue nuestra metodología estructurada desde el análisis inicial de tus procesos manuales hasta el lanzamiento del software con acompañamiento continuo.
+                Sigue nuestra metodología de trabajo estructurada desde el análisis inicial de tus procesos manuales hasta el lanzamiento del software con acompañamiento continuo.
               </p>
 
               <div className="space-y-4 pt-3">
@@ -280,9 +267,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      {/* END: Section 1 */}
 
-      {/* BEGIN: Section 2 - Formulario */}
       <section className="py-16 md:py-24 px-6 md:px-12 lg:px-16 bg-[#06080b] relative" id="contact-section">
         <div className="max-w-7xl mx-auto rounded-3xl bg-[#0f131a] border border-slate-800/80 p-8 sm:p-12 lg:p-16 shadow-2xl relative overflow-hidden">
           <div className="absolute top-0 right-0 w-96 h-96 bg-sky-500/5 blur-[120px] pointer-events-none"></div>
@@ -315,41 +300,39 @@ export default function HomePage() {
                 </div>
               </div>
 
-              {/* Arte isométrico en el formulario */}
               <div className="w-full flex justify-center lg:justify-start items-center pt-4">
                 <svg className="w-full max-w-sm h-auto opacity-95 drop-shadow-xl" fill="none" viewBox="0 0 460 380" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M 120 250 L 260 320 L 390 240 L 250 170 Z" fill="#1e293b" stroke="#334155" stroke-width="2"></path>
+                  <path d="M 120 250 L 260 320 L 390 240 L 250 170 Z" fill="#1e293b" stroke="#334155" strokeWidth={2}></path>
                   <path d="M 120 250 L 260 320 L 260 332 L 120 262 Z" fill="#0f172a"></path>
                   <path d="M 260 320 L 390 240 L 390 252 L 260 332 Z" fill="#090d16"></path>
-                  <g stroke="#475569" stroke-width="1.2">
+                  <g stroke="#475569" strokeWidth={1.2}>
                     <path d="M 170 230 L 245 270 L 320 220 L 245 185 Z"></path>
                     <path d="M 185 240 L 245 272"></path>
                     <path d="M 205 250 L 265 282"></path>
                     <path d="M 225 260 L 285 292"></path>
                   </g>
-                  <path d="M 170 110 L 310 180 L 310 260 L 170 190 Z" fill="#090d16" stroke="#475569" stroke-width="2"></path>
+                  <path d="M 170 110 L 310 180 L 310 260 L 170 190 Z" fill="#090d16" stroke="#475569" strokeWidth={2}></path>
                   <path d="M 178 120 L 302 182 L 302 250 L 178 188 Z" fill="#0f172a"></path>
-                  <line stroke="#38bdf8" stroke-linecap="round" stroke-width="2.5" x1="188" x2="230" y1="140" y2="161"></line>
-                  <line stroke="#60a5fa" stroke-linecap="round" stroke-width="2.5" x1="188" x2="260" y1="152" y2="188"></line>
-                  <line stroke="#94a3b8" stroke-linecap="round" stroke-width="2.5" x1="188" x2="215" y1="164" y2="178"></line>
-                  <line stroke="#38bdf8" stroke-linecap="round" stroke-width="2.5" x1="188" x2="280" y1="176" y2="222"></line>
-                  <line stroke="#64748b" stroke-linecap="round" stroke-width="2.5" x1="188" x2="240" y1="188" y2="214"></line>
+                  <line stroke="#38bdf8" strokeLinecap="round" strokeWidth={2.5} x1="188" x2="230" y1="140" y2="161"></line>
+                  <line stroke="#60a5fa" strokeLinecap="round" strokeWidth={2.5} x1="188" x2="260" y1="152" y2="188"></line>
+                  <line stroke="#94a3b8" strokeLinecap="round" strokeWidth={2.5} x1="188" x2="215" y1="164" y2="178"></line>
+                  <line stroke="#38bdf8" strokeLinecap="round" strokeWidth={2.5} x1="188" x2="280" y1="176" y2="222"></line>
+                  <line stroke="#64748b" strokeLinecap="round" strokeWidth={2.5} x1="188" x2="240" y1="188" y2="214"></line>
                   <g transform="translate(-10, 10)">
-                    <path d="M 90 190 L 140 215 L 140 265 L 90 240 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"></path>
+                    <path d="M 90 190 L 140 215 L 140 265 L 90 240 Z" fill="#1e293b" stroke="#38bdf8" strokeWidth={1.5}></path>
                   </g>
                 </svg>
               </div>
             </div>
 
             <div className="lg:col-span-6 flex flex-col justify-between">
-              {/* Logo con destello parpadeante e incremento de escala */}
               <div className="flex justify-end mb-6 relative">
                 <a className="relative flex items-center gap-3 text-3xl font-extrabold tracking-tight text-white group" href="#">
                   <div className="absolute inset-0 bg-sky-500/40 blur-3xl rounded-full scale-175 opacity-80 animate-pulse pointer-events-none"></div>
                   <span className="inline-flex items-center justify-center transform scale-110">
                     <svg fill="none" height="26" viewBox="0 0 34 26" width="34" xmlns="http://www.w3.org/2000/svg">
                       <rect fill="#38bdf8" height="9" rx="1.5" width="9" x="0" y="3"></rect>
-                      <rect fill="#60a5fa" fill-opacity="0.8" height="9" rx="1.5" width="9" x="11" y="3"></rect>
+                      <rect fill="#60a5fa" fillOpacity={0.8} height="9" rx="1.5" width="9" x="11" y="3"></rect>
                       <rect fill="#94a3b8" height="9" rx="1.5" width="9" x="6" y="14"></rect>
                     </svg>
                   </span>
@@ -361,7 +344,7 @@ export default function HomePage() {
                 ¡Comienza Tu Formación Hoy Mismo!
               </h3>
 
-              <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
+              <form className="space-y-4" onSubmit={(e) => e.preventDefault()} defaultValue="">
                 <div>
                   <input className="w-full bg-[#161a22] border border-slate-700/80 rounded-xl px-5 py-3.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400 focus:ring-1 focus:ring-sky-400 transition-colors" placeholder="Nombre Completo" required type="text" />
                 </div>
@@ -373,8 +356,8 @@ export default function HomePage() {
                 </div>
                 
                 <div className="relative">
-                  <select className="w-full bg-[#161a22] border border-slate-700/80 rounded-xl px-5 py-3.5 text-sm text-slate-300 appearance-none focus:outline-none focus:border-sky-400 focus:ring-1 focus:ring-sky-400 transition-colors pr-10">
-                    <option className="bg-[#161a22] text-slate-400" disabled selected value="">Selecciona tu programa</option>
+                  <select defaultValue="" className="w-full bg-[#161a22] border border-slate-700/80 rounded-xl px-5 py-3.5 text-sm text-slate-300 appearance-none focus:outline-none focus:border-sky-400 focus:ring-1 focus:ring-sky-400 transition-colors pr-10">
+                    <option className="bg-[#161a22] text-slate-400" disabled value="">Selecciona tu programa</option>
                     <option className="bg-[#161a22] text-white" value="fullstack">Desarrollo Web Full Stack</option>
                     <option className="bg-[#161a22] text-white" value="frontend">Frontend con React &amp; Next.js</option>
                     <option className="bg-[#161a22] text-white" value="backend">Backend &amp; Arquitectura Cloud</option>
@@ -383,8 +366,8 @@ export default function HomePage() {
                 </div>
 
                 <div className="relative">
-                  <select className="w-full bg-[#161a22] border border-slate-700/80 rounded-xl px-5 py-3.5 text-sm text-slate-300 appearance-none focus:outline-none focus:border-sky-400 focus:ring-1 focus:ring-sky-400 transition-colors pr-10">
-                    <option className="bg-[#161a22] text-slate-400" disabled selected value="">Modalidad o Ubicación</option>
+                  <select defaultValue="" className="w-full bg-[#161a22] border border-slate-700/80 rounded-xl px-5 py-3.5 text-sm text-slate-300 appearance-none focus:outline-none focus:border-sky-400 focus:ring-1 focus:ring-sky-400 transition-colors pr-10">
+                    <option className="bg-[#161a22] text-slate-400" disabled value="">Modalidad o Ubicación</option>
                     <option className="bg-[#161a22] text-white" value="remote">100% Online / Remoto en Vivo</option>
                     <option className="bg-[#161a22] text-white" value="madrid">Campus Madrid</option>
                     <option className="bg-[#161a22] text-white" value="barcelona">Hub Barcelona</option>
@@ -408,7 +391,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      {/* END: Section 2 */}
 
       <footer className="w-full py-6 px-6 md:px-12 text-right border-t border-slate-900/60 bg-[#06080b]">
         <span className="text-xs text-slate-500 font-normal">Onyx © 2026. Todos los derechos reservados.</span>
