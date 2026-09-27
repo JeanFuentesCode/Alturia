@@ -17,17 +17,17 @@ export default function HomePage() {
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
       {/* Cabecera Principal */}
-      <header className="w-full pt-4 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+      <header className="w-full pt-6 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto grid grid-cols-3 items-center">
           
-          {/* Contenedor del Logo Limpio sin resplandores */}
+          {/* Contenedor del Logo */}
           <div className="flex items-center justify-start relative select-none pointer-events-none">
-            <div className="relative z-10 block h-[160px] w-[580px]">
+            <div className="relative z-10 block h-[52px] w-[190px]">
               <Image 
                 src={logo} 
                 alt="Onyx Studio Logo" 
-                width={580} 
-                height={160} 
+                width={190} 
+                height={52} 
                 className="h-full w-full object-contain"
                 priority
               />
@@ -35,7 +35,7 @@ export default function HomePage() {
           </div>
 
           {/* Menú de Navegación Centrado */}
-          <nav className="flex items-center justify-center space-x-8 text-[15px] font-medium tracking-wide text-slate-300 bg-transparent -mt-8">
+          <nav className="flex items-center justify-center space-x-7 text-[14px] font-medium tracking-normal text-slate-300 bg-transparent">
             <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
             <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
             <a className="hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
@@ -44,24 +44,24 @@ export default function HomePage() {
           </nav>
 
           {/* Botones de Acción */}
-          <div className="flex items-center justify-end space-x-6 justify-self-end -mt-8 z-10">
-            <a className="text-[15px] font-medium text-slate-200 hover:text-white transition-colors tracking-normal" href="#">
+          <div className="flex items-center justify-end space-x-6 justify-self-end mt-1 z-10">
+            <a className="text-[14px] font-medium text-slate-200 hover:text-white transition-colors tracking-normal" href="#">
               Registrarse
             </a>
-            <a className="gradient-slate-button text-slate-950 font-bold text-[15px] px-8 py-3 rounded-2xl transition-all duration-300 hover:opacity-95 shadow-lg shadow-sky-500/20 tracking-normal block" href="#">
+            <a className="gradient-slate-button text-slate-950 font-semibold text-[14px] px-6 py-2.5 rounded-2xl transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/10 tracking-normal block" href="#">
               Iniciar Sesión
             </a>
           </div>
         </div>
       </header>
 
-      {/* Contenido principal (Hero) con alturas optimizadas */}
-      <section className="flex-grow flex flex-col justify-between h-[calc(100vh-180px)] pt-2 pb-6 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
+      {/* Contenido principal (Hero) */}
+      <section className="flex-grow flex flex-col justify-between h-[calc(100vh-100px)] pt-12 pb-6 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
         <div className="max-w-7xl mx-auto w-full z-10 flex-grow flex flex-col justify-between">
-          <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-2">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.08] text-left font-display">
+          <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-6">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tighter text-white leading-[1.08] text-left font-sans">
               Automatiza tu negocio <br />
               <span className="gradient-slate-text">con software a medida</span>,<br />
               trabaja sin tareas manuales
@@ -70,7 +70,6 @@ export default function HomePage() {
               Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
             </p>
             
-            {/* Botón Rediseñado según la Referencia con los colores originales */}
             <div className="pt-2">
               <a className="inline-flex items-center justify-between pl-6 pr-2 py-2 rounded-full border border-slate-800 bg-[#080a0d] hover:border-slate-500 transition-all duration-300 group min-w-[260px] shadow-xl" href="#benefits">
                 <span className="text-white text-sm sm:text-base font-medium tracking-wide">
@@ -86,18 +85,18 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Números fijos al final de la pantalla inicial */}
-          <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-6 mt-auto pb-2">
+          {/* Números tocando firmemente el final */}
+          <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-6 mt-auto pb-4">
             <div className="text-left">
-              <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
+              <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-sans">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
               <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Sistemas desplegados</p>
             </div>
             <div className="text-left">
-              <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">99.9<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
+              <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-sans">99.9<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
               <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Uptime de automatización</p>
             </div>
             <div className="text-left">
-              <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">40<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
+              <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-sans">40<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">%</span></div>
               <p className="text-gray-300 text-xs sm:text-sm font-medium mt-1">Ahorro en tiempo manual</p>
             </div>
           </div>
@@ -109,7 +108,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <p className="text-sky-400 font-semibold text-sm md:text-base tracking-wider uppercase">¿Por Qué Elegirnos?</p>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mt-3 font-display">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mt-3 font-sans">
               Beneficios de nuestro programa
             </h2>
           </div>
@@ -123,7 +122,7 @@ export default function HomePage() {
             ].map((item, i) => (
               <div key={i} className="glass-card rounded-2xl p-7 flex flex-col justify-between transition-all duration-300">
                 <div>
-                  <h3 className="text-xl font-bold text-white mb-4 leading-snug font-display">{item.title}</h3>
+                  <h3 className="text-xl font-bold text-white mb-4 leading-snug font-sans">{item.title}</h3>
                   <p className="text-slate-400 text-sm leading-relaxed">{item.desc}</p>
                 </div>
                 <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-semibold text-sky-400">
@@ -164,7 +163,7 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-6">
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-6 font-display">
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-6 font-sans">
                 ¡Comienza Tu Automatización Hoy!
               </h3>
               <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
