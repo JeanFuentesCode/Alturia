@@ -16,8 +16,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      {/* Header - Posicionado arriba con tamaño óptimo */}
-      <header className="w-full pt-1 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+      <header className="w-full pt-2 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-4">
           
           <div className="flex items-center -ml-2">
@@ -26,12 +25,12 @@ export default function HomePage() {
               alt="Onyx Studio Logo" 
               width={160} 
               height={44} 
-              className="h-[120px] md:h-[140px] w-auto object-contain block"
+              className="h-[140px] w-auto object-contain block"
               priority
             />
           </div>
 
-          <nav className="flex items-center space-x-10 text-base md:text-lg font-bold tracking-tight">
+          <nav className="flex items-center space-x-10 text-lg md:text-xl font-bold tracking-tight">
             <a className="gradient-slate-text transition-colors duration-200" href="#">Inicio</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
@@ -39,19 +38,17 @@ export default function HomePage() {
             <a className="text-gray-300 hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
           </nav>
 
-          {/* Botones estilizados según la imagen de referencia */}
           <div className="flex items-center space-x-8">
-            <a className="text-base md:text-lg font-bold text-white hover:text-gray-200 transition-colors tracking-tight" href="#">
+            <a className="text-lg md:text-xl font-bold text-white hover:text-gray-200 transition-colors tracking-tight" href="#">
               Registrarse
             </a>
-            <a className="bg-gradient-to-br from-green-300 via-lime-200 to-emerald-200 text-neutral-900 font-bold text-base md:text-lg px-8 py-3.5 rounded-2xl transition-all duration-300 hover:opacity-95 shadow-md shadow-lime-500/10 tracking-tight block" href="#">
+            <a className="gradient-slate-button text-slate-950 font-bold text-lg px-8 py-3.5 rounded-2xl transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/20 tracking-tight block" href="#">
               Iniciar Sesión
             </a>
           </div>
         </div>
       </header>
 
-      {/* Hero Section - Maximizada al primer pliegue */}
       <section className="flex-grow flex items-center min-h-[calc(100vh-80px)] pt-0 pb-8 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
@@ -93,7 +90,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Beneficios */}
       <section className="py-20 px-6 md:px-12 lg:px-16 relative bg-[#090c10] border-t border-slate-900/60" id="benefits">
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center max-w-2xl mx-auto mb-16">
@@ -125,7 +121,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Formulario y Contacto */}
       <section className="py-16 md:py-24 px-6 md:px-12 lg:px-16 bg-[#06080b] relative" id="contact-section">
         <div className="max-w-7xl mx-auto rounded-3xl bg-[#0f131a] border border-slate-800/80 p-8 sm:p-12 lg:p-16 shadow-2xl relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 relative z-10">
