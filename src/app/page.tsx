@@ -1,20 +1,26 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight, Hexagon, Layers, Code, Sparkles, ExternalLink } from 'lucide-react';
+import { ArrowRight, Layers, Code, Hexagon, ExternalLink } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import placeholderImages from '@/app/lib/placeholder-images.json';
+import logoImg from '@/assets/logo.webp';
 
 export default function HomePage() {
   return (
     <div className="min-h-screen bg-[#030304] text-white">
-      {/* Navegación Limpia y Profesional */}
+      {/* Navegación */}
       <nav className="sticky top-0 w-full z-50 bg-[#030304]/80 backdrop-blur-md border-b border-white/5">
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 font-semibold tracking-wider text-sm uppercase">
-            {/* Isotipo inspirado en tu cristal geométrico cian */}
-            <div className="relative w-7 h-7 flex items-center justify-center">
-              <Hexagon className="w-7 h-7 text-primary fill-primary/10 absolute animate-pulse" />
-              <div className="w-2 h-2 bg-primary rounded-full" />
+            <div className="relative w-8 h-8 flex items-center justify-center">
+              <Image 
+                src={logoImg} 
+                alt="Onyx Design Logo" 
+                width={32} 
+                height={32} 
+                className="object-contain"
+                priority
+              />
             </div>
             <span>Onyx <span className="text-primary">Design</span></span>
           </Link>
@@ -34,12 +40,12 @@ export default function HomePage() {
       </nav>
 
       <main>
-        {/* Hero Section Simplificado y de Alto Impacto */}
+        {/* Hero Section */}
         <section className="relative pt-24 pb-20 lg:pt-36 lg:pb-32 overflow-hidden">
           <div className="container mx-auto px-6">
             <div className="max-w-4xl space-y-6">
               <div className="inline-flex items-center gap-2 border border-primary/20 px-3 py-1 text-[10px] tracking-widest uppercase text-primary bg-primary/5 rounded-sm">
-                <Sparkles className="w-3 h-3" /> Estudio de Diseño y Desarrollo Web Premium
+                Estudio de Diseño y Desarrollo Web Premium
               </div>
               <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.05] text-gradient-cyan">
                 Diseño digital de alta precisión para marcas exigentes.
@@ -61,7 +67,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Sección de Servicios - Estricta y Centrada */}
+        {/* Sección de Servicios */}
         <section id="servicios" className="py-24 border-t border-white/5 bg-[#060608]">
           <div className="container mx-auto px-6">
             <div className="max-w-xl mb-16">
@@ -103,7 +109,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Portafolio Limpio y Equilibrado */}
+        {/* Portafolio */}
         <section id="proyectos" className="py-24 bg-[#030304]">
           <div className="container mx-auto px-6">
             <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-4">
@@ -153,7 +159,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Sección de Contacto Directa y Seria */}
+        {/* Sección de Contacto */}
         <section id="contacto" className="py-24 border-t border-white/5 bg-[#060608]">
           <div className="container mx-auto px-6 max-w-4xl text-center space-y-6">
             <h2 className="text-3xl sm:text-5xl font-bold tracking-tight">Hablemos de tu proyecto</h2>
@@ -169,7 +175,7 @@ export default function HomePage() {
         </section>
       </main>
 
-      {/* Footer Minimalista de Verdad */}
+      {/* Footer */}
       <footer className="py-12 border-t border-white/5 bg-[#030304] text-xs text-white/40">
         <div className="container mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
           <div className="flex items-center gap-2 font-medium text-white/80">
