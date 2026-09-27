@@ -22,7 +22,6 @@ export default function HomePage() {
           
           {/* Contenedor del Logo Limpio sin resplandores */}
           <div className="flex items-center justify-start relative select-none pointer-events-none">
-            {/* Logo de Onyx Studio */}
             <div className="relative z-10 block h-[160px] w-[580px]">
               <Image 
                 src={logo} 
@@ -61,22 +60,28 @@ export default function HomePage() {
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
         <div className="max-w-7xl mx-auto w-full z-10 flex-grow flex flex-col justify-between">
-          <div className="max-w-3xl flex flex-col items-start text-left space-y-5 pt-2">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] text-left">
+          <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-2">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.08] text-left font-display">
               Automatiza tu negocio <br />
-              <span className="gradient-slate-text font-display">con software a medida</span>, trabaja sin tareas manuales
+              <span className="gradient-slate-text">con software a medida</span>,<br />
+              trabaja sin tareas manuales
             </h1>
-            <p className="text-gray-300 text-base sm:text-lg font-normal max-w-2xl leading-relaxed text-left">
+            <p className="text-slate-400 text-sm sm:text-base font-normal max-w-xl leading-relaxed text-left tracking-wide">
               Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
             </p>
             
-            <div className="pt-1">
-              <a className="group relative inline-flex items-center gap-3 px-6 py-3 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-400 transition-all duration-300 shadow-lg shadow-sky-950/40 overflow-hidden" href="#benefits">
-                <span className="relative z-10 text-white text-sm sm:text-base font-bold">Explorar Soluciones</span>
-                <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-sky-400 relative z-10 transition-transform duration-300 group-hover:translate-x-1">
-                  <line x1="5" x2="19" y1="12" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
+            {/* Botón Rediseñado según la Referencia con los colores originales */}
+            <div className="pt-2">
+              <a className="inline-flex items-center justify-between pl-6 pr-2 py-2 rounded-full border border-slate-800 bg-[#080a0d] hover:border-slate-500 transition-all duration-300 group min-w-[260px] shadow-xl" href="#benefits">
+                <span className="text-white text-sm sm:text-base font-medium tracking-wide">
+                  Explorar Soluciones
+                </span>
+                <div className="w-9 h-9 rounded-full gradient-slate-button flex items-center justify-center ml-4 transition-transform duration-300 group-hover:scale-105">
+                  <svg fill="none" height="16" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} viewBox="0 0 24 24" width="16" className="text-slate-950">
+                    <line x1="5" x2="19" y1="12" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </div>
               </a>
             </div>
           </div>

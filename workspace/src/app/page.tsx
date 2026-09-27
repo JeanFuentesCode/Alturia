@@ -20,26 +20,21 @@ export default function HomePage() {
       <header className="w-full pt-6 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto grid grid-cols-3 items-center">
           
-          {/* Contenedor del Logo con Resplandor de Alta Intensidad e Independiente */}
+          {/* Contenedor del Logo */}
           <div className="flex items-center justify-start relative select-none pointer-events-none">
-            {/* Capa de resplandor externo amplio */}
-            <div className="absolute -left-12 -top-16 w-72 h-72 bg-sky-500/35 blur-[55px] rounded-full mix-blend-screen opacity-100 z-0"></div>
-            {/* Capa de resplandor interno intenso */}
-            <div className="absolute -left-4 -top-6 w-48 h-48 bg-cyan-400/45 blur-[25px] rounded-full mix-blend-screen opacity-90 z-0"></div>
-            
             <div className="relative z-10 block h-[52px] w-[190px]">
               <Image 
                 src={logo} 
                 alt="Onyx Studio Logo" 
                 width={190} 
                 height={52} 
-                className="h-full w-full object-contain filter drop-shadow-[0_0_25px_rgba(56,189,248,0.65)]"
+                className="h-full w-full object-contain"
                 priority
               />
             </div>
           </div>
 
-          {/* Menú de Navegación Centrado estilo Referencia (Capitalizado, limpio, peso medio) */}
+          {/* Menú de Navegación Centrado */}
           <nav className="flex items-center justify-center space-x-7 text-[14px] font-medium tracking-normal text-slate-300 bg-transparent">
             <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
             <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
@@ -48,7 +43,7 @@ export default function HomePage() {
             <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
           </nav>
 
-          {/* Botones de Acción Alineados y Ligeramente Bajados */}
+          {/* Botones de Acción */}
           <div className="flex items-center justify-end space-x-6 justify-self-end mt-1 z-10">
             <a className="text-[14px] font-medium text-slate-200 hover:text-white transition-colors tracking-normal" href="#">
               Registrarse
@@ -65,28 +60,32 @@ export default function HomePage() {
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
         <div className="max-w-7xl mx-auto w-full z-10 flex-grow flex flex-col justify-between">
-          {/* Texto con separación armónica del encabezado */}
-          <div className="max-w-3xl flex flex-col items-start text-left space-y-6 pt-12">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] text-left">
+          <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-12">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.08] text-left font-display">
               Automatiza tu negocio <br />
-              <span className="gradient-slate-text font-display">con software a medida</span>, trabaja sin tareas manuales
+              <span className="gradient-slate-text">con software a medida</span>,<br />
+              trabaja sin tareas manuales
             </h1>
-            <p className="text-gray-300 text-base sm:text-lg font-normal max-w-2xl leading-relaxed text-left">
+            <p className="text-slate-400 text-sm sm:text-base font-normal max-w-xl leading-relaxed text-left tracking-wide">
               Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
             </p>
             
             <div className="pt-2">
-              <a className="group relative inline-flex items-center gap-3 px-6 py-3 rounded-full border border-slate-700/80 bg-slate-950/70 backdrop-blur hover:border-slate-400 transition-all duration-300 shadow-lg shadow-sky-950/40 overflow-hidden" href="#benefits">
-                <span className="relative z-10 text-white text-sm sm:text-base font-bold">Explorar Soluciones</span>
-                <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-sky-400 relative z-10 transition-transform duration-300 group-hover:translate-x-1">
-                  <line x1="5" x2="19" y1="12" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
+              <a className="inline-flex items-center justify-between pl-6 pr-2 py-2 rounded-full border border-slate-800 bg-[#080a0d] hover:border-slate-500 transition-all duration-300 group min-w-[260px] shadow-xl" href="#benefits">
+                <span className="text-white text-sm sm:text-base font-medium tracking-wide">
+                  Explorar Soluciones
+                </span>
+                <div className="w-9 h-9 rounded-full gradient-slate-button flex items-center justify-center ml-4 transition-transform duration-300 group-hover:scale-105">
+                  <svg fill="none" height="16" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} viewBox="0 0 24 24" width="16" className="text-slate-950">
+                    <line x1="5" x2="19" y1="12" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </div>
               </a>
             </div>
           </div>
 
-          {/* Números tocando firmemente el final de la primera pantalla */}
+          {/* Números tocando firmemente el final */}
           <div className="w-full max-w-2xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-6 mt-auto pb-4">
             <div className="text-left">
               <div className="text-2xl sm:text-4xl font-extrabold gradient-slate-text tracking-tight font-display">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
