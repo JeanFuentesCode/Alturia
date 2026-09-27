@@ -19,10 +19,10 @@ export default function HomePage() {
       <header className="w-full py-7 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           
-          {/* Logo Original de Assets */}
+          {/* Logo Original de Assets corregido con Leading Slash para Next.js */}
           <div className="flex items-center">
             <Image 
-              src="src/assets/logo.webp" 
+              src="/src/assets/logo.webp" 
               alt="Onyx Studio Logo" 
               width={160} 
               height={45} 
