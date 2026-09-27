@@ -69,27 +69,24 @@ export default function HomePage() {
               </p>
               
               <div className="pt-4">
-                <a className="inline-flex items-center justify-between pl-8 pr-0 py-0 rounded-full border border-slate-800/80 bg-[#080a0d] hover:border-sky-400 transition-all duration-500 group min-w-[310px] shadow-2xl relative overflow-hidden h-14" href="#benefits">
-                  {/* Capa de inundación azul de derecha a izquierda que en reposo hace de división exacta */}
-                  <div className="absolute inset-0 bg-sky-400 transition-transform duration-500 ease-out translate-x-[calc(100%-3.5rem)] group-hover:translate-x-0 z-0" />
+                <a className="inline-flex items-center justify-start pl-8 rounded-full border border-slate-800/80 bg-[#080a0d] hover:border-sky-400 transition-all duration-500 group min-w-[310px] shadow-2xl relative overflow-hidden h-14" href="#benefits">
                   
-                  <span className="relative z-10 text-white group-hover:text-slate-950 transition-colors duration-500 text-sm font-semibold tracking-wide select-none">
+                  {/* Círculo azul uniforme que se expande deslizando hacia la izquierda al hacer hover */}
+                  <div className="absolute right-0 top-0 w-14 h-14 rounded-full bg-sky-400 transition-all duration-500 ease-out group-hover:w-full z-0" />
+                  
+                  {/* Texto que desaparece con transicion y desvanecimiento al hacer hover */}
+                  <span className="relative z-10 text-white group-hover:opacity-0 group-hover:-translate-x-4 transition-all duration-500 text-sm font-semibold tracking-wide select-none">
                     Explorar Soluciones
                   </span>
                   
-                  {/* Contenedor de la flecha animada que comparte la curvatura exacta */}
-                  <div className="relative z-10 w-14 h-14 flex items-center justify-center text-slate-950 overflow-hidden flex-shrink-0">
-                    {/* Flecha Inicial saliendo hacia la izquierda */}
-                    <svg fill="none" height="20" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} viewBox="0 0 24 24" width="20" className="group-hover:-translate-x-8 group-hover:opacity-0 transition-all duration-500 absolute transform">
-                      <line x1="5" x2="19" y1="12" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                    {/* Flecha de Hover entrando desde la derecha al centro */}
-                    <svg fill="none" height="20" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} viewBox="0 0 24 24" width="20" className="opacity-0 translate-x-8 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500 absolute transform">
+                  {/* Contenedor de la flecha que se desplaza exactamente hacia el centro del botón */}
+                  <div className="absolute right-0 top-0 w-14 h-14 flex items-center justify-center text-slate-950 transition-all duration-500 ease-out group-hover:right-[calc(50%-1.75rem)] z-10">
+                    <svg fill="none" height="20" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} viewBox="0 0 24 24" width="20">
                       <line x1="5" x2="19" y1="12" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
                     </svg>
                   </div>
+
                 </a>
               </div>
             </div>
