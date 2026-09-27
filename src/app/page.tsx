@@ -1,4 +1,3 @@
-
 import Image from 'next/image';
 import Link from 'next/link';
 import { LayoutGrid, Palette, Terminal, ArrowRight, Github, Instagram, Linkedin, Mail } from 'lucide-react';
