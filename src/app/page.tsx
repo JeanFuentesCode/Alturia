@@ -16,7 +16,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      {/* Header - Anclado arriba (se queda atrás al bajar) */}
+      {/* Header - Anclado arriba */}
       <header className="w-full py-7 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           
@@ -48,7 +48,7 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* Hero Section - Ocupa el 100% del Viewport */}
+      {/* Hero Section */}
       <section className="flex-grow flex items-center min-h-[calc(100vh-104px)] pt-2 pb-16 md:pb-24 lg:pb-28 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
