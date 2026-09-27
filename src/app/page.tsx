@@ -16,9 +16,11 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      {/* Primera Pantalla (Hero) */}
+      {/* Primera Pantalla (Hero) con Punto de Iluminación en el Lado Derecho */}
       <div className="min-h-screen flex flex-col justify-between relative bg-[#080a0d]">
-        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/5 blur-[140px] pointer-events-none -z-0"></div>
+        {/* Iluminación ambiental lado derecho */}
+        <div className="absolute top-1/3 right-0 w-[500px] md:w-[700px] h-[400px] bg-sky-500/10 blur-[130px] pointer-events-none rounded-full -z-0 translate-x-1/4"></div>
+        <div className="absolute top-1/4 left-1/4 w-[400px] h-[300px] bg-sky-500/5 blur-[120px] pointer-events-none -z-0"></div>
 
         <header className="w-full pt-8 pb-4 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 items-center gap-4">
@@ -115,12 +117,15 @@ export default function HomePage() {
         </section>
       </div>
 
-      {/* Sección de Beneficios (Estilo Referencia) */}
+      {/* Sección de Beneficios con Punto de Iluminación en el Lado Izquierdo */}
       <section className="py-24 px-6 md:px-12 lg:px-16 relative bg-[#080a0d]" id="benefits">
+        {/* Iluminación ambiental lado izquierdo */}
+        <div className="absolute top-1/2 left-0 -translate-y-1/2 w-[500px] h-[500px] bg-sky-500/10 blur-[140px] pointer-events-none rounded-full -z-0 -translate-x-1/3"></div>
+
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <p className="text-[#c0ff72] font-semibold text-xs md:text-sm tracking-[0.2em] mb-4">¿Por Qué Onyx Studio?</p>
-            <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white">
+            <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white font-sans">
               Beneficios de nuestro programa
             </h2>
           </div>
@@ -153,8 +158,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Sección de Contacto */}
+      {/* Sección de Contacto con Punto de Iluminación en el Lado Derecho */}
       <section className="py-20 md:py-28 px-6 md:px-12 lg:px-16 bg-[#080a0d] relative" id="contact-section">
+        {/* Iluminación ambiental lado derecho */}
+        <div className="absolute bottom-1/4 right-0 w-[550px] h-[550px] bg-sky-500/10 blur-[150px] pointer-events-none rounded-full -z-0 translate-x-1/3"></div>
+
         <div className="max-w-7xl mx-auto rounded-[2.5rem] bg-[#0f131a] border border-slate-800/80 p-8 sm:p-14 lg:p-16 shadow-2xl relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 relative z-10">
             <div className="lg:col-span-6 flex flex-col justify-between">
@@ -181,7 +189,7 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-6">
-              <h3 className="text-2xl sm:text-3xl font-bold text-white mb-8 tracking-tight">
+              <h3 className="text-2xl sm:text-3xl font-bold text-white mb-8 tracking-tight font-sans">
                 ¡Comienza Hoy!
               </h3>
               <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
