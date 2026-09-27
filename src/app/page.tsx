@@ -17,30 +17,31 @@ export default function HomePage() {
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
       {/* Cabecera Principal */}
-      <header className="w-full pt-6 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+      <header className="w-full pt-4 pb-2 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto grid grid-cols-3 items-center">
           
-          {/* Contenedor del Logo con Resplandor de Alta Intensidad e Independiente */}
+          {/* Contenedor del Logo con Resplandor de Alta Intensidad y Posicionado a la Derecha */}
           <div className="flex items-center justify-start relative select-none pointer-events-none">
-            {/* Capa de resplandor externo amplio */}
-            <div className="absolute -left-12 -top-16 w-72 h-72 bg-sky-500/35 blur-[55px] rounded-full mix-blend-screen opacity-100 z-0"></div>
-            {/* Capa de resplandor interno intenso */}
-            <div className="absolute -left-4 -top-6 w-48 h-48 bg-cyan-400/45 blur-[25px] rounded-full mix-blend-screen opacity-90 z-0"></div>
+            {/* Capa de resplandor externo amplio desplazada a la derecha */}
+            <div className="absolute left-24 -top-12 w-[450px] h-64 bg-sky-500/40 blur-[70px] rounded-full mix-blend-screen opacity-100 z-0"></div>
+            {/* Capa de resplandor interno intenso desplazada a la derecha */}
+            <div className="absolute left-32 -top-4 w-[350px] h-40 bg-cyan-400/50 blur-[30px] rounded-full mix-blend-screen opacity-95 z-0"></div>
             
-            <div className="relative z-10 block h-[90px] w-[330px]">
+            {/* Logo masivo */}
+            <div className="relative z-10 block h-[160px] w-[580px]">
               <Image 
                 src={logo} 
                 alt="Onyx Studio Logo" 
-                width={330} 
-                height={90} 
-                className="h-full w-full object-contain filter drop-shadow-[0_0_25px_rgba(56,189,248,0.65)]"
+                width={580} 
+                height={160} 
+                className="h-full w-full object-contain filter drop-shadow-[0_0_35px_rgba(56,189,248,0.7)]"
                 priority
               />
             </div>
           </div>
 
-          {/* Menú de Navegación Centrado estilo Referencia (Capitalizado, limpio, peso medio) */}
-          <nav className="flex items-center justify-center space-x-7 text-[14px] font-medium tracking-normal text-slate-300 bg-transparent">
+          {/* Menú de Navegación Centrado estilo Referencia */}
+          <nav className="flex items-center justify-center space-x-7 text-[15px] font-medium tracking-normal text-slate-300 bg-transparent -mt-8">
             <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
             <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
             <a className="hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
@@ -48,12 +49,12 @@ export default function HomePage() {
             <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
           </nav>
 
-          {/* Botones de Acción Alineados y Ligeramente Bajados */}
-          <div className="flex items-center justify-end space-x-6 justify-self-end mt-1 z-10">
-            <a className="text-[14px] font-medium text-slate-200 hover:text-white transition-colors tracking-normal" href="#">
+          {/* Botones de Acción Alineados y Elevados */}
+          <div className="flex items-center justify-end space-x-6 justify-self-end -mt-8 z-10">
+            <a className="text-[15px] font-medium text-slate-200 hover:text-white transition-colors tracking-normal" href="#">
               Registrarse
             </a>
-            <a className="gradient-slate-button text-slate-950 font-semibold text-[14px] px-6 py-2.5 rounded-2xl transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/10 tracking-normal block" href="#">
+            <a className="gradient-slate-button text-slate-950 font-bold text-[15px] px-7 py-3 rounded-2xl transition-all duration-300 hover:opacity-95 shadow-lg shadow-sky-500/20 tracking-normal block" href="#">
               Iniciar Sesión
             </a>
           </div>
@@ -61,12 +62,12 @@ export default function HomePage() {
       </header>
 
       {/* Contenido principal (Hero) */}
-      <section className="flex-grow flex flex-col justify-between h-[calc(100vh-100px)] pt-24 pb-6 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
+      <section className="flex-grow flex flex-col justify-between h-[calc(100vh-100px)] pt-12 pb-6 px-6 md:px-12 lg:px-16 relative" data-purpose="hero-content">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/10 blur-[140px] pointer-events-none -z-0"></div>
         
         <div className="max-w-7xl mx-auto w-full z-10 flex-grow flex flex-col justify-between">
-          {/* Texto con separación armónica del encabezado */}
-          <div className="max-w-3xl flex flex-col items-start text-left space-y-6 pt-12">
+          {/* Texto principal con separación del logo */}
+          <div className="max-w-3xl flex flex-col items-start text-left space-y-6 pt-16">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] text-left">
               Automatiza tu negocio <br />
               <span className="gradient-slate-text font-display">con software a medida</span>, trabaja sin tareas manuales
