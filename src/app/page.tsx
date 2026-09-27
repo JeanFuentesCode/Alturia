@@ -27,12 +27,12 @@ export default function HomePage() {
             {/* Capa de resplandor interno intenso */}
             <div className="absolute -left-4 -top-6 w-48 h-48 bg-cyan-400/45 blur-[25px] rounded-full mix-blend-screen opacity-90 z-0"></div>
             
-            <div className="relative z-10 block h-[52px] w-[190px]">
+            <div className="relative z-10 block h-[90px] w-[330px]">
               <Image 
                 src={logo} 
                 alt="Onyx Studio Logo" 
-                width={190} 
-                height={52} 
+                width={330} 
+                height={90} 
                 className="h-full w-full object-contain filter drop-shadow-[0_0_25px_rgba(56,189,248,0.65)]"
                 priority
               />
@@ -117,7 +117,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { title: "Garantía de Resultados", desc: "Optimizamos tus flujos de trabajo con software que realmente funciona, o ajustamos hasta lograrlo." },
-              { title: "Pagos Flexibles", desc: "Modelos de inversión adaptados al tamaño de tu negocio and retorno de inversión claro." },
+              { title: "Pagos Flexibles", desc: "Modelos de inversión adaptados al tamaño de tu negocio y retorno de inversión claro." },
               { title: "Arquitectura Cloud", desc: "Sistemas escalables y seguros en la nube para que nunca te detengas por fallos técnicos." },
               { title: "Soporte Continuo", desc: "Acompañamiento técnico 24/7 tras el despliegue para asegurar que todo fluya correctamente." }
             ].map((item, i) => (
