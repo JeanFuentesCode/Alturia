@@ -19,21 +19,21 @@ export default function HomePage() {
       <div className="min-h-screen flex flex-col justify-between relative">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/5 blur-[140px] pointer-events-none -z-0"></div>
 
-        <header className="w-full pt-8 pb-4 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
-          <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
+        <header className="w-full pt-10 pb-4 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
+          <div className="max-w-7xl mx-auto flex items-center justify-between gap-8">
             
-            <div className="flex items-center justify-start relative select-none flex-shrink-0 w-64 h-20">
+            <div className="flex items-center justify-start relative select-none flex-shrink-0 w-80 h-24">
               <Image 
                 src={logo} 
                 alt="Onyx Studio Logo" 
-                width={320} 
-                height={90} 
-                className="absolute left-0 h-20 w-auto max-w-none object-contain object-left"
+                width={360} 
+                height={110} 
+                className="h-full w-full object-contain object-left"
                 priority
               />
             </div>
 
-            <nav className="hidden lg:flex items-center justify-center space-x-8 text-sm font-medium text-slate-300 bg-transparent">
+            <nav className="hidden lg:flex items-center justify-center space-x-10 text-base font-semibold text-slate-300 bg-transparent">
               <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
               <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
               <a className="hover:text-white transition-colors duration-200" href="#benefits">Servicios</a>
@@ -41,11 +41,11 @@ export default function HomePage() {
               <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
             </nav>
 
-            <div className="flex items-center justify-end space-x-6 flex-shrink-0">
-              <a className="text-sm font-medium text-slate-200 hover:text-white transition-colors" href="#">
+            <div className="flex items-center justify-end space-x-8 flex-shrink-0">
+              <a className="text-base font-semibold text-slate-200 hover:text-white transition-colors" href="#">
                 Registrarse
               </a>
-              <a className="gradient-slate-button text-slate-950 font-semibold text-sm px-6 py-2.5 rounded-full transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/10 block" href="#">
+              <a className="gradient-slate-button text-slate-950 font-bold text-base px-8 py-3.5 rounded-full transition-all duration-300 hover:opacity-95 shadow-md shadow-sky-500/10 block" href="#">
                 Iniciar Sesión
               </a>
             </div>
@@ -55,7 +55,7 @@ export default function HomePage() {
         <section className="flex-grow flex flex-col justify-between pt-4 pb-0 px-6 md:px-12 lg:px-16 relative z-10" data-purpose="hero-content">
           <div className="max-w-7xl mx-auto w-full flex-grow flex flex-col justify-between">
             
-            <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-8">
+            <div className="max-w-4xl flex flex-col items-start text-left space-y-6 pt-6">
               <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tighter text-white leading-[1.1] text-left font-sans">
                 Automatiza tu negocio <br />
                 <span className="gradient-slate-text">con software a medida</span>,<br />
