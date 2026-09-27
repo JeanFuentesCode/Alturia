@@ -12,12 +12,12 @@ export default function HomePage() {
       <nav className="sticky top-0 w-full z-50 bg-[#030304]/80 backdrop-blur-md border-b border-white/5">
         <div className="container mx-auto px-6 py-2 flex items-center justify-between">
           <Link href="/" className="flex items-center">
-            <div className="relative w-40 h-24 flex items-center justify-start overflow-hidden">
+            <div className="relative w-32 h-20 flex items-center justify-start overflow-hidden">
               <Image 
                 src={logoImg} 
                 alt="Onyx Design Logo" 
-                width={160} 
-                height={160} 
+                width={128} 
+                height={128} 
                 className="object-contain"
                 priority
               />
