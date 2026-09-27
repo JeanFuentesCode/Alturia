@@ -1,59 +1,21 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect } from 'react';
 
 export default function HomePage() {
   const [isMounted, setIsMounted] = useState(false);
-  const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     setIsMounted(true);
-    
-    const handleMouseMove = (e: MouseEvent) => {
-      if (containerRef.current) {
-        containerRef.current.style.setProperty('--mouse-x', `${e.clientX}px`);
-        containerRef.current.style.setProperty('--mouse-y', `${e.clientY}px`);
-      }
-    };
-
-    window.addEventListener('mousemove', handleMouseMove);
-    return () => window.removeEventListener('mousemove', handleMouseMove);
   }, []);
 
   return (
-    <div 
-      ref={containerRef}
-      className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-hidden"
-      style={{
-        '--mouse-x': '-999px',
-        '--mouse-y': '-999px',
-      } as React.CSSProperties}
-    >
-      {isMounted && (
-        <div 
-          className="fixed pointer-events-none z-30 w-[750px] h-[750px] rounded-full opacity-75 blur-[100px] will-change-transform"
-          style={{
-            background: 'radial-gradient(circle, rgba(56, 189, 248, 0.22) 0%, rgba(96, 165, 250, 0.08) 50%, transparent 75%)',
-            transform: 'translate3d(calc(var(--mouse-x) - 375px), calc(var(--mouse-y) - 375px), 0)',
-          }}
-        />
-      )}
-
+    <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-hidden">
+      
       <header className="w-full py-7 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           
-          <a className="relative flex items-center gap-3.5 text-3xl font-extrabold tracking-tight text-white group" href="#">
-            <div className="absolute inset-0 bg-sky-500/40 blur-3xl rounded-full scale-175 opacity-90 animate-pulse pointer-events-none"></div>
-            
-            <span className="inline-flex items-center justify-center relative z-10 transform scale-125">
-              <svg fill="none" height="32" viewBox="0 0 34 26" width="40" xmlns="http://www.w3.org/2000/svg">
-                <rect fill="#38bdf8" height="9" rx="1.5" width="9" x="0" y="3"></rect>
-                <rect fill="#60a5fa" fillOpacity={0.8} height="9" rx="1.5" width="9" x="11" y="3"></rect>
-                <rect fill="#94a3b8" height="9" rx="1.5" width="9" x="6" y="14"></rect>
-              </svg>
-            </span>
-            <span className="text-3xl font-black tracking-tight text-white font-sans relative z-10">Onyx</span>
-          </a>
+          <div className="w-10 h-10 invisible" />
 
           <nav className="hidden lg:flex items-center space-x-8 text-sm font-medium">
             <a className="gradient-slate-text font-semibold transition-colors duration-200" href="#">Inicio</a>
@@ -83,7 +45,7 @@ export default function HomePage() {
               <span className="gradient-slate-text font-display">con software a medida</span>, trabaja sin tareas manuales
             </h1>
             <p className="text-gray-300 text-base sm:text-lg font-normal max-w-2xl leading-relaxed text-left">
-              Onyx Studio desarrolla sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
+              Desarrollamos sistemas para pedidos, citas e inventario. Más tiempo para tu negocio, menos esfuerzo.
             </p>
             
             <div className="pt-2">
@@ -326,25 +288,11 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-6 flex flex-col justify-between">
-              <div className="flex justify-end mb-6 relative">
-                <a className="relative flex items-center gap-3 text-3xl font-extrabold tracking-tight text-white group" href="#">
-                  <div className="absolute inset-0 bg-sky-500/40 blur-3xl rounded-full scale-175 opacity-80 animate-pulse pointer-events-none"></div>
-                  <span className="inline-flex items-center justify-center transform scale-110">
-                    <svg fill="none" height="26" viewBox="0 0 34 26" width="34" xmlns="http://www.w3.org/2000/svg">
-                      <rect fill="#38bdf8" height="9" rx="1.5" width="9" x="0" y="3"></rect>
-                      <rect fill="#60a5fa" fillOpacity={0.8} height="9" rx="1.5" width="9" x="11" y="3"></rect>
-                      <rect fill="#94a3b8" height="9" rx="1.5" width="9" x="6" y="14"></rect>
-                    </svg>
-                  </span>
-                  <span className="text-3xl font-black tracking-tight text-white font-sans">Onyx</span>
-                </a>
-              </div>
-
-              <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-6 font-display">
+              <h3 className="text-2xl sm:text-3xl font-extrabold text-white mb-6 font-display pt-8">
                 ¡Comienza Tu Formación Hoy Mismo!
               </h3>
 
-              <form className="space-y-4" onSubmit={(e) => e.preventDefault()} defaultValue="">
+              <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
                 <div>
                   <input className="w-full bg-[#161a22] border border-slate-700/80 rounded-xl px-5 py-3.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-sky-400 focus:ring-1 focus:ring-sky-400 transition-colors" placeholder="Nombre Completo" required type="text" />
                 </div>
@@ -393,7 +341,7 @@ export default function HomePage() {
       </section>
 
       <footer className="w-full py-6 px-6 md:px-12 text-right border-t border-slate-900/60 bg-[#06080b]">
-        <span className="text-xs text-slate-500 font-normal">Onyx © 2026. Todos los derechos reservados.</span>
+        <span className="text-xs text-slate-500 font-normal">© 2026. Todos los derechos reservados.</span>
       </footer>
     </div>
   );
