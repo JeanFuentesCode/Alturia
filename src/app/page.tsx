@@ -16,7 +16,8 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black relative overflow-x-hidden font-sans">
       
-      <div className="min-h-screen flex flex-col justify-between relative">
+      {/* Primera Pantalla (Hero) */}
+      <div className="min-h-screen flex flex-col justify-between relative bg-[#080a0d]">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/5 blur-[140px] pointer-events-none -z-0"></div>
 
         <header className="w-full pt-8 pb-4 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
@@ -71,18 +72,18 @@ export default function HomePage() {
               <div className="pt-6">
                 <a className="inline-flex items-center justify-start pl-9 rounded-full border border-slate-800/80 bg-[#080a0d] hover:border-sky-400/50 transition-colors duration-700 group w-80 shadow-2xl relative overflow-hidden h-14" href="#benefits">
                   
-                  {/* Fondo azul que inunda el botón y regresa fluidamente hacia la derecha */}
+                  {/* Fondo azul que inunda el botón */}
                   <div className="absolute inset-0 bg-sky-400 translate-x-full group-hover:translate-x-0 transition-transform duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] z-0 will-change-transform rounded-full" />
                   
-                  {/* Círculo uniforme azul de referencia en el extremo derecho */}
+                  {/* Círculo uniforme azul de referencia */}
                   <div className="absolute right-0 top-0 w-14 h-14 bg-sky-400 rounded-full z-10" />
 
-                  {/* Texto del botón que se desvanece al activarse el hover */}
+                  {/* Texto del botón */}
                   <span className="relative z-20 text-white group-hover:opacity-0 transition-opacity duration-500 ease-out text-[13px] font-bold tracking-[0.15em] uppercase select-none will-change-opacity">
                     Explorar Soluciones
                   </span>
                   
-                  {/* Flecha única sincronizada: viaja al centro y se desliza elegantemente de vuelta al círculo */}
+                  {/* Flecha sincronizada */}
                   <div className="absolute right-0 top-0 w-14 h-14 flex items-center justify-center text-slate-950 transition-transform duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] z-20 will-change-transform group-hover:-translate-x-[132px]">
                     <svg fill="none" height="20" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} viewBox="0 0 24 24" width="20">
                       <line x1="5" x2="19" y1="12" y2="12"></line>
@@ -94,6 +95,7 @@ export default function HomePage() {
               </div>
             </div>
 
+            {/* Estadísticas pegadas al borde inferior */}
             <div className="w-full max-w-7xl grid grid-cols-3 gap-6 sm:gap-10 border-t border-slate-800/80 pt-8 pb-10 mt-auto">
               <div className="text-left">
                 <div className="text-2xl sm:text-4xl font-bold gradient-slate-text tracking-tighter">150<span className="text-lg sm:text-2xl align-top ml-0.5 text-sky-400">+</span></div>
@@ -113,38 +115,46 @@ export default function HomePage() {
         </section>
       </div>
 
-      <section className="py-24 px-6 md:px-12 lg:px-16 relative bg-[#090c10] border-t border-slate-900/60" id="benefits">
+      {/* Sección de Beneficios (Estilo Referencia) */}
+      <section className="py-24 px-6 md:px-12 lg:px-16 relative bg-[#080a0d]" id="benefits">
         <div className="max-w-7xl mx-auto relative z-10">
-          <div className="text-center max-w-2xl mx-auto mb-20">
-            <p className="text-sky-400 font-bold text-xs md:text-sm tracking-[0.25em] uppercase">¿Por Qué Elegirnos?</p>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white mt-4">
+          <div className="text-center max-w-2xl mx-auto mb-16">
+            <p className="text-[#c0ff72] font-semibold text-xs md:text-sm tracking-[0.2em] mb-4">¿Por Qué Onyx Studio?</p>
+            <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white">
               Beneficios de nuestro programa
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { title: "Garantía de Resultados", desc: "Optimizamos tus flujos de trabajo con software que realmente funciona, o ajustamos hasta lograrlo." },
-              { title: "Pagos Flexibles", desc: "Modelos de inversión adaptados al tamaño de tu negocio y retorno de inversión claro." },
-              { title: "Arquitectura Cloud", desc: "Sistemas escalables y seguros en la nube para que nunca te detengas por fallos técnicos." },
-              { title: "Soporte Continuo", desc: "Acompañamiento técnico 24/7 tras el despliegue para asegurar que todo fluya correctamente." }
-            ].map((item, i) => (
-              <div key={i} className="glass-card rounded-2xl p-7 flex flex-col justify-between transition-all duration-500 hover:-translate-y-1">
-                <div>
-                  <h3 className="text-lg font-bold text-white mb-3 leading-snug">{item.title}</h3>
-                  <p className="text-slate-400 text-xs sm:text-sm leading-relaxed">{item.desc}</p>
-                </div>
-                <div className="mt-8 pt-4 border-t border-slate-800/80 flex items-center justify-between text-[10px] font-bold text-sky-400 uppercase tracking-widest">
-                  <span>Saber más</span>
-                  <span>→</span>
-                </div>
-              </div>
-            ))}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            {/* Card 1 */}
+            <div className="bg-[#111111] border border-white/5 rounded-[2.5rem] p-10 flex flex-col items-center text-center justify-center min-h-[320px] transition-transform duration-500 hover:scale-[1.02]">
+              <h3 className="text-xl sm:text-2xl font-bold text-white mb-6 leading-tight">Garantía de Resultados</h3>
+              <p className="text-slate-400 text-sm leading-relaxed max-w-[200px]">Optimizamos tus flujos de trabajo con software que realmente funciona.</p>
+            </div>
+            
+            {/* Card 2 (Highlighted) */}
+            <div className="bg-gradient-to-br from-[#c0ff72] to-[#e8ffb0] rounded-[2.5rem] p-10 flex flex-col items-center text-center justify-center min-h-[320px] transition-transform duration-500 hover:scale-[1.02] shadow-[0_0_40px_-10px_rgba(192,255,114,0.3)]">
+              <h3 className="text-xl sm:text-2xl font-bold text-slate-900 mb-6 leading-tight">Pagos Flexibles</h3>
+              <p className="text-slate-800 text-sm leading-relaxed font-medium max-w-[200px]">Modelos de inversión adaptados al tamaño de tu negocio y retorno claro.</p>
+            </div>
+
+            {/* Card 3 */}
+            <div className="bg-[#111111] border border-white/5 rounded-[2.5rem] p-10 flex flex-col items-center text-center justify-center min-h-[320px] transition-transform duration-500 hover:scale-[1.02]">
+              <h3 className="text-xl sm:text-2xl font-bold text-white mb-6 leading-tight">Arquitectura Cloud</h3>
+              <p className="text-slate-400 text-sm leading-relaxed max-w-[200px]">Sistemas escalables y seguros en la nube para que nunca te detengas.</p>
+            </div>
+
+            {/* Card 4 */}
+            <div className="bg-[#111111] border border-white/5 rounded-[2.5rem] p-10 flex flex-col items-center text-center justify-center min-h-[320px] transition-transform duration-500 hover:scale-[1.02]">
+              <h3 className="text-xl sm:text-2xl font-bold text-white mb-6 leading-tight">Soporte Continuo</h3>
+              <p className="text-slate-400 text-sm leading-relaxed max-w-[200px]">Acompañamiento técnico 24/7 tras el despliegue de tus soluciones.</p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="py-20 md:py-28 px-6 md:px-12 lg:px-16 bg-[#06080b] relative" id="contact-section">
+      {/* Sección de Contacto */}
+      <section className="py-20 md:py-28 px-6 md:px-12 lg:px-16 bg-[#080a0d] relative" id="contact-section">
         <div className="max-w-7xl mx-auto rounded-[2.5rem] bg-[#0f131a] border border-slate-800/80 p-8 sm:p-14 lg:p-16 shadow-2xl relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 relative z-10">
             <div className="lg:col-span-6 flex flex-col justify-between">
@@ -195,7 +205,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <footer className="w-full py-8 px-6 md:px-12 text-right border-t border-slate-900/60 bg-[#06080b]">
+      <footer className="w-full py-8 px-6 md:px-12 text-right bg-[#080a0d]">
         <span className="text-[10px] text-slate-600 font-bold uppercase tracking-[0.3em]">© 2026 Onyx Studio. Todos los derechos reservados.</span>
       </footer>
     </div>
