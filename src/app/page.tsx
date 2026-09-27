@@ -1,30 +1,10 @@
 'use client';
 
-import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import logoImg from '@/assets/logo.webp';
 
 export default function HomePage() {
-  const [isMenuHidden, setIsMenuHidden] = useState(false);
-
-  useEffect(() => {
-    let lastScrollY = window.scrollY;
-
-    const handleScroll = () => {
-      const currentScrollY = window.scrollY;
-      if (currentScrollY > lastScrollY && currentScrollY > 80) {
-        setIsMenuHidden(true);
-      } else {
-        setIsMenuHidden(false);
-      }
-      lastScrollY = currentScrollY;
-    };
-
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
   return (
     <div className="min-h-screen flex flex-col justify-between bg-[#080a0d] text-white selection:bg-[#38bdf8] selection:text-black">
       <header className="w-full py-3 px-6 md:px-12 lg:px-16 sticky top-0 z-50 bg-[#080a0d]/20 backdrop-blur-md transition-colors duration-300" data-purpose="main-navigation">
@@ -41,7 +21,7 @@ export default function HomePage() {
             />
           </Link>
 
-          <nav className={`hidden lg:flex items-center space-x-8 text-sm font-medium transition-all duration-300 ${isMenuHidden ? 'opacity-0 -translate-y-4 pointer-events-none' : 'opacity-100 translate-y-0'}`}>
+          <nav className="hidden lg:flex items-center space-x-8 text-sm font-medium">
             <Link className="gradient-slate-text font-semibold transition-colors duration-200" href="#">Inicio</Link>
             <Link className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Nosotros</Link>
             <Link className="text-gray-300 hover:text-white transition-colors duration-200" href="#benefits">Bootcamp / Servicios</Link>
@@ -51,7 +31,7 @@ export default function HomePage() {
             <Link className="text-gray-300 hover:text-white transition-colors duration-200" href="#contact-section">Contacto</Link>
           </nav>
 
-          <div className={`flex items-center space-x-6 transition-all duration-300 ${isMenuHidden ? 'opacity-0 -translate-y-4 pointer-events-none' : 'opacity-100 translate-y-0'}`}>
+          <div className="flex items-center space-x-6">
             <Link className="text-sm font-semibold text-white hover:text-sky-300 transition-colors" href="#">Registrarse</Link>
             <Link className="gradient-slate-button hover:opacity-95 text-slate-950 font-bold text-sm px-7 py-2.5 rounded-full transition-all duration-300 shadow-md shadow-sky-500/20" href="#">
               Iniciar Sesión
