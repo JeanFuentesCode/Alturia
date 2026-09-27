@@ -20,8 +20,9 @@ export default function HomePage() {
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] md:w-[850px] h-[350px] bg-sky-500/5 blur-[140px] pointer-events-none -z-0"></div>
 
         <header className="w-full pt-10 pb-4 px-6 md:px-12 lg:px-16 relative z-50 bg-transparent" data-purpose="main-navigation">
-          <div className="max-w-7xl mx-auto flex items-center justify-between gap-8">
+          <div className="max-w-7xl mx-auto grid grid-cols-3 items-center gap-4">
             
+            {/* Columna Izquierda: Logo */}
             <div className="flex items-center justify-start relative select-none flex-shrink-0 w-80 h-24">
               <Image 
                 src={logo} 
@@ -33,6 +34,7 @@ export default function HomePage() {
               />
             </div>
 
+            {/* Columna Central: Menú Centrado */}
             <nav className="hidden lg:flex items-center justify-center space-x-10 text-base font-semibold text-slate-300 bg-transparent">
               <a className="text-[#38bdf8] hover:text-white transition-colors duration-200" href="#">Inicio</a>
               <a className="hover:text-white transition-colors duration-200" href="#benefits">Nosotros</a>
@@ -41,6 +43,7 @@ export default function HomePage() {
               <a className="hover:text-white transition-colors duration-200" href="#contact-section">Contacto</a>
             </nav>
 
+            {/* Columna Derecha: Accesos */}
             <div className="flex items-center justify-end space-x-8 flex-shrink-0">
               <a className="text-base font-semibold text-slate-200 hover:text-white transition-colors" href="#">
                 Registrarse
@@ -66,12 +69,23 @@ export default function HomePage() {
               </p>
               
               <div className="pt-4">
-                <a className="inline-flex items-center justify-between pl-6 pr-2 py-2 rounded-full border border-slate-800 bg-[#080a0d] hover:border-slate-500 transition-all duration-300 group min-w-[280px] shadow-2xl" href="#benefits">
-                  <span className="text-white text-xs sm:text-sm font-bold tracking-widest uppercase ml-2">
+                <a className="inline-flex items-center justify-between pl-7 pr-2 py-2 rounded-full border border-slate-800 bg-[#080a0d] hover:border-sky-400 transition-all duration-500 group min-w-[290px] shadow-2xl relative overflow-hidden" href="#benefits">
+                  {/* Capa de inundación azul de derecha a izquierda */}
+                  <div className="absolute inset-0 bg-gradient-to-l from-sky-400 via-sky-500 to-sky-600 translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out z-0" />
+                  
+                  <span className="relative z-10 text-white group-hover:text-slate-950 transition-colors duration-500 text-xs sm:text-sm font-bold tracking-widest uppercase ml-2 select-none">
                     Explorar Soluciones
                   </span>
-                  <div className="w-10 h-10 rounded-full gradient-slate-button flex items-center justify-center ml-6 transition-transform duration-300 group-hover:scale-110">
-                    <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-slate-950">
+                  
+                  {/* Contenedor de la flecha animada */}
+                  <div className="relative z-10 w-10 h-10 rounded-full bg-slate-900 group-hover:bg-transparent flex items-center justify-center ml-6 transition-colors duration-500 overflow-hidden flex-shrink-0">
+                    {/* Flecha Inicial saliendo hacia la izquierda */}
+                    <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-white group-hover:-translate-x-10 group-hover:opacity-0 transition-all duration-500 absolute transform">
+                      <line x1="5" x2="19" y1="12" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                    {/* Flecha de Hover entrando desde la derecha al centro */}
+                    <svg fill="none" height="18" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} viewBox="0 0 24 24" width="18" className="text-slate-950 opacity-0 translate-x-10 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500 absolute transform">
                       <line x1="5" x2="19" y1="12" y2="12"></line>
                       <polyline points="12 5 19 12 12 19"></polyline>
                     </svg>
