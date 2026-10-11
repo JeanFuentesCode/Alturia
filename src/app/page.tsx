@@ -38,7 +38,7 @@ export default function HomePage() {
       <section className="relative h-screen flex items-center overflow-hidden pt-20">
         <div className="max-w-[98%] mx-auto w-full pl-2 pr-4 grid grid-cols-1 lg:grid-cols-12 gap-8 relative z-20 h-full items-center">
           
-          {/* Left Content - Centrado verticalmente para estar al nivel de la imagen */}
+          {/* Left Content */}
           <div className="lg:col-span-6 flex flex-col justify-center space-y-8 z-20">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter leading-[0.9] uppercase max-w-2xl">
               <span className="gold-gradient-text block">Diseñamos el</span>
