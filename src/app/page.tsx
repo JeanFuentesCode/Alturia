@@ -3,11 +3,11 @@
 
 import { Search, ArrowRight } from 'lucide-react';
 import Image from 'next/image';
-import images from '@/app/lib/placeholder-images.json';
+import heroImage from '@/assets/Inicio.webp';
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-black text-white selection:bg-yellow-500 selection:text-black">
+    <div className="min-h-screen bg-black text-white selection:bg-yellow-500 selection:text-black font-sans">
       {/* Navigation */}
       <nav className="fixed top-0 w-full z-50 glass-nav">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
@@ -36,8 +36,8 @@ export default function HomePage() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative pt-40 pb-20 px-6 overflow-hidden">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <section className="relative pt-40 pb-20 px-6 overflow-hidden min-h-screen flex items-center">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center w-full">
           
           {/* Left Content */}
           <div className="relative z-10 flex flex-col space-y-8">
@@ -69,7 +69,7 @@ export default function HomePage() {
           </div>
 
           {/* Right Content - Visual Hero Image */}
-          <div className="relative aspect-video lg:aspect-square flex items-center justify-center">
+          <div className="relative aspect-square flex items-center justify-center">
             {/* Glow Effect Background */}
             <div className="absolute inset-0 bg-yellow-500/10 blur-[120px] rounded-full pointer-events-none" />
             
@@ -77,12 +77,11 @@ export default function HomePage() {
             <div className="w-full h-full relative group">
               <div className="w-full h-full relative transition-transform duration-700 ease-out group-hover:scale-[1.02]">
                 <Image 
-                  src={images.heroDevice.url}
+                  src={heroImage}
                   fill
                   className="object-contain"
-                  alt={images.heroDevice.alt}
+                  alt="Onyx Studio Hero Showcase"
                   priority
-                  data-ai-hint={images.heroDevice.aiHint}
                 />
               </div>
             </div>
