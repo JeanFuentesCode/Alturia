@@ -69,8 +69,7 @@ export default function HomePage() {
 
           {/* Right Content - Visual Hero Image */}
           <div className="relative aspect-square flex items-center justify-center">
-            {/* Glow Effect Background - Sutil para no romper el negro absoluto */}
-            <div className="absolute inset-0 bg-yellow-500/5 blur-[120px] rounded-full pointer-events-none" />
+            {/* Resplandores eliminados para oscuridad total */}
             
             {/* Image Container */}
             <div className="w-full h-full relative group">

@@ -18,6 +18,7 @@ body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   margin: 0;
   padding: 0;
+  overflow-x: hidden;
 }
 
 .gold-gradient-text {
@@ -33,9 +34,4 @@ body {
 .solid-nav {
   background: #000000;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-/* Ocultar scrollbar horizontal por si acaso */
-body {
-  overflow-x: hidden;
 }
