@@ -35,11 +35,11 @@ export default function HomePage() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative h-screen flex items-stretch overflow-hidden">
-        <div className="max-w-[98%] mx-auto w-full pl-2 pr-4 grid grid-cols-1 lg:grid-cols-12 gap-8 relative z-20">
+      <section className="relative h-screen flex items-center overflow-hidden">
+        <div className="max-w-[98%] mx-auto w-full pl-2 pr-4 grid grid-cols-1 lg:grid-cols-12 gap-8 relative z-20 h-full">
           
-          {/* Left Content - Ajustado para bajar el texto significativamente */}
-          <div className="lg:col-span-6 flex flex-col space-y-8 pt-40 lg:pt-48">
+          {/* Left Content - Ahora centrado verticalmente para estar al nivel de la imagen */}
+          <div className="lg:col-span-6 flex flex-col justify-center space-y-8 h-full">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter leading-[0.9] uppercase max-w-2xl">
               <span className="gold-gradient-text block">Diseñamos el</span>
               <span className="gold-gradient-text block">futuro digital</span>
