@@ -9,7 +9,7 @@ export default function HomePage() {
     <div className="min-h-screen bg-[#000000] text-white selection:bg-yellow-500 selection:text-black font-sans overflow-x-hidden">
       {/* Navigation */}
       <nav className="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/5">
-        <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <div className="max-w-[95%] mx-auto px-4 h-20 flex items-center justify-between">
           <div className="flex flex-col select-none">
             <span className="text-xl md:text-2xl font-black tracking-tighter leading-none">ONYX</span>
             <span className="text-[8px] md:text-[10px] tracking-[0.4em] text-gray-500 font-bold -mt-1 ml-0.5">STUDIO</span>
@@ -36,11 +36,11 @@ export default function HomePage() {
 
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
-        <div className="max-w-7xl mx-auto w-full px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-20">
+        <div className="max-w-[95%] mx-auto w-full px-4 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-20">
           
           {/* Left Content */}
-          <div className="lg:col-span-7 flex flex-col space-y-8 py-12 lg:py-0">
-            <h1 className="text-5xl sm:text-6xl md:text-7xl font-black tracking-tighter leading-[1] uppercase max-w-2xl">
+          <div className="lg:col-span-6 flex flex-col space-y-8 py-12 lg:py-0">
+            <h1 className="text-6xl sm:text-7xl md:text-8xl font-black tracking-tighter leading-[0.9] uppercase max-w-3xl">
               <span className="gold-gradient-text block">Diseñamos el</span>
               <span className="gold-gradient-text block">futuro digital</span>
               <span className="text-white block">de tu empresa.</span>
@@ -68,15 +68,15 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Right Content - Hero Image adjusted to bottom */}
-        <div className="absolute right-0 bottom-0 w-full lg:w-[55%] h-full pointer-events-none z-10 flex items-end justify-end">
-          <div className="relative w-full h-[70%] lg:h-[85%] transform translate-x-[5%] lg:translate-x-[10%]">
+        {/* Right Content - Hero Image adjusted to bottom and slightly detached from right */}
+        <div className="absolute right-[2%] bottom-0 w-full lg:w-[65%] h-full pointer-events-none z-10 flex items-end justify-end">
+          <div className="relative w-full h-[85%] lg:h-[95%] transform translate-x-[5%]">
             <Image 
               src={heroImage}
               fill
               className="object-contain object-bottom object-right"
               alt="Onyx Studio Hero Showcase"
-              sizes="(max-width: 1024px) 100vw, 55vw"
+              sizes="(max-width: 1024px) 100vw, 65vw"
               priority
             />
           </div>
