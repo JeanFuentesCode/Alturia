@@ -8,7 +8,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen bg-[#000000] text-white selection:bg-yellow-500 selection:text-black font-sans overflow-x-hidden">
       {/* Navigation */}
-      <nav className="fixed top-0 w-full z-50 bg-black/90 backdrop-blur-md border-b border-white/5">
+      <nav className="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/5">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           <div className="flex flex-col select-none">
             <span className="text-xl md:text-2xl font-black tracking-tighter leading-none">ONYX</span>
@@ -35,46 +35,46 @@ export default function HomePage() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center pt-20 overflow-hidden">
+      <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
         <div className="max-w-7xl mx-auto w-full px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-20">
           
           {/* Left Content */}
-          <div className="lg:col-span-7 flex flex-col space-y-6 py-12 lg:py-0">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter leading-[1] uppercase">
+          <div className="lg:col-span-7 flex flex-col space-y-8 py-12 lg:py-0">
+            <h1 className="text-5xl sm:text-6xl md:text-7xl font-black tracking-tighter leading-[1] uppercase max-w-2xl">
               <span className="gold-gradient-text block">Diseñamos el</span>
               <span className="gold-gradient-text block">futuro digital</span>
               <span className="text-white block">de tu empresa.</span>
             </h1>
             
-            <div className="space-y-4 max-w-lg">
-              <p className="text-base md:text-lg font-bold text-gray-200">
+            <div className="space-y-6 max-w-lg">
+              <p className="text-lg md:text-xl font-bold text-white leading-tight">
                 Ingeniería de software a medida. Arquitectura digital escalable.
               </p>
-              <p className="text-gray-400 text-sm md:text-base leading-relaxed">
+              <p className="text-gray-400 text-sm md:text-base leading-relaxed opacity-80">
                 Transformamos procesos complejos en experiencias fluidas. Tu negocio, siempre en crecimiento y a la vanguardia tecnológica.
               </p>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <button className="gold-gradient-bg text-black font-black text-[10px] md:text-xs uppercase tracking-[0.2em] px-8 py-4 rounded-full flex items-center justify-center space-x-3 hover:gap-5 transition-all group shadow-xl shadow-yellow-500/20">
+            <div className="flex flex-col sm:flex-row gap-6 pt-4">
+              <button className="gold-gradient-bg text-black font-black text-[11px] md:text-xs uppercase tracking-[0.2em] px-10 py-5 rounded-full flex items-center justify-center space-x-3 hover:shadow-[0_0_30px_rgba(234,179,8,0.3)] transition-all group">
                 <span>Cotizar Proyecto</span>
-                <ArrowRight size={16} strokeWidth={3} />
+                <ArrowRight size={18} strokeWidth={3} className="group-hover:translate-x-1 transition-transform" />
               </button>
               
-              <button className="border border-white/20 text-white font-black text-[10px] md:text-xs uppercase tracking-[0.2em] px-8 py-4 rounded-full hover:bg-white/5 transition-colors">
+              <button className="border border-white/20 text-white font-black text-[11px] md:text-xs uppercase tracking-[0.2em] px-10 py-5 rounded-full hover:bg-white/5 transition-colors">
                 Conoce el método
               </button>
             </div>
           </div>
         </div>
 
-        {/* Right Content - Hero Image */}
+        {/* Right Content - Hero Image adjusted to bottom */}
         <div className="absolute right-0 bottom-0 w-full lg:w-[55%] h-full pointer-events-none z-10 flex items-end justify-end">
-          <div className="relative w-full h-[85%] transform translate-x-[10%] lg:translate-x-[15%] origin-bottom-right">
+          <div className="relative w-full h-[70%] lg:h-[85%] transform translate-x-[5%] lg:translate-x-[10%]">
             <Image 
               src={heroImage}
               fill
-              className="object-contain object-bottom"
+              className="object-contain object-bottom object-right"
               alt="Onyx Studio Hero Showcase"
               sizes="(max-width: 1024px) 100vw, 55vw"
               priority
