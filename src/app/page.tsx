@@ -1,4 +1,3 @@
-
 'use client';
 
 import { Search, ArrowRight } from 'lucide-react';
@@ -7,9 +6,9 @@ import heroImage from '@/assets/Inicio.webp';
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-black text-white selection:bg-yellow-500 selection:text-black font-sans">
+    <div className="min-h-screen bg-[#000000] text-white selection:bg-yellow-500 selection:text-black font-sans">
       {/* Navigation */}
-      <nav className="fixed top-0 w-full z-50 glass-nav">
+      <nav className="fixed top-0 w-full z-50 solid-nav">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           <div className="flex flex-col select-none">
             <span className="text-2xl font-black tracking-tighter leading-none">ONYX</span>
@@ -36,7 +35,7 @@ export default function HomePage() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative pt-40 pb-20 px-6 overflow-hidden min-h-screen flex items-center">
+      <section className="relative pt-40 pb-20 px-6 overflow-hidden min-h-screen flex items-center bg-[#000000]">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center w-full">
           
           {/* Left Content */}
@@ -70,8 +69,8 @@ export default function HomePage() {
 
           {/* Right Content - Visual Hero Image */}
           <div className="relative aspect-square flex items-center justify-center">
-            {/* Glow Effect Background */}
-            <div className="absolute inset-0 bg-yellow-500/10 blur-[120px] rounded-full pointer-events-none" />
+            {/* Glow Effect Background - Sutil para no romper el negro absoluto */}
+            <div className="absolute inset-0 bg-yellow-500/5 blur-[120px] rounded-full pointer-events-none" />
             
             {/* Image Container */}
             <div className="w-full h-full relative group">
