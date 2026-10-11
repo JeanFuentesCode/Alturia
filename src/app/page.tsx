@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Search, ArrowRight } from 'lucide-react';
