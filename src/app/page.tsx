@@ -37,10 +37,10 @@ export default function HomePage() {
 
       {/* Hero Section */}
       <section className="relative overflow-hidden min-h-screen flex items-center bg-[#000000]">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center w-full px-6 relative z-10">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center w-full px-6 relative">
           
-          {/* Left Content */}
-          <div className="flex flex-col space-y-8 py-20 lg:py-0">
+          {/* Left Content - Layered on TOP */}
+          <div className="flex flex-col space-y-8 py-20 lg:py-0 relative z-20">
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.95] uppercase">
               <span className="gold-gradient-text">Diseñamos el futuro</span>
               <br />
@@ -68,15 +68,15 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Right Content - Visual Hero Image (Extreme Size & Bottom Touch) */}
-          <div className="relative w-full h-[60vh] lg:h-screen flex items-end justify-center lg:justify-end">
-            <div className="w-full h-full relative transition-transform duration-1000 ease-out lg:scale-[2.2] origin-bottom lg:origin-bottom-right">
+          {/* Right Content - Visual Hero Image (Large, Behind, and Shifted Right) */}
+          <div className="absolute right-0 bottom-0 w-full lg:w-3/4 h-screen flex items-end justify-end pointer-events-none z-10 overflow-visible">
+            <div className="w-full h-full relative transition-transform duration-1000 ease-out lg:scale-[2.4] lg:translate-x-[20%] lg:translate-y-[5%] origin-bottom-right">
               <Image 
                 src={heroImage}
                 fill
                 className="object-contain object-bottom lg:object-right-bottom"
                 alt="Onyx Studio Hero Showcase"
-                sizes="(max-width: 768px) 100vw, 100vw"
+                sizes="100vw"
                 priority
               />
             </div>
