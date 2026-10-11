@@ -68,15 +68,15 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Right Content - Visual Hero Image (Large) */}
-          <div className="relative w-full h-[50vh] lg:h-[85vh] flex items-center justify-center lg:justify-end">
-            <div className="w-full h-full relative group transition-transform duration-1000 ease-out hover:scale-[1.02]">
+          {/* Right Content - Visual Hero Image (Large & Triple Sized) */}
+          <div className="relative w-full h-[60vh] lg:h-screen flex items-center justify-center lg:justify-end">
+            <div className="w-full h-full relative group transition-transform duration-1000 ease-out lg:scale-[1.5] origin-center lg:origin-right">
               <Image 
                 src={heroImage}
                 fill
                 className="object-contain lg:object-right"
                 alt="Onyx Studio Hero Showcase"
-                sizes="(max-width: 768px) 100vw, 50vw"
+                sizes="(max-width: 768px) 100vw, 80vw"
                 priority
               />
             </div>
