@@ -35,12 +35,12 @@ export default function HomePage() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center overflow-hidden">
+      <section className="relative h-screen flex items-center overflow-hidden pt-20">
         <div className="max-w-[98%] mx-auto w-full pl-2 pr-4 grid grid-cols-1 lg:grid-cols-12 gap-8 relative z-20 h-full items-center">
           
-          {/* Left Content - Nivelado verticalmente */}
-          <div className="lg:col-span-6 flex flex-col justify-center space-y-8 z-20 h-full">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter leading-[0.95] uppercase max-w-xl">
+          {/* Left Content - Centrado verticalmente para estar al nivel de la imagen */}
+          <div className="lg:col-span-6 flex flex-col justify-center space-y-8 z-20">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter leading-[0.9] uppercase max-w-2xl">
               <span className="gold-gradient-text block">Diseñamos el</span>
               <span className="gold-gradient-text block">futuro digital</span>
               <span className="text-white block">de tu empresa.</span>
@@ -55,7 +55,7 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4 pt-4">
+            <div className="flex flex-col sm:flex-row gap-4 pt-6">
               <button className="gold-gradient-bg text-black font-black text-[10px] uppercase tracking-[0.2em] px-10 py-5 rounded-full flex items-center justify-center space-x-3 hover:shadow-[0_0_40px_rgba(234,179,8,0.25)] transition-all group">
                 <span>Cotizar Proyecto</span>
                 <ArrowRight size={16} strokeWidth={3} className="group-hover:translate-x-1 transition-transform" />
@@ -68,15 +68,15 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Right Content - Ajuste para tocar el piso de la pantalla sin espacios */}
-        <div className="absolute right-0 bottom-0 w-full lg:w-[72%] h-full pointer-events-none z-10 flex items-end justify-end">
-          <div className="relative w-full h-[110%] -mb-[8%] lg:-mb-[5%]">
+        {/* Right Content - Desplazado hacia abajo y con mayor altura para recortar el espacio interno y tocar el piso */}
+        <div className="absolute right-0 -bottom-20 w-full lg:w-[70%] h-[125%] pointer-events-none z-10 flex items-end justify-end">
+          <div className="relative w-full h-full">
             <Image 
               src={heroImage}
               fill
               className="object-contain object-bottom object-right"
               alt="Onyx Studio Hero Showcase"
-              sizes="(max-width: 1024px) 100vw, 72vw"
+              sizes="(max-width: 1024px) 100vw, 70vw"
               priority
             />
           </div>
