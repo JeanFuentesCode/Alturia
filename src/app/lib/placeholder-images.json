@@ -1,1 +1,9 @@
-{}
+{
+  "hero": {
+    "url": "https://picsum.photos/seed/onyx-hero/1200/800",
+    "width": 1200,
+    "height": 800,
+    "alt": "Onyx Studio Hero Image",
+    "aiHint": "dark technology"
+  }
+}
