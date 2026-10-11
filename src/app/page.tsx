@@ -38,7 +38,7 @@ export default function HomePage() {
       <section className="relative h-screen flex items-center overflow-hidden">
         <div className="max-w-[98%] mx-auto w-full pl-2 pr-4 grid grid-cols-1 lg:grid-cols-12 gap-8 relative z-20 h-full">
           
-          {/* Left Content - Ahora centrado verticalmente para estar al nivel de la imagen */}
+          {/* Left Content - Centrado verticalmente para estar al nivel de la imagen */}
           <div className="lg:col-span-6 flex flex-col justify-center space-y-8 h-full">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter leading-[0.9] uppercase max-w-2xl">
               <span className="gold-gradient-text block">Diseñamos el</span>
@@ -69,14 +69,14 @@ export default function HomePage() {
         </div>
 
         {/* Right Content - Ajustado para tocar el borde inferior absoluto sin espacios */}
-        <div className="absolute right-0 bottom-0 w-full lg:w-[80%] h-full pointer-events-none z-10 flex items-end justify-end">
-          <div className="relative w-full h-full transform scale-110 origin-bottom">
+        <div className="absolute right-0 bottom-0 w-full lg:w-[85%] h-full pointer-events-none z-10 flex items-end justify-end">
+          <div className="relative w-full h-full transform scale-150 origin-bottom">
             <Image 
               src={heroImage}
               fill
               className="object-contain object-bottom object-right"
               alt="Onyx Studio Hero Showcase"
-              sizes="(max-width: 1024px) 100vw, 80vw"
+              sizes="(max-width: 1024px) 100vw, 85vw"
               priority
             />
           </div>
