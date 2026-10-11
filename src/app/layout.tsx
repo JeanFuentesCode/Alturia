@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Onyx Studio | Creative Digital Agency",
-  description: "Diseñamos el futuro pixel a pixel.",
+  title: "Nuevo Proyecto",
+  description: "Iniciado desde cero",
 };
 
 export default function RootLayout({
@@ -12,7 +12,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className="scroll-smooth">
+    <html lang="es">
       <body className="antialiased">{children}</body>
     </html>
   );
