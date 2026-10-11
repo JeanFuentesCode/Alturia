@@ -35,48 +35,48 @@ export default function HomePage() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center overflow-hidden">
-        <div className="max-w-[98%] mx-auto w-full pl-2 pr-4 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-20">
+      <section className="relative h-screen flex items-stretch overflow-hidden">
+        <div className="max-w-[98%] mx-auto w-full pl-2 pr-4 grid grid-cols-1 lg:grid-cols-12 gap-8 relative z-20">
           
-          {/* Left Content - Ajustado con padding superior para bajar el texto */}
-          <div className="lg:col-span-6 flex flex-col space-y-6 pt-24 lg:pt-32">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter leading-[0.95] uppercase max-w-2xl">
+          {/* Left Content - Ajustado para bajar el texto significativamente */}
+          <div className="lg:col-span-6 flex flex-col space-y-8 pt-40 lg:pt-48">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter leading-[0.9] uppercase max-w-2xl">
               <span className="gold-gradient-text block">Diseñamos el</span>
               <span className="gold-gradient-text block">futuro digital</span>
               <span className="text-white block">de tu empresa.</span>
             </h1>
             
             <div className="space-y-4 max-w-lg">
-              <p className="text-base md:text-lg font-bold text-white leading-tight">
+              <p className="text-lg md:text-xl font-bold text-white leading-tight">
                 Ingeniería de software a medida. Arquitectura digital escalable.
               </p>
-              <p className="text-gray-400 text-sm leading-relaxed opacity-70">
+              <p className="text-gray-400 text-sm leading-relaxed opacity-60">
                 Transformamos procesos complejos en experiencias fluidas. Tu negocio, siempre en crecimiento y a la vanguardia tecnológica.
               </p>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <button className="gold-gradient-bg text-black font-black text-[10px] uppercase tracking-[0.2em] px-8 py-4 rounded-full flex items-center justify-center space-x-3 hover:shadow-[0_0_30px_rgba(234,179,8,0.2)] transition-all group">
+            <div className="flex flex-col sm:flex-row gap-4 pt-6">
+              <button className="gold-gradient-bg text-black font-black text-[10px] uppercase tracking-[0.2em] px-10 py-5 rounded-full flex items-center justify-center space-x-3 hover:shadow-[0_0_40px_rgba(234,179,8,0.25)] transition-all group">
                 <span>Cotizar Proyecto</span>
                 <ArrowRight size={16} strokeWidth={3} className="group-hover:translate-x-1 transition-transform" />
               </button>
               
-              <button className="border border-white/20 text-white font-black text-[10px] uppercase tracking-[0.2em] px-8 py-4 rounded-full hover:bg-white/5 transition-colors">
+              <button className="border border-white/20 text-white font-black text-[10px] uppercase tracking-[0.2em] px-10 py-5 rounded-full hover:bg-white/5 transition-colors">
                 Conoce el método
               </button>
             </div>
           </div>
         </div>
 
-        {/* Right Content - Ajustado para tocar el borde inferior absoluto y crecer un poco más */}
-        <div className="absolute right-[4%] bottom-0 w-full lg:w-[75%] h-full pointer-events-none z-10 flex items-end justify-end">
-          <div className="relative w-full h-full lg:h-full">
+        {/* Right Content - Ajustado para tocar el borde inferior absoluto sin espacios */}
+        <div className="absolute right-0 bottom-0 w-full lg:w-[80%] h-full pointer-events-none z-10 flex items-end justify-end">
+          <div className="relative w-full h-full transform scale-110 origin-bottom">
             <Image 
               src={heroImage}
               fill
               className="object-contain object-bottom object-right"
               alt="Onyx Studio Hero Showcase"
-              sizes="(max-width: 1024px) 100vw, 75vw"
+              sizes="(max-width: 1024px) 100vw, 80vw"
               priority
             />
           </div>
