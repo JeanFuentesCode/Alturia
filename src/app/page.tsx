@@ -1,7 +1,9 @@
+
 'use client';
 
 import { Search, ArrowRight } from 'lucide-react';
 import Image from 'next/image';
+import images from '@/app/lib/placeholder-images.json';
 
 export default function HomePage() {
   return (
@@ -9,7 +11,7 @@ export default function HomePage() {
       {/* Navigation */}
       <nav className="fixed top-0 w-full z-50 glass-nav">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          <div className="flex flex-col">
+          <div className="flex flex-col select-none">
             <span className="text-2xl font-black tracking-tighter leading-none">ONYX</span>
             <span className="text-[10px] tracking-[0.4em] text-gray-500 font-bold -mt-1 ml-0.5">STUDIO</span>
           </div>
@@ -66,30 +68,32 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Right Content - Visual Placeholder */}
+          {/* Right Content - Visual Hero Image */}
           <div className="relative aspect-video lg:aspect-square flex items-center justify-center">
-            {/* Reflective Surface Background */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent z-20 pointer-events-none" />
+            {/* Glow Effect Background */}
+            <div className="absolute inset-0 bg-yellow-500/10 blur-[120px] rounded-full pointer-events-none" />
             
-            {/* Esta es la zona donde irá tu imagen de la laptop y tablet */}
+            {/* Image Container */}
             <div className="w-full h-full relative group">
-              <div className="absolute inset-0 bg-yellow-500/5 blur-[120px] rounded-full group-hover:bg-yellow-500/10 transition-colors duration-1000" />
-              <div className="w-full h-full border border-white/5 rounded-3xl bg-neutral-900/40 flex items-center justify-center overflow-hidden">
-                <p className="text-gray-600 font-bold uppercase tracking-widest text-xs">Espacio para Imagen (Laptop & Tablet)</p>
-                {/* 
-                  Cuando tengas la imagen, usa:
-                  <Image src="/tu-imagen.webp" fill className="object-contain" alt="Hardware" />
-                */}
+              <div className="w-full h-full relative transition-transform duration-700 ease-out group-hover:scale-[1.02]">
+                <Image 
+                  src={images.heroDevice.url}
+                  fill
+                  className="object-contain"
+                  alt={images.heroDevice.alt}
+                  priority
+                  data-ai-hint={images.heroDevice.aiHint}
+                />
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Footer minimal info indicator as seen in image bottom left */}
+      {/* Footer info indicator */}
       <div className="fixed bottom-8 left-8 z-50">
-        <div className="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center text-gray-400 hover:text-white transition-colors cursor-pointer">
-          <span className="text-[10px] font-bold">4</span>
+        <div className="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center text-gray-400 hover:text-white transition-colors cursor-pointer group">
+          <span className="text-[10px] font-bold group-hover:scale-110 transition-transform">4</span>
         </div>
       </div>
     </div>

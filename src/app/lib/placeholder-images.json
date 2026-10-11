@@ -1,3 +1,4 @@
+
 {
   "hero": {
     "url": "https://picsum.photos/seed/onyx-hero/1200/800",
@@ -5,5 +6,12 @@
     "height": 800,
     "alt": "Onyx Studio Hero Image",
     "aiHint": "dark technology"
+  },
+  "heroDevice": {
+    "url": "/Inicio.webp",
+    "width": 1000,
+    "height": 1000,
+    "alt": "Laptop and Tablet Showcase",
+    "aiHint": "laptop tablet"
   }
 }
