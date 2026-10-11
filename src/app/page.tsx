@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Search, ArrowRight } from 'lucide-react';
@@ -35,11 +36,11 @@ export default function HomePage() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative pt-40 pb-20 px-6 overflow-hidden min-h-screen flex items-center bg-[#000000]">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center w-full">
+      <section className="relative pt-32 lg:pt-0 overflow-hidden min-h-screen flex items-center bg-[#000000]">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center w-full px-6">
           
           {/* Left Content */}
-          <div className="relative z-10 flex flex-col space-y-8">
+          <div className="relative z-10 flex flex-col space-y-8 py-12 lg:py-0">
             <h1 className="text-5xl md:text-7xl font-black tracking-tighter leading-[1.05] uppercase">
               <span className="gold-gradient-text">Diseñamos el futuro</span>
               <br />
@@ -67,21 +68,17 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Right Content - Visual Hero Image */}
-          <div className="relative aspect-square flex items-center justify-center">
-            {/* Resplandores eliminados para oscuridad total */}
-            
-            {/* Image Container */}
-            <div className="w-full h-full relative group">
-              <div className="w-full h-full relative transition-transform duration-700 ease-out group-hover:scale-[1.02]">
-                <Image 
-                  src={heroImage}
-                  fill
-                  className="object-contain"
-                  alt="Onyx Studio Hero Showcase"
-                  priority
-                />
-              </div>
+          {/* Right Content - Visual Hero Image (Large) */}
+          <div className="relative w-full h-[50vh] lg:h-[85vh] flex items-center justify-center lg:justify-end">
+            <div className="w-full h-full relative group transition-transform duration-1000 ease-out hover:scale-[1.02]">
+              <Image 
+                src={heroImage}
+                fill
+                className="object-contain lg:object-right"
+                alt="Onyx Studio Hero Showcase"
+                sizes="(max-width: 768px) 100vw, 50vw"
+                priority
+              />
             </div>
           </div>
         </div>
