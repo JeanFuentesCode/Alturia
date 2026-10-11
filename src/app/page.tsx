@@ -35,11 +35,11 @@ export default function HomePage() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
+      <section className="relative h-screen flex items-center overflow-hidden">
         <div className="max-w-[98%] mx-auto w-full pl-2 pr-4 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-20">
           
-          {/* Left Content */}
-          <div className="lg:col-span-6 flex flex-col space-y-6 py-12 lg:py-0">
+          {/* Left Content - Ajustado con padding superior para bajar el texto */}
+          <div className="lg:col-span-6 flex flex-col space-y-6 pt-24 lg:pt-32">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter leading-[0.95] uppercase max-w-2xl">
               <span className="gold-gradient-text block">Diseñamos el</span>
               <span className="gold-gradient-text block">futuro digital</span>
@@ -68,15 +68,15 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Right Content - Hero Image adjusted to bottom and slightly detached from right */}
-        <div className="absolute right-[5%] bottom-0 w-full lg:w-[70%] h-full pointer-events-none z-10 flex items-end justify-end">
-          <div className="relative w-full h-[90%] lg:h-[95%]">
+        {/* Right Content - Ajustado para tocar el borde inferior absoluto y crecer un poco más */}
+        <div className="absolute right-[4%] bottom-0 w-full lg:w-[75%] h-full pointer-events-none z-10 flex items-end justify-end">
+          <div className="relative w-full h-full lg:h-full">
             <Image 
               src={heroImage}
               fill
               className="object-contain object-bottom object-right"
               alt="Onyx Studio Hero Showcase"
-              sizes="(max-width: 1024px) 100vw, 70vw"
+              sizes="(max-width: 1024px) 100vw, 75vw"
               priority
             />
           </div>
