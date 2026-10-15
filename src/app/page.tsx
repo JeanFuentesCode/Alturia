@@ -68,8 +68,8 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Right Content - Desplazado hacia abajo y con mayor altura para recortar el espacio interno y tocar el piso */}
-        <div className="absolute right-0 -bottom-20 w-full lg:w-[70%] h-[125%] pointer-events-none z-10 flex items-end justify-end">
+        {/* Right Content - Pegado a la parte inferior derecha sin estirar */}
+        <div className="absolute right-0 bottom-0 w-full lg:w-[70%] h-full pointer-events-none z-10 flex items-end justify-end">
           <div className="relative w-full h-full">
             <Image 
               src={heroImage}
