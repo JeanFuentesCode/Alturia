@@ -37,16 +37,16 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative h-screen flex items-center overflow-hidden">
         
-        {/* Background Image - Ocupando el 100% del fondo */}
+        {/* Background Image - Ocupando el 100% del fondo y movida a la derecha */}
         <div className="absolute inset-0 w-full h-full z-10">
           <Image 
             src={heroImage}
             fill
-            className="object-cover object-bottom lg:object-right-bottom"
+            className="object-cover object-right-bottom"
             alt="Onyx Studio Background"
             priority
           />
-          {/* Overlay suave para mejorar la legibilidad del texto si fuera necesario */}
+          {/* Overlay suave para mejorar la legibilidad del texto */}
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/40 to-transparent z-11"></div>
         </div>
 
