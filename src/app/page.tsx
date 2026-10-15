@@ -16,15 +16,15 @@ export default function HomePage() {
           </div>
 
           <div className="hidden md:flex items-center space-x-8">
-            <div className="flex space-x-8 text-[9px] font-medium tracking-[0.2em] text-white uppercase">
+            <div className="flex space-x-8 text-[9px] font-normal tracking-[0.2em] text-white uppercase">
               {['Servicios', 'Trabajos', 'Agencia', 'Contacto'].map((item) => (
                 <a 
                   key={item} 
                   href="#" 
-                  className="relative py-1 group transition-colors duration-300"
+                  className="relative py-1 group transition-colors duration-300 active:text-yellow-500"
                 >
-                  <span className="relative z-10 group-hover:text-yellow-600 transition-colors duration-300">{item}</span>
-                  <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-yellow-700 transition-all duration-300 group-hover:w-full"></span>
+                  <span className="relative z-10 transition-colors duration-300">{item}</span>
+                  <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-yellow-500/80 transition-all duration-300 group-hover:w-full"></span>
                 </a>
               ))}
             </div>
@@ -43,9 +43,9 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative h-screen flex items-center overflow-hidden">
         
-        {/* Background Image - Anclada a la derecha y abajo */}
+        {/* Background Image - Anclada a la derecha y abajo con brillo */}
         <div className="absolute inset-0 w-full h-full z-10 overflow-hidden">
-          <div className="absolute inset-0 w-full h-full translate-x-[4%]">
+          <div className="absolute inset-0 w-full h-full translate-x-[4%] brightness-110">
             <Image 
               src={heroImage}
               fill
@@ -54,25 +54,24 @@ export default function HomePage() {
               priority
             />
           </div>
-          {/* Overlay gradiente */}
+          {/* Overlay gradiente para legibilidad */}
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/40 to-transparent z-11"></div>
         </div>
 
         {/* Foreground Content */}
         <div className="max-w-[98%] mx-auto w-full px-6 relative z-20">
-          <div className="max-w-xl space-y-4">
-            <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-medium tracking-tighter leading-[1.1] uppercase">
-              <span className="gold-gradient-text block">Diseñamos el</span>
-              <span className="gold-gradient-text block">futuro digital</span>
-              <span className="text-white block">de tu empresa.</span>
+          <div className="max-w-2xl space-y-5">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-medium tracking-tighter leading-[1.1] uppercase">
+              <span className="gold-gradient-text block">Diseñamos el futuro</span>
+              <span className="text-white block">Digital de tu empresa.</span>
             </h1>
             
             <div className="space-y-2 max-w-sm">
-              <p className="text-[10px] md:text-xs font-medium text-white/90 leading-tight">
+              <p className="text-[10px] md:text-xs font-normal text-white/90 leading-tight">
                 Ingeniería de software a medida. <br />
                 Arquitectura digital escalable.
               </p>
-              <p className="text-gray-400 text-[8px] leading-relaxed opacity-80 max-w-xs">
+              <p className="text-gray-400 text-[8px] font-normal leading-relaxed opacity-80 max-w-xs">
                 Transformamos procesos complejos en experiencias fluidas. Tu negocio, siempre en crecimiento y a la vanguardia tecnológica.
               </p>
             </div>
