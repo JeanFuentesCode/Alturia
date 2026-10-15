@@ -45,7 +45,7 @@ export default function HomePage() {
         
         {/* Background Image - Anclada a la derecha y abajo con brillo */}
         <div className="absolute inset-0 w-full h-full z-10 overflow-hidden">
-          <div className="absolute inset-0 w-full h-full translate-x-[4%] brightness-110">
+          <div className="absolute inset-0 w-full h-full translate-x-[2%] brightness-110">
             <Image 
               src={heroImage}
               fill
