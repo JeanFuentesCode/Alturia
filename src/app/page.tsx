@@ -21,10 +21,10 @@ export default function HomePage() {
                 <a 
                   key={item} 
                   href="#" 
-                  className="relative py-1 group transition-colors duration-300 active:text-yellow-500"
+                  className="relative py-1 group transition-colors duration-300 active:text-yellow-600"
                 >
                   <span className="relative z-10 transition-colors duration-300">{item}</span>
-                  <span className="absolute bottom-0 left-0 w-0 h-[1.5px] bg-yellow-700 transition-all duration-300 group-hover:w-full"></span>
+                  <span className="absolute bottom-0 left-0 w-0 h-[1.5px] bg-yellow-600 transition-all duration-300 group-hover:w-full"></span>
                 </a>
               ))}
             </div>
@@ -61,18 +61,17 @@ export default function HomePage() {
         {/* Foreground Content */}
         <div className="max-w-[98%] mx-auto w-full px-6 relative z-20">
           <div className="max-w-2xl space-y-6">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-medium tracking-tighter leading-[1.1] uppercase">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-medium tracking-tighter leading-[1.1] uppercase">
               <span className="gold-gradient-text block">Diseñamos el futuro</span>
               <span className="text-white block">Digital de tu empresa.</span>
             </h1>
             
-            <div className="space-y-3 max-w-sm">
+            <div className="space-y-3 max-w-xl">
               <p className="text-xs md:text-sm font-normal text-white/90 leading-tight">
-                Ingeniería de software a medida. <br />
-                Arquitectura digital escalable.
+                Ingeniería de software a medida. Arquitectura digital escalable.
               </p>
               <p className="text-gray-400 text-[10px] md:text-xs font-normal leading-relaxed opacity-80 max-w-xs">
-                Transformamos procesos complejos en experiencias fluidas. Tu negocio, siempre en crecimiento y a la vanguardia tecnológica.
+                Transformamos procesos complejos en experiencias fluidas. Tu negocio, siempre en crecimiento.
               </p>
             </div>
 
