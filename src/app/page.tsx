@@ -43,9 +43,9 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative h-screen flex items-center overflow-hidden">
         
-        {/* Background Image - Anclada a la derecha y abajo con brillo */}
+        {/* Background Image - Ajuste fino de posición */}
         <div className="absolute inset-0 w-full h-full z-10 overflow-hidden">
-          <div className="absolute inset-0 w-full h-full translate-x-[2%] brightness-110">
+          <div className="absolute inset-0 w-full h-full translate-x-[0%] brightness-110">
             <Image 
               src={heroImage}
               fill
