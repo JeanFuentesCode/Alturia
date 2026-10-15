@@ -3,8 +3,11 @@
 import { Search, ArrowRight } from 'lucide-react';
 import Image from 'next/image';
 import heroImage from '@/assets/Inicio.webp';
+import { useState } from 'react';
 
 export default function HomePage() {
+  const [activeItem, setActiveItem] = useState('Inicio');
+
   return (
     <div className="min-h-screen bg-[#000000] text-white selection:bg-yellow-500 selection:text-black font-sans overflow-x-hidden">
       {/* Navigation */}
@@ -16,15 +19,16 @@ export default function HomePage() {
           </div>
 
           <div className="hidden md:flex items-center space-x-8">
-            <div className="flex space-x-8 text-[10px] font-normal tracking-[0.2em] text-white uppercase">
+            <div className="flex space-x-8 text-[10px] font-normal tracking-[0.2em] uppercase">
               {['Servicios', 'Trabajos', 'Agencia', 'Contacto'].map((item) => (
                 <a 
                   key={item} 
                   href="#" 
-                  className="relative py-1 group transition-colors duration-300 active:text-yellow-600"
+                  onClick={() => setActiveItem(item)}
+                  className={`relative py-1 group transition-colors duration-300 ${activeItem === item ? 'text-yellow-700' : 'text-white'}`}
                 >
-                  <span className="relative z-10 transition-colors duration-300">{item}</span>
-                  <span className="absolute bottom-0 left-0 w-0 h-[1.5px] bg-yellow-600 transition-all duration-300 group-hover:w-full"></span>
+                  <span className="relative z-10">{item}</span>
+                  <span className={`absolute bottom-0 left-0 h-[1.5px] bg-yellow-700 transition-all duration-300 ${activeItem === item ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
                 </a>
               ))}
             </div>
@@ -43,19 +47,20 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative h-screen flex items-center overflow-hidden">
         
-        {/* Background Image - Ajuste fino de posición */}
+        {/* Background Image Container */}
         <div className="absolute inset-0 w-full h-full z-10 overflow-hidden">
-          <div className="absolute inset-0 w-full h-full translate-x-[0%] brightness-110">
+          <div className="absolute inset-0 w-full h-full translate-x-[0%]">
             <Image 
               src={heroImage}
               fill
               className="object-cover object-right-bottom"
               alt="Onyx Studio Background"
               priority
+              quality={100}
             />
           </div>
-          {/* Overlay gradiente para legibilidad */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/40 to-transparent z-11"></div>
+          {/* Overlay gradiente optimizado: Solo cubre el lado izquierdo para el texto, dejando la imagen derecha limpia */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/50 to-transparent z-11 pointer-events-none"></div>
         </div>
 
         {/* Foreground Content */}
@@ -68,7 +73,7 @@ export default function HomePage() {
             
             <div className="space-y-3 max-w-xl">
               <p className="text-xs md:text-sm font-normal text-white/90 leading-tight">
-                Ingeniería de software a medida. Arquitectura digital escalable.
+                Ingeniería de software a medida y arquitectura digital escalable.
               </p>
               <p className="text-gray-400 text-[10px] md:text-xs font-normal leading-relaxed opacity-80 max-w-xs">
                 Transformamos procesos complejos en experiencias fluidas. Tu negocio, siempre en crecimiento.
