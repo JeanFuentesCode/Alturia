@@ -64,7 +64,7 @@ export default function HomePage() {
         </div>
 
         {/* Foreground Content */}
-        <div className="max-w-[98%] mx-auto w-full px-6 relative z-20">
+        <div className="max-w-[98%] mx-auto w-full px-6 relative z-20 -mt-16">
           <div className="max-w-2xl space-y-6">
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-medium tracking-tighter leading-[1.1] uppercase">
               <span className="gold-gradient-text block">Diseñamos el futuro</span>
