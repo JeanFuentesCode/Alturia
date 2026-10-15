@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nuevo Proyecto",
-  description: "Iniciado desde cero",
+  title: "Onyx Studio | Diseño y Desarrollo Digital",
+  description: "Diseñamos el futuro digital de tu empresa con ingeniería de software a medida.",
 };
 
 export default function RootLayout({
