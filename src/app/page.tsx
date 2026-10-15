@@ -37,9 +37,9 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative h-screen flex items-center overflow-hidden">
         
-        {/* Background Image - Desplazada a la derecha y con más brillo */}
+        {/* Background Image - Ajustada a la derecha sin salirse y brillo normal */}
         <div className="absolute inset-0 w-full h-full z-10 overflow-hidden">
-          <div className="absolute inset-0 w-full h-full translate-x-[12%] brightness-125 transition-transform duration-1000">
+          <div className="absolute inset-0 w-full h-full translate-x-[4%] transition-transform duration-1000">
             <Image 
               src={heroImage}
               fill
@@ -49,7 +49,7 @@ export default function HomePage() {
             />
           </div>
           {/* Overlay suave para mejorar la legibilidad del texto */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/20 to-transparent z-11"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/30 to-transparent z-11"></div>
         </div>
 
         {/* Foreground Content */}
