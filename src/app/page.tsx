@@ -38,7 +38,7 @@ export default function HomePage() {
               ))}
             </div>
             <div className="flex items-center space-x-6">
-              <button className="text-gray-400 hover:text-white transition-colors">
+              <button className="text-gray-400 hover:text-white transition-colors" aria-label="Buscar en el sitio">
                 <Search size={14} />
               </button>
               <button className="gold-gradient-bg text-black text-[9px] font-medium uppercase tracking-[0.15em] px-5 py-2 rounded-full hover:scale-105 transition-transform">
@@ -58,21 +58,21 @@ export default function HomePage() {
             <Image 
               src={heroImage}
               fill
-              sizes="100vw"
+              sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover object-right-bottom"
               alt="Onyx Studio Background"
               priority
               quality={90}
             />
           </div>
-          {/* Gradiente optimizado: más sutil para no lavar los colores originales */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/30 to-transparent z-11 pointer-events-none"></div>
+          {/* Gradiente optimizado: se desvanece antes para no opacar la imagen a la derecha */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/40 to-transparent z-11 pointer-events-none"></div>
         </div>
 
         {/* Foreground Content */}
-        <div className="max-w-[98%] mx-auto w-full px-6 relative z-20 -mt-16">
+        <div className="max-w-[98%] mx-auto w-full px-6 relative z-20 -mt-20">
           <div className="max-w-2xl space-y-6">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-medium tracking-tighter leading-[1.1] uppercase">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-medium tracking-tighter leading-[1.1] uppercase">
               <span className="gold-gradient-text block">Diseñamos el futuro</span>
               <span className="text-white block">Digital de tu empresa.</span>
             </h1>
