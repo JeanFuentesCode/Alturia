@@ -25,7 +25,7 @@ export default function HomePage() {
                   key={item} 
                   href="#" 
                   onClick={() => setActiveItem(item)}
-                  className={`relative py-1 group transition-colors duration-300 ${activeItem === item ? 'text-yellow-700' : 'text-white'}`}
+                  className={`relative py-1 transition-colors duration-300 ${activeItem === item ? 'text-yellow-700' : 'text-white'}`}
                 >
                   <span className="relative z-10">{item}</span>
                   <span className={`absolute bottom-0 left-0 h-[1.5px] bg-yellow-700 transition-all duration-300 ${activeItem === item ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
@@ -47,20 +47,21 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative h-screen flex items-center overflow-hidden">
         
-        {/* Background Image Container */}
+        {/* Background Image Container with Animation */}
         <div className="absolute inset-0 w-full h-full z-10 overflow-hidden">
-          <div className="absolute inset-0 w-full h-full translate-x-[0%]">
+          <div className="absolute inset-0 w-full h-full animate-in fade-in zoom-in-105 duration-1000 ease-out fill-mode-both">
             <Image 
               src={heroImage}
               fill
+              sizes="100vw"
               className="object-cover object-right-bottom"
               alt="Onyx Studio Background"
               priority
-              quality={100}
+              quality={90}
             />
           </div>
-          {/* Overlay gradiente optimizado: Solo cubre el lado izquierdo para el texto, dejando la imagen derecha limpia */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/50 to-transparent z-11 pointer-events-none"></div>
+          {/* Optimización de gradiente: reducido para no opacar los colores originales del lado derecho */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/40 to-transparent z-11 pointer-events-none"></div>
         </div>
 
         {/* Foreground Content */}
