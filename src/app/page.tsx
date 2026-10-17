@@ -24,10 +24,15 @@ export default function HomePage() {
                 <a 
                   key={item} 
                   href="#" 
-                  onClick={() => setActiveItem(item)}
-                  className={`relative py-1 transition-colors duration-300 ${activeItem === item ? 'text-yellow-700' : 'text-white'}`}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    setActiveItem(item);
+                  }}
+                  className="group relative py-1 transition-colors duration-300"
                 >
-                  <span className="relative z-10">{item}</span>
+                  <span className={`relative z-10 transition-colors duration-300 ${activeItem === item ? 'text-yellow-700' : 'text-white'}`}>
+                    {item}
+                  </span>
                   <span className={`absolute bottom-0 left-0 h-[1.5px] bg-yellow-700 transition-all duration-300 ${activeItem === item ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
                 </a>
               ))}
@@ -60,8 +65,8 @@ export default function HomePage() {
               quality={90}
             />
           </div>
-          {/* Optimización de gradiente: reducido para no opacar los colores originales del lado derecho */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/40 to-transparent z-11 pointer-events-none"></div>
+          {/* Gradiente optimizado: más sutil para no lavar los colores originales */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/30 to-transparent z-11 pointer-events-none"></div>
         </div>
 
         {/* Foreground Content */}
