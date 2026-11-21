@@ -5,8 +5,8 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Nuevo Proyecto",
-  description: "Creado con App Prototyper",
+  title: "EduOnyx | Plataforma de Educación de Alta Fidelidad",
+  description: "Aprende las habilidades del futuro con los mejores mentores. Diseño, tecnología y negocios en un solo lugar.",
 };
 
 export default function RootLayout({

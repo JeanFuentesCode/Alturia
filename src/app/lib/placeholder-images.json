@@ -1,1 +1,22 @@
-{}
+{
+  "hero_learning": {
+    "url": "https://picsum.photos/seed/edu1/800/600",
+    "hint": "online learning"
+  },
+  "student_1": {
+    "url": "https://picsum.photos/seed/11/100/100",
+    "hint": "student face"
+  },
+  "course_web": {
+    "url": "https://picsum.photos/seed/course22/600/400",
+    "hint": "coding dashboard"
+  },
+  "course_design": {
+    "url": "https://picsum.photos/seed/course33/600/400",
+    "hint": "ui design mobile"
+  },
+  "benefit_1": {
+    "url": "https://picsum.photos/seed/b1/400/500",
+    "hint": "woman studying"
+  }
+}
