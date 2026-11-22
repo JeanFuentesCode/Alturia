@@ -9,7 +9,9 @@ import {
   BrainCircuit,
   FileText,
   FolderOpen,
-  ArrowRight
+  ArrowRight,
+  Wrench,
+  Mail
 } from 'lucide-react';
 import logotipo from '@/assets/logotipo.webp';
 import inicioImg from '@/assets/inicio.jpg';
@@ -72,42 +74,35 @@ export default function AlturiaCorporatePage() {
           </div>
           
           <div className="flex items-center gap-8">
-            <nav className="hidden lg:flex items-center gap-8">
-              <a href="#inicio" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
+            <nav className="hidden xl:flex items-center gap-6">
+              <a href="#inicio" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                 Inicio
               </a>
-              <a href="/institucion" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
+              <a href="/institucion" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                 Institución
               </a>
-              <a href="#diagnostico" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
-                Diagnóstico
+              <a href="#diagnostico" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
+                Diagnóstico Tecnológico
               </a>
-              <div className="relative group">
-                <button className="flex items-center gap-1 text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors group">
-                  Habilidades
-                  <ChevronDown size={14} className="group-hover:rotate-180 transition-transform" />
-                </button>
-                <div className="absolute top-full right-0 lg:left-0 mt-2 w-52 bg-white border border-slate-200 shadow-xl rounded-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all transform origin-top scale-95 group-hover:scale-100 py-2">
-                  <a href="#tecnicas" className="flex items-center gap-3 px-4 py-3 text-[11px] font-black uppercase tracking-widest text-slate-800 hover:bg-slate-50 hover:text-primary transition-colors">
-                    <MonitorCheck size={16} className="text-primary" />
-                    Técnicas
-                  </a>
-                  <a href="#blandas" className="flex items-center gap-3 px-4 py-3 text-[11px] font-black uppercase tracking-widest text-slate-800 hover:bg-slate-50 hover:text-primary transition-colors">
-                    <BrainCircuit size={16} className="text-primary" />
-                    Blandas
-                  </a>
-                </div>
-              </div>
+              <a href="#habilidades" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
+                Habilidades
+              </a>
+              <a href="#soporte" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
+                Soporte Técnico
+              </a>
+              <a href="#contacto" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
+                Contacto
+              </a>
             </nav>
             <div className="flex items-center gap-4">
               <a 
                 href={DRIVE_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-primary text-white text-[12px] font-black px-8 py-3.5 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em] flex items-center gap-2"
+                className="bg-primary text-white text-[11px] font-black px-6 py-3 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em] flex items-center gap-2"
               >
-                <FolderOpen size={16} />
-                Drive Proyecto
+                <FolderOpen size={14} />
+                Drive
               </a>
             </div>
           </div>
@@ -115,6 +110,7 @@ export default function AlturiaCorporatePage() {
       </header>
 
       <main className="flex-grow pt-24">
+        {/* Sección Hero */}
         <section id="inicio" className="relative h-[calc(100vh-6rem)] w-full bg-slate-950 overflow-hidden">
           <div className="relative h-full w-full">
             <Image
@@ -141,6 +137,7 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
+        {/* Sección Información Institucional */}
         <section id="institucion" className="py-24 bg-background border-b border-slate-200 overflow-hidden">
           <div className="max-w-[100rem] mx-auto px-6 md:px-12">
             <div className="flex flex-col items-center justify-center gap-12">
@@ -174,16 +171,20 @@ export default function AlturiaCorporatePage() {
                 </div>
               </div>
 
-              {/* Botones de acción movidos debajo de la información */}
+              {/* Botones de acción debajo de la información */}
               <div className="flex flex-wrap justify-center gap-6 pt-10">
                 <a href="#diagnostico" className="flex items-center gap-3 bg-white text-slate-900 border border-slate-200 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-primary hover:text-white transition-all group shadow-md">
                   <FileText size={18} />
-                  Diagnóstico
+                  Diagnóstico Tecnológico
                   <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
                 </a>
                 <a href="#habilidades" className="flex items-center gap-3 bg-white text-slate-900 border border-slate-200 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-primary hover:text-white transition-all group shadow-md">
                   <BrainCircuit size={18} />
                   Habilidades
+                </a>
+                <a href="#soporte" className="flex items-center gap-3 bg-white text-slate-900 border border-slate-200 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-primary hover:text-white transition-all group shadow-md">
+                  <Wrench size={18} />
+                  Soporte Técnico
                 </a>
                 <a href={DRIVE_LINK} target="_blank" className="flex items-center gap-3 bg-accent text-white px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:brightness-110 transition-all shadow-lg shadow-accent/20">
                   <FolderOpen size={18} />
@@ -193,9 +194,30 @@ export default function AlturiaCorporatePage() {
             </div>
           </div>
         </section>
+
+        {/* Sección Placeholder para Diagnóstico */}
+        <section id="diagnostico" className="py-24 bg-white/50">
+          <div className="max-w-7xl mx-auto px-6 text-center">
+            <h2 className="text-3xl font-black uppercase tracking-widest text-slate-300">Sección de Diagnóstico Tecnológico</h2>
+          </div>
+        </section>
+
+        {/* Sección Placeholder para Habilidades */}
+        <section id="habilidades" className="py-24 bg-background">
+          <div className="max-w-7xl mx-auto px-6 text-center">
+            <h2 className="text-3xl font-black uppercase tracking-widest text-slate-300">Sección de Habilidades</h2>
+          </div>
+        </section>
+
+        {/* Sección Placeholder para Soporte */}
+        <section id="soporte" className="py-24 bg-white/50">
+          <div className="max-w-7xl mx-auto px-6 text-center">
+            <h2 className="text-3xl font-black uppercase tracking-widest text-slate-300">Sección de Soporte Técnico</h2>
+          </div>
+        </section>
       </main>
 
-      <footer className="bg-slate-900 text-white pt-20 pb-10">
+      <footer id="contacto" className="bg-slate-900 text-white pt-20 pb-10">
         <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
           
           {/* Lado Izquierdo: Alturia Branding */}
