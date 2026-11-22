@@ -9,7 +9,7 @@ import {
   Mail
 } from 'lucide-react';
 import logotipo from '@/assets/logotipo.webp';
-import unetiLogo from '@/assets/uneti.svg';
+import unetiLogo from '@/assets/uneti.png';
 import inicioImg from '@/assets/inicio.jpg';
 
 export default function AlturiaCorporatePage() {
@@ -42,7 +42,7 @@ export default function AlturiaCorporatePage() {
         }`}
       >
         <div className="w-full px-6 md:px-12 flex items-center justify-between">
-          <div className="relative flex items-center shrink-0 cursor-pointer h-20">
+          <a href="/" className="relative flex items-center shrink-0 cursor-pointer h-20">
             <div className="relative w-80 h-20 flex items-center">
               <Image 
                 src={logotipo} 
@@ -66,11 +66,11 @@ export default function AlturiaCorporatePage() {
                 </span>
               </div>
             </div>
-          </div>
+          </a>
           
           <div className="flex items-center gap-8">
             <nav className="hidden xl:flex items-center gap-6">
-              <a href="#inicio" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
+              <a href="/" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                 Inicio
               </a>
               <a href="/institucion" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
@@ -105,7 +105,6 @@ export default function AlturiaCorporatePage() {
       </header>
 
       <main className="flex-grow pt-24">
-        {/* Sección Hero */}
         <section id="inicio" className="relative h-[calc(100vh-6rem)] w-full bg-slate-950 overflow-hidden">
           <div className="relative h-full w-full">
             <Image
@@ -117,7 +116,6 @@ export default function AlturiaCorporatePage() {
               quality={100}
             />
             <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-transparent z-10 w-[70%]" />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-slate-950/20 z-10" />
             <div className="absolute inset-0 z-20 flex items-center px-6 md:px-12 lg:px-24">
               <div className="max-w-4xl space-y-8">
                 <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-[1.1] tracking-tighter">
@@ -132,7 +130,6 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
-        {/* Sección Información Institucional */}
         <section id="institucion" className="py-24 bg-background border-b border-slate-200 overflow-hidden">
           <div className="max-w-[100rem] mx-auto px-6 md:px-12">
             <div className="flex flex-col items-center justify-center gap-12">
@@ -192,8 +189,6 @@ export default function AlturiaCorporatePage() {
 
       <footer id="contacto" className="bg-slate-900 text-white pt-20 pb-10">
         <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-          
-          {/* Lado Izquierdo: Alturia Branding */}
           <div className="space-y-8">
             <div className="relative flex items-center w-72 h-20 brightness-0 invert opacity-90">
               <Image 
@@ -222,7 +217,6 @@ export default function AlturiaCorporatePage() {
             </div>
           </div>
 
-          {/* Lado Derecho: Info Universitaria */}
           <div className="space-y-8">
             <div className="flex items-start gap-6">
               <div className="w-16 h-16 bg-white rounded-xl flex items-center justify-center shrink-0 p-2 overflow-hidden">
@@ -269,7 +263,6 @@ export default function AlturiaCorporatePage() {
               </div>
             </div>
           </div>
-
         </div>
       </footer>
     </div>
