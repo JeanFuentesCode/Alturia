@@ -1,4 +1,3 @@
-
 'use client';
 
 import React from 'react';
@@ -25,28 +24,41 @@ export default function AlturiaCorporatePage() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-slate-900 font-sans">
-      {/* Header con Logo a la izquierda y Navegación a la derecha */}
-      <header className="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md py-5 border-b border-slate-100 h-24 flex items-center">
+    <div className="min-h-screen flex flex-col bg-white text-slate-900">
+      {/* Header Corporativo */}
+      <header className="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md py-4 border-b border-slate-100 h-24 flex items-center">
         <div className="w-full px-6 md:px-12 flex items-center justify-between">
           
-          {/* Logo a la izquierda con subtítulo animado al hacer hover */}
-          <div className="group flex items-center gap-4 shrink-0 cursor-pointer overflow-hidden">
-            <div className="relative w-48 h-16">
+          {/* Brand Area: Logo + Texto Tricolor Superpuesto */}
+          <div className="relative flex items-center shrink-0 cursor-pointer h-20">
+            {/* El logo es grande y transparente, lo posicionamos como base */}
+            <div className="relative w-48 h-20">
               <Image 
                 src={logotipo} 
                 alt="Alturia Logo" 
                 fill
-                className="object-contain object-left"
+                className="object-contain object-left opacity-90"
                 priority
               />
+              
+              {/* Texto Alturia Superpuesto: Fuente Corrida Tricolor */}
+              <div className="absolute left-8 top-1/2 -translate-y-1/2 flex flex-col pointer-events-none">
+                <span className="font-dancing-script text-4xl font-bold tracking-tight mb-0.5 leading-none select-none drop-shadow-sm"
+                      style={{
+                        background: 'linear-gradient(to bottom, #F1D302 33%, #06379E 33%, #06379E 66%, #D80027 66%)',
+                        WebkitBackgroundClip: 'text',
+                        WebkitTextFillColor: 'transparent',
+                      }}>
+                  Alturia
+                </span>
+                <span className="text-[9px] font-black uppercase tracking-[0.15em] text-slate-600 whitespace-nowrap">
+                  Fundación Nacional por el Turismo Social
+                </span>
+              </div>
             </div>
-            <span className="text-[10px] font-bold uppercase tracking-wider text-primary translate-x-[-110%] opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500 ease-out whitespace-nowrap">
-              Fundación Nacional por el Turismo Social
-            </span>
           </div>
           
-          {/* Navegación y Botón a la derecha */}
+          {/* Navegación y Contacto a la derecha */}
           <div className="flex items-center gap-10">
             <nav className="hidden lg:flex items-center gap-10">
               {['Inicio', 'Institución', 'Valores', 'Sedes'].map((item) => (
@@ -75,13 +87,13 @@ export default function AlturiaCorporatePage() {
               src={images.hero_corporate.url}
               alt="Turismo Social Venezuela"
               fill
-              className="object-cover opacity-90"
+              className="object-cover opacity-80"
               priority
               quality={100}
               data-ai-hint={images.hero_corporate.hint}
             />
           </div>
-          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-slate-950/20 to-transparent z-10" />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/70 via-slate-950/20 to-transparent z-10" />
 
           <div className="relative z-20 max-w-7xl mx-auto px-6 md:px-12 w-full">
             <div className="max-w-2xl space-y-6">
@@ -107,18 +119,8 @@ export default function AlturiaCorporatePage() {
                   <div className="w-20 h-1.5 bg-primary rounded-full" />
                 </div>
                 <p className="text-slate-700 text-lg leading-relaxed">
-                  En <strong>Alturia</strong> (Fundación Nacional por el Turismo Social) hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle.
+                  En <strong>Alturia</strong> (Fundación Nacional por el Turismo Social) hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana.
                 </p>
-                <div className="grid grid-cols-2 gap-6">
-                  <div className="p-5 bg-slate-50 border-l-4 border-primary rounded-r-xl shadow-sm">
-                    <p className="text-[10px] uppercase font-bold text-slate-500 mb-1">Enfoque</p>
-                    <p className="text-sm font-bold text-slate-700">Sector Público</p>
-                  </div>
-                  <div className="p-5 bg-slate-50 border-l-4 border-primary rounded-r-xl shadow-sm">
-                    <p className="text-[10px] uppercase font-bold text-slate-500 mb-1">Alcance</p>
-                    <p className="text-sm font-bold text-slate-700">Estudiantil</p>
-                  </div>
-                </div>
               </div>
               <div className="relative aspect-video lg:aspect-square rounded-3xl overflow-hidden shadow-2xl">
                 <Image

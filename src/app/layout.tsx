@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Dancing_Script } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({ subsets: ["latin"], variable: '--font-inter' });
+const dancingScript = Dancing_Script({ subsets: ["latin"], variable: '--font-dancing-script' });
 
 export const metadata: Metadata = {
   title: "Alturia | Fundación Nacional por el Turismo Social",
@@ -16,7 +17,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es" className="scroll-smooth">
-      <body className={inter.className}>{children}</body>
+      <body className={`${inter.variable} ${dancingScript.variable} font-sans`}>{children}</body>
     </html>
   );
 }
