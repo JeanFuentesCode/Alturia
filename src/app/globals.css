@@ -1,31 +1,30 @@
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    /* Azul Cielo Claro más perceptible */
-    --background: 195 100% 95%; 
+    /* Azul Cielo más intenso y vibrante */
+    --background: 198 85% 90%; 
     --foreground: 222 47% 11%;
     --card: 0 0% 100%;
     --card-foreground: 222 47% 11%;
     --popover: 0 0% 100%;
     --popover-foreground: 222 47% 11%;
-    --primary: 222 47% 11%;
+    --primary: 215 90% 35%;
     --primary-foreground: 210 40% 98%;
-    --secondary: 195 60% 90%;
+    --secondary: 198 60% 85%;
     --secondary-foreground: 222 47% 11%;
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 35 92% 40%;
+    --accent: 35 92% 45%;
     --accent-foreground: 210 40% 98%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
-    --border: 195 30% 88%;
-    --input: 195 30% 88%;
-    --ring: 35 92% 40%;
-    --radius: 0.5rem;
+    --border: 198 30% 80%;
+    --input: 198 30% 80%;
+    --ring: 215 90% 35%;
+    --radius: 0.75rem;
   }
 }
 
@@ -34,29 +33,8 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground antialiased selection:bg-accent/20 selection:text-accent;
+    @apply bg-background text-foreground antialiased selection:bg-primary/20 selection:text-primary;
   }
-}
-
-.nav-link {
-  @apply relative text-sm tracking-[0.2em] uppercase transition-colors duration-300 hover:text-accent;
-}
-
-.nav-link::after {
-  content: '';
-  @apply absolute bottom-[-4px] left-0 w-0 h-[1px] bg-accent transition-all duration-500 ease-in-out;
-}
-
-.nav-link:hover::after {
-  @apply w-full;
-}
-
-.nav-link.active {
-  @apply text-accent;
-}
-
-.nav-link.active::after {
-  @apply w-full;
 }
 
 .text-balance {
