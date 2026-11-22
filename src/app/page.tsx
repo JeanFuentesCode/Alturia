@@ -29,10 +29,10 @@ export default function AlturiaCorporatePage() {
       <header className="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md py-4 border-b border-slate-100 h-24 flex items-center">
         <div className="w-full px-6 md:px-12 flex items-center justify-between">
           
-          {/* Brand Area: Logo + Texto Tricolor Superpuesto */}
+          {/* Brand Area: Logo + Texto Tricolor */}
           <div className="relative flex items-center shrink-0 cursor-pointer h-20">
-            {/* El logo es grande y transparente, lo posicionamos como base */}
-            <div className="relative w-48 h-20">
+            {/* El logo es la base */}
+            <div className="relative w-56 h-20">
               <Image 
                 src={logotipo} 
                 alt="Alturia Logo" 
@@ -41,9 +41,9 @@ export default function AlturiaCorporatePage() {
                 priority
               />
               
-              {/* Texto Alturia Superpuesto: Fuente Corrida Tricolor */}
-              <div className="absolute left-8 top-1/2 -translate-y-1/2 flex flex-col pointer-events-none">
-                <span className="font-dancing-script text-4xl font-bold tracking-tight mb-0.5 leading-none select-none drop-shadow-sm"
+              {/* Texto Alturia Superpuesto: Fuente Corrida Tricolor - Desplazado a la derecha */}
+              <div className="absolute left-14 top-1/2 -translate-y-1/2 flex flex-col pointer-events-none">
+                <span className="font-dancing-script text-4xl font-bold tracking-tight mb-0.5 leading-none select-none drop-shadow-md"
                       style={{
                         background: 'linear-gradient(to bottom, #F1D302 33%, #06379E 33%, #06379E 66%, #D80027 66%)',
                         WebkitBackgroundClip: 'text',
@@ -51,7 +51,7 @@ export default function AlturiaCorporatePage() {
                       }}>
                   Alturia
                 </span>
-                <span className="text-[9px] font-black uppercase tracking-[0.15em] text-slate-600 whitespace-nowrap">
+                <span className="text-[9px] font-black uppercase tracking-[0.15em] text-slate-600 whitespace-nowrap drop-shadow-sm">
                   Fundación Nacional por el Turismo Social
                 </span>
               </div>
