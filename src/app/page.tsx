@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import Image from 'next/image';
 import { 
   Users, 
@@ -15,14 +15,6 @@ import {
 import images from '@/app/lib/placeholder-images.json';
 
 export default function AlturiaCorporatePage() {
-  const [isScrolled, setIsScrolled] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => setIsScrolled(window.scrollY > 50);
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
   const values = [
     { icon: <Users size={28} />, name: "Accesibilidad", desc: "Turismo para trabajadores y estudiantes sin barreras." },
     { icon: <Handshake size={28} />, name: "Compromiso Social", desc: "Priorizamos el bienestar colectivo sobre el interés particular." },
@@ -33,32 +25,26 @@ export default function AlturiaCorporatePage() {
 
   return (
     <div className="min-h-screen flex flex-col bg-background text-slate-900 font-sans">
-      {/* Header flotante sobre la imagen */}
-      <header 
-        className={`fixed top-0 w-full z-50 transition-all duration-500 ${
-          isScrolled 
-            ? 'bg-white/90 backdrop-blur-md py-3 shadow-lg border-b border-slate-200' 
-            : 'bg-transparent py-6 border-b border-transparent'
-        }`}
-      >
-        <div className="w-full px-6 md:px-12 flex justify-between items-center">
-          <div className="flex items-center gap-3 shrink-0">
+      {/* Header Sólido - No solapa la imagen */}
+      <header className="sticky top-0 w-full z-50 bg-white py-4 shadow-md border-b border-slate-200">
+        <div className="w-full px-4 md:px-8 flex justify-between items-center">
+          <div className="group flex items-center gap-3 shrink-0 cursor-default">
             <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-primary/20">A</div>
             <div className="flex flex-col">
-              <span className={`text-xl font-bold tracking-tight leading-none transition-colors duration-300 ${isScrolled ? 'text-slate-800' : 'text-white'}`}>ALTURIA</span>
-              <span className={`text-[10px] font-bold uppercase tracking-wider mt-1 transition-colors duration-300 ${isScrolled ? 'text-slate-500' : 'text-slate-200'}`}>Fundación Nacional por el Turismo Social</span>
+              <span className="text-xl font-bold tracking-tight leading-none text-slate-800">ALTURIA</span>
+              <span className="text-[10px] font-bold uppercase tracking-wider mt-1 text-slate-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                Fundación Nacional por el Turismo Social
+              </span>
             </div>
           </div>
           
           <div className="flex items-center gap-8">
-            <nav className={`hidden lg:flex items-center gap-8 border-r pr-8 mr-2 transition-colors duration-300 ${isScrolled ? 'border-slate-300/50' : 'border-white/20'}`}>
+            <nav className="hidden lg:flex items-center gap-8 border-r border-slate-200 pr-8 mr-2">
               {['Inicio', 'Institución', 'Valores', 'Sedes'].map((item) => (
                 <a 
                   key={item}
                   href={`#${item.toLowerCase()}`} 
-                  className={`text-sm font-bold uppercase tracking-widest transition-colors ${
-                    isScrolled ? 'text-slate-600 hover:text-primary' : 'text-white/80 hover:text-white'
-                  }`}
+                  className="text-xs font-bold uppercase tracking-widest text-slate-600 hover:text-primary transition-colors"
                 >
                   {item}
                 </a>
@@ -66,12 +52,10 @@ export default function AlturiaCorporatePage() {
             </nav>
 
             <div className="flex items-center gap-4">
-              <button className={`hidden md:block text-sm font-bold px-5 py-2 rounded-md transition-all ${
-                isScrolled ? 'text-primary hover:bg-slate-100' : 'text-white hover:bg-white/10'
-              }`}>
+              <button className="hidden md:block text-xs font-bold px-4 py-2 rounded-md text-primary hover:bg-slate-50 transition-all uppercase tracking-wider">
                 Portal Beneficiarios
               </button>
-              <button className="bg-primary text-white text-sm font-bold px-6 py-2.5 rounded-md shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all">
+              <button className="bg-primary text-white text-xs font-bold px-6 py-2.5 rounded-md shadow-lg shadow-primary/30 hover:bg-primary/90 transition-all uppercase tracking-widest">
                 Contacto
               </button>
             </div>
@@ -80,34 +64,30 @@ export default function AlturiaCorporatePage() {
       </header>
 
       <main className="flex-grow">
-        {/* Hero Section sin padding superior para que la imagen cubra todo el fondo del menú */}
-        <section id="inicio" className="relative h-screen flex items-center bg-slate-900 overflow-hidden">
+        {/* Hero Section - Ahora empieza después del menú */}
+        <section id="inicio" className="relative h-[85vh] flex items-center bg-slate-900 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
               src={images.hero_corporate.url}
               alt="Turismo Social Venezuela"
               fill
-              className="object-cover opacity-70 animate-in fade-in zoom-in-105 duration-1000"
+              className="object-cover opacity-80 animate-in fade-in duration-1000"
               priority
               quality={100}
               sizes="100vw"
               data-ai-hint={images.hero_corporate.hint}
             />
           </div>
-          <div className="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-transparent to-background z-10" />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-slate-950/40 to-transparent z-10" />
 
           <div className="relative z-20 max-w-7xl mx-auto px-6 w-full">
-            <div className="max-w-2xl space-y-6 -mt-20">
-              <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/30 backdrop-blur-sm border border-white/20 rounded-full">
-                <span className="w-2 h-2 bg-sky-400 rounded-full animate-pulse" />
-                <span className="text-white text-[10px] font-bold uppercase tracking-widest">Institución del Estado Venezolano</span>
-              </div>
+            <div className="max-w-2xl space-y-6">
               <h1 className="text-5xl md:text-7xl font-extrabold text-white leading-tight tracking-tight">
                 Viajar bien, <br/>
                 <span className="text-sky-400">sin complicaciones.</span>
               </h1>
-              <p className="text-slate-100 text-lg md:text-xl leading-relaxed max-w-xl font-medium drop-shadow-md">
-                Garantizamos el derecho al descanso y la recreación de los trabajadores públicos y estudiantes venezolanos con excelencia operativa.
+              <p className="text-slate-200 text-lg md:text-xl leading-relaxed max-w-xl font-medium drop-shadow-md">
+                Garantizamos el derecho al descanso y la recreación de los trabajadores y estudiantes con excelencia operativa.
               </p>
               <div className="flex flex-wrap gap-4 pt-4">
                 <button className="bg-white text-slate-900 font-bold px-8 py-4 rounded-xl flex items-center gap-2 hover:bg-slate-100 transition-all shadow-xl">
@@ -286,14 +266,14 @@ export default function AlturiaCorporatePage() {
             <h4 className="text-xs font-black uppercase tracking-[0.3em] text-slate-500 border-b border-slate-800 pb-4">Atención Ciudadana</h4>
             <div className="space-y-4 text-sm text-slate-400 font-bold">
               <p className="flex items-center gap-3"><MapPin size={18} className="text-primary" /> Caracas, El Rosal.</p>
-              <p className="flex items-center gap-3">contacto@alturia.gob.ve</p>
+              <p className="flex items-center gap-3">contacto@alturia.ve</p>
               <p className="flex items-center gap-3 text-primary text-lg">0800-ALTURIA</p>
             </div>
           </div>
         </div>
         
         <div className="max-w-7xl mx-auto px-6 mt-20 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] text-slate-500 font-black uppercase tracking-[0.3em]">
-          <p>© 2024 Fundación Nacional por el Turismo Social. República Bolivariana de Venezuela.</p>
+          <p>© 2024 Fundación Nacional por el Turismo Social.</p>
           <div className="flex gap-8">
             <a href="#" className="hover:text-white transition-colors">Aviso Legal</a>
             <a href="#" className="hover:text-white transition-colors">Privacidad</a>
