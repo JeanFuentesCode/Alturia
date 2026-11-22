@@ -1,3 +1,4 @@
+
 'use client';
 
 import React, { useState, useEffect } from 'react';
@@ -10,7 +11,6 @@ import {
   Flag, 
   ChevronRight,
   MapPin,
-  Building2,
   Globe
 } from 'lucide-react';
 import images from '@/app/lib/placeholder-images.json';
@@ -33,14 +33,14 @@ export default function AlturiaCorporatePage() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 font-sans">
+    <div className="min-h-screen flex flex-col bg-background text-slate-900 font-sans">
       <header 
         className={`fixed top-0 w-full z-50 transition-all duration-300 border-b ${
-          isScrolled ? 'bg-white py-3 shadow-md border-slate-200' : 'bg-white/95 py-5 border-transparent'
+          isScrolled ? 'bg-white/95 py-3 shadow-md border-slate-200' : 'bg-white/80 py-5 border-transparent'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
-          <div className="flex items-center gap-3">
+        <div className="w-full px-4 md:px-10 flex justify-between items-center">
+          <div className="flex items-center gap-3 shrink-0">
             <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">A</div>
             <div className="flex flex-col">
               <span className="text-xl font-bold tracking-tight text-slate-800 leading-none">ALTURIA</span>
@@ -48,20 +48,22 @@ export default function AlturiaCorporatePage() {
             </div>
           </div>
           
-          <nav className="hidden lg:flex items-center gap-8">
-            <a href="#inicio" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Inicio</a>
-            <a href="#institucion" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Institución</a>
-            <a href="#valores" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Valores</a>
-            <a href="#sedes" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Sedes</a>
-          </nav>
+          <div className="flex items-center gap-8">
+            <nav className="hidden lg:flex items-center gap-8 border-r border-slate-200 pr-8 mr-2">
+              <a href="#inicio" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Inicio</a>
+              <a href="#institucion" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Institución</a>
+              <a href="#valores" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Valores</a>
+              <a href="#sedes" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Sedes</a>
+            </nav>
 
-          <div className="flex items-center gap-4">
-            <button className="hidden md:block text-sm font-bold text-primary px-5 py-2 hover:bg-slate-100 rounded-md transition-all">
-              Portal Beneficiarios
-            </button>
-            <button className="bg-primary text-white text-sm font-bold px-6 py-2.5 rounded-md shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
-              Contacto
-            </button>
+            <div className="flex items-center gap-4">
+              <button className="hidden md:block text-sm font-bold text-primary px-5 py-2 hover:bg-slate-100 rounded-md transition-all">
+                Portal Beneficiarios
+              </button>
+              <button className="bg-primary text-white text-sm font-bold px-6 py-2.5 rounded-md shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
+                Contacto
+              </button>
+            </div>
           </div>
         </div>
       </header>
@@ -107,7 +109,7 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
-        <section id="institucion" className="py-24 bg-white">
+        <section id="institucion" className="py-24 bg-white/50 backdrop-blur-sm">
           <div className="max-w-7xl mx-auto px-6">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
               <div className="space-y-8">
@@ -120,17 +122,17 @@ export default function AlturiaCorporatePage() {
                   En <strong>Alturia</strong> hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana para que nuestra gente solo se preocupe por disfrutar al máximo.
                 </p>
                 <div className="grid grid-cols-2 gap-6">
-                  <div className="p-4 bg-slate-50 border-l-4 border-primary rounded-r-lg">
+                  <div className="p-4 bg-white/80 border-l-4 border-primary rounded-r-lg shadow-sm">
                     <p className="text-[10px] uppercase font-bold text-slate-400 mb-1">Enfoque</p>
                     <p className="text-sm font-bold text-slate-700">Trabajadores y Estudiantes</p>
                   </div>
-                  <div className="p-4 bg-slate-50 border-l-4 border-primary rounded-r-lg">
+                  <div className="p-4 bg-white/80 border-l-4 border-primary rounded-r-lg shadow-sm">
                     <p className="text-[10px] uppercase font-bold text-slate-400 mb-1">Alcance</p>
                     <p className="text-sm font-bold text-slate-700">Territorio Nacional</p>
                   </div>
                 </div>
               </div>
-              <div className="relative aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-2xl border-8 border-slate-50">
+              <div className="relative aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-2xl border-8 border-white/80">
                 <Image
                   src={images.mission_corporate.url}
                   alt="Misión Alturia"
@@ -143,7 +145,7 @@ export default function AlturiaCorporatePage() {
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mt-32">
-              <div className="order-2 lg:order-1 relative aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-2xl border-8 border-slate-50">
+              <div className="order-2 lg:order-1 relative aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-2xl border-8 border-white/80">
                 <Image
                   src={images.vision_corporate.url}
                   alt="Visión Alturia"
@@ -177,7 +179,7 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
-        <section id="valores" className="py-24 bg-slate-100">
+        <section id="valores" className="py-24 bg-sky-50/50">
           <div className="max-w-7xl mx-auto px-6">
             <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
               <h2 className="text-primary font-bold text-sm uppercase tracking-[0.3em]">Cultura Organizacional</h2>
@@ -198,7 +200,7 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
-        <section id="sedes" className="py-24 bg-white border-b border-slate-100">
+        <section id="sedes" className="py-24 bg-white/30 backdrop-blur-sm border-b border-slate-100">
           <div className="max-w-7xl mx-auto px-6">
             <div className="flex flex-col lg:flex-row justify-between items-end gap-6 mb-16">
               <div className="space-y-4">
@@ -216,7 +218,7 @@ export default function AlturiaCorporatePage() {
                 { city: "Nueva Esparta", type: "Sucursal Insular", address: "Porlamar, Av. 4 de Mayo." },
                 { city: "Bolívar", type: "Sucursal Guayana", address: "Puerto Ordaz, Alta Vista." }
               ].map((sede, i) => (
-                <div key={i} className="flex gap-4 p-6 bg-slate-50 rounded-xl">
+                <div key={i} className="flex gap-4 p-6 bg-white/80 rounded-xl shadow-sm">
                   <div className="mt-1 text-primary">
                     <MapPin size={20} />
                   </div>
