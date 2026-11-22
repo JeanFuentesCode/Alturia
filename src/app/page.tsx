@@ -143,12 +143,15 @@ export default function AlturiaCorporatePage() {
 
             {/* Texto en la sección principal - Todo Blanco, Lado Izquierdo */}
             <div className="absolute inset-0 z-20 flex items-center px-6 md:px-12 lg:px-24">
-              <div className="max-w-2xl space-y-6">
-                <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white leading-[1.1] tracking-tighter">
-                  Tu mejor opción para descubrir el mundo.
+              <div className="max-w-4xl space-y-8">
+                <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white leading-[1.1] tracking-tighter">
+                  Tu mejor opción <br />
+                  <span className="font-dancing-script text-white text-6xl md:text-8xl lg:text-9xl font-medium">
+                    para descubrir el mundo.
+                  </span>
                 </h1>
-                <p className="text-xl md:text-2xl text-white font-medium max-w-xl leading-relaxed opacity-90">
-                  En Alturia hacemos que cada viaje sea simple, cómodo y memorable.
+                <p className="text-xl md:text-2xl text-white font-medium max-w-2xl leading-relaxed opacity-90">
+                  En Alturia hacemos que cada experiencia sea única, memorable y que genere recuerdos.
                 </p>
               </div>
             </div>
