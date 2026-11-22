@@ -223,8 +223,8 @@ export default function AlturiaCorporatePage() {
             </div>
           </div>
 
-          {/* Lado Derecho: Info Universitaria */}
-          <div className="bg-slate-800/40 p-10 rounded-3xl border border-slate-700/50 space-y-8">
+          {/* Lado Derecho: Info Universitaria (Sin recuadro) */}
+          <div className="space-y-8">
             <div className="flex items-start gap-6">
               <div className="w-16 h-16 bg-white rounded-xl flex items-center justify-center shrink-0 p-2 overflow-hidden">
                 <Image 
@@ -248,21 +248,25 @@ export default function AlturiaCorporatePage() {
 
             <div className="space-y-6 pt-4 border-t border-slate-700/50">
               <div>
-                <span className="text-[10px] text-slate-500 font-black uppercase tracking-widest block mb-2">Autores</span>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <div className="bg-slate-900/50 p-3 rounded-lg border border-slate-700/30">
-                    <p className="text-[12px] font-bold text-slate-200">Omer Primera</p>
-                    <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. 28.456.174</p>
+                <span className="text-[10px] text-slate-500 font-black uppercase tracking-widest block mb-4">Autores del Proyecto</span>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  <div className="space-y-1">
+                    <p className="text-[13px] font-bold text-slate-200">Jean Fuentes</p>
+                    <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. 31.549.489</p>
                   </div>
-                  <div className="bg-slate-900/50 p-3 rounded-lg border border-slate-700/30">
-                    <p className="text-[12px] font-bold text-slate-200">Alejandro Reyes</p>
-                    <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. 31.467.581</p>
+                  <div className="space-y-1">
+                    <p className="text-[13px] font-bold text-slate-200">Terry Graterol</p>
+                    <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. (Pendiente)</p>
+                  </div>
+                  <div className="space-y-1">
+                    <p className="text-[13px] font-bold text-slate-200">Aldi Rios</p>
+                    <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. (Pendiente)</p>
                   </div>
                 </div>
               </div>
 
               <div className="text-[11px] text-slate-400 leading-relaxed font-medium">
-                Sede Central • Venezuela <br />
+                Sede Principal • Dto. Capital, Venezuela <br />
                 Aragua, Carabobo y Yaracuy
               </div>
             </div>
