@@ -161,11 +161,11 @@ export default function AlturiaCorporatePage() {
         </section>
 
         <section id="institucion" className="py-24 bg-background border-b border-slate-200 overflow-hidden">
-          <div className="w-full px-6 md:px-12">
-            <div className="flex flex-col lg:flex-row items-center justify-center gap-10 lg:gap-20">
-              {/* Branding Section */}
-              <div className="flex flex-col items-center lg:items-center shrink-0">
-                <div className="relative w-80 h-32 flex items-center justify-center">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
+            <div className="flex flex-col lg:flex-row items-center justify-center gap-12 lg:gap-24">
+              {/* Branding Block */}
+              <div className="shrink-0">
+                <div className="relative flex items-center w-80 h-32">
                   <Image 
                     src={logotipo} 
                     alt="Alturia Branding Logo" 
@@ -173,7 +173,7 @@ export default function AlturiaCorporatePage() {
                     height={120}
                     className="object-contain opacity-95 h-full w-auto"
                   />
-                  <div className="absolute left-24 top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
+                  <div className="absolute left-[88px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
                     <span className="font-dancing-script text-7xl font-bold tracking-tight leading-none select-none drop-shadow-xl"
                           style={{
                             background: 'linear-gradient(to bottom, #F1D302 33%, #06379E 33%, #06379E 66%, #D80027 66%)',
@@ -189,8 +189,8 @@ export default function AlturiaCorporatePage() {
                 </div>
               </div>
 
-              {/* Description Section */}
-              <div className="max-w-4xl">
+              {/* Text Block */}
+              <div className="max-w-3xl">
                 <p className="text-slate-800 text-2xl md:text-3xl font-bold leading-[1.4] tracking-tight text-center lg:text-left">
                   La <span className="text-primary">Fundación Nacional por el Turismo Social — Alturia</span> nace con el propósito fundamental de garantizar que el derecho al descanso, la recreación y el turismo sea accesible para todos los trabajadores de organismos públicos y la comunidad estudiantil de Venezuela.
                 </p>
