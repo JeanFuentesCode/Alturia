@@ -1,3 +1,4 @@
+
 'use client';
 
 import React, { useState, useEffect } from 'react';
@@ -124,7 +125,7 @@ export default function OrganigramaPage() {
 
               <button 
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                className="xl:hidden p-2 text-slate-900 hover:bg-slate-100 rounded-lg transition-colors"
+                className="xl:hidden p-2 text-slate-900 hover:bg-slate-100 rounded-lg transition-colors z-[110]"
               >
                 {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
               </button>
@@ -132,9 +133,9 @@ export default function OrganigramaPage() {
           </div>
         </div>
 
-        {/* Mobile Menu - Corregido */}
-        <div className={`xl:hidden fixed inset-0 top-24 bg-white opacity-100 z-[100] transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
-          <div className="flex flex-col p-6 space-y-4 h-full bg-white">
+        {/* Mobile Menu - CORREGIDO FONDO SÓLIDO Y OPACO */}
+        <div className={`xl:hidden fixed inset-0 top-24 bg-white z-[100] transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+          <div className="flex flex-col p-6 space-y-4 h-full bg-white overflow-y-auto">
             <a href="/" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Inicio</a>
             <div className="py-4 border-b border-slate-100">
               <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-4">Sobre Nosotros</p>
@@ -193,7 +194,6 @@ export default function OrganigramaPage() {
               </a>
             </div>
 
-            {/* Contenedor del Organigrama - Mejorado para móvil */}
             <div className="relative w-full aspect-[3/4] sm:aspect-[4/3] md:aspect-[16/10] lg:aspect-[21/9] bg-white/40 backdrop-blur-sm rounded-3xl md:rounded-[2.5rem] overflow-hidden border border-slate-300 group shadow-inner">
               <iframe 
                 src={ORGANIGRAMA_EMBED_LINK} 
