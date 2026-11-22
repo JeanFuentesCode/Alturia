@@ -232,7 +232,7 @@ export default function AlturiaCorporatePage() {
                 <h4 className="text-lg font-black text-white leading-tight">
                   Universidad Nacional Experimental de las Telecomunicaciones e Informática (UNETI)
                 </h4>
-                <p className="text-primary text-[11px] font-bold uppercase tracking-widest">
+                <p className="text-white text-[11px] font-bold uppercase tracking-widest">
                   Proyecto Sociotecnológico I • Soporte Técnico
                 </p>
               </div>
