@@ -12,7 +12,6 @@ import {
   MonitorCheck,
   BrainCircuit
 } from 'lucide-react';
-import images from '@/app/lib/placeholder-images.json';
 import logotipo from '@/assets/logotipo.webp';
 import inicioImg from '@/assets/inicio.jpg';
 
@@ -161,10 +160,10 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
-        <section id="institucion" className="py-24 bg-background border-b border-slate-200">
-          <div className="max-w-7xl mx-auto px-6 md:px-12">
-            <div className="flex flex-col lg:flex-row items-center gap-16">
-              {/* Branding Section */}
+        <section id="institucion" className="py-24 bg-background border-b border-slate-200 overflow-hidden">
+          <div className="w-full px-6 md:px-12">
+            <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-20">
+              {/* Branding Section - Empujado a la izquierda */}
               <div className="flex flex-col items-center lg:items-start shrink-0">
                 <div className="relative w-80 h-32 flex items-center">
                   <Image 
@@ -190,8 +189,8 @@ export default function AlturiaCorporatePage() {
                 </div>
               </div>
 
-              {/* Description Section */}
-              <div className="flex-grow">
+              {/* Description Section - Más amplio para limitar líneas */}
+              <div className="flex-grow max-w-5xl">
                 <p className="text-slate-800 text-2xl md:text-3xl font-bold leading-[1.4] tracking-tight text-center lg:text-left">
                   La <span className="text-primary">Fundación Nacional por el Turismo Social — Alturia</span> nace con el propósito fundamental de garantizar que el derecho al descanso, la recreación y el turismo sea accesible para todos los trabajadores de organismos públicos y la comunidad estudiantil de Venezuela.
                 </p>
