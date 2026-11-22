@@ -1,4 +1,3 @@
-
 'use client';
 
 import React, { useState, useEffect } from 'react';
@@ -147,7 +146,7 @@ export default function InstitucionPage() {
             
             <div className="w-full lg:w-2/5 flex justify-center">
               <div className="relative p-6 group">
-                {/* Bordes Tricolores */}
+                {/* Bordes Tricolores en Imagen */}
                 <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
                 <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 z-10" style={{ borderColor: VZLA_BLUE }}></div>
                 <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 z-10" style={{ borderColor: VZLA_RED }}></div>
@@ -172,7 +171,7 @@ export default function InstitucionPage() {
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="w-full lg:w-2/5 flex justify-center order-2 lg:order-1">
               <div className="relative p-6 group">
-                {/* Bordes Tricolores */}
+                {/* Bordes Tricolores en Imagen */}
                 <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
                 <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 z-10" style={{ borderColor: VZLA_BLUE }}></div>
                 <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 z-10" style={{ borderColor: VZLA_RED }}></div>
@@ -214,10 +213,9 @@ export default function InstitucionPage() {
               <p className="text-slate-500 uppercase tracking-[0.4em] text-xs font-black">Los pilares de nuestra gestión</p>
             </div>
 
-            {/* Imagen Central de Referencia con Bordes Tricolores */}
+            {/* Imagen Central con Bordes Tricolores */}
             <div className="flex justify-center">
               <div className="relative p-6 group w-full max-w-2xl">
-                {/* Bordes esquinados corregidos */}
                 <div className="absolute top-0 left-0 w-16 h-16 border-t-8 border-l-8 z-20" style={{ borderColor: VZLA_YELLOW }}></div>
                 <div className="absolute top-0 right-0 w-16 h-16 border-t-8 border-r-8 z-20" style={{ borderColor: VZLA_BLUE }}></div>
                 <div className="absolute bottom-0 left-0 w-16 h-16 border-b-8 border-l-8 z-20" style={{ borderColor: VZLA_RED }}></div>
@@ -242,41 +240,41 @@ export default function InstitucionPage() {
                 icon: <Users size={32} />, 
                 title: "Accesibilidad", 
                 desc: "Garantizamos el turismo para todos, eliminando barreras y democratizando el descanso.",
-                color: "bg-blue-50"
+                color: "bg-[#F1D302]/10" // Amarillo suave
               },
               { 
                 icon: <ShieldCheck size={32} />, 
                 title: "Compromiso Social", 
                 desc: "Priorizamos el bienestar colectivo sobre cualquier interés, construyendo país desde el servicio.",
-                color: "bg-green-50"
+                color: "bg-[#06379E]/10" // Azul suave
               },
               { 
                 icon: <Heart size={32} />, 
                 title: "Calidez Humana", 
                 desc: "Atención cercana y empática que hace sentir a cada beneficiario parte de nuestra familia.",
-                color: "bg-red-50"
+                color: "bg-[#D80027]/10" // Rojo suave
               },
               { 
                 icon: <Zap size={32} />, 
                 title: "Eficiencia Operativa", 
                 desc: "Optimización constante de procesos para brindar la mejor experiencia tecnológica y logística.",
-                color: "bg-yellow-50"
+                color: "bg-[#F1D302]/10"
               },
               { 
                 icon: <Flag size={32} />, 
                 title: "Identidad Nacional", 
                 desc: "Orgullo profundo por nuestras raíces, promoviendo con pasión las bellezas de Venezuela.",
-                color: "bg-orange-50"
+                color: "bg-[#06379E]/10"
               },
               { 
                 icon: <CheckCircle2 size={32} />, 
                 title: "Excelencia", 
                 desc: "Búsqueda incansable de la calidad en cada detalle de nuestras experiencias turísticas.",
-                color: "bg-purple-50"
+                color: "bg-[#D80027]/10"
               },
             ].map((valor, idx) => (
-              <div key={idx} className="group p-10 rounded-[2.5rem] bg-white border border-slate-100 shadow-2xl shadow-slate-200/50 hover:border-primary/20 transition-all hover:-translate-y-2">
-                <div className={`w-16 h-16 ${valor.color} rounded-2xl flex items-center justify-center text-primary mb-8 mx-auto group-hover:scale-110 transition-transform duration-500`}>
+              <div key={idx} className={`group p-10 rounded-[2.5rem] ${valor.color} border-none shadow-xl shadow-slate-200/50 hover:scale-105 transition-all duration-500`}>
+                <div className="w-16 h-16 bg-white/80 rounded-2xl flex items-center justify-center text-primary mb-8 mx-auto group-hover:rotate-12 transition-transform duration-500">
                   {valor.icon}
                 </div>
                 <div className="text-center mb-6 space-y-3">
@@ -284,11 +282,11 @@ export default function InstitucionPage() {
                     {valor.title}
                   </h3>
                   <div 
-                    className="w-16 h-1 mx-auto rounded-full transition-all group-hover:w-24"
+                    className="w-16 h-1.5 mx-auto rounded-full transition-all group-hover:w-24"
                     style={{ backgroundColor: tricolorColors[idx % 3] }}
                   ></div>
                 </div>
-                <p className="text-slate-600 font-medium leading-relaxed text-center">
+                <p className="text-slate-700 font-medium leading-relaxed text-center">
                   {valor.desc}
                 </p>
               </div>
