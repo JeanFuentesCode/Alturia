@@ -1,4 +1,9 @@
+
 {
+  "logo_alturia": {
+    "url": "https://picsum.photos/seed/alturia_logo/400/120",
+    "hint": "modern corporate logo"
+  },
   "hero_corporate": {
     "url": "https://picsum.photos/seed/alturia_hero/1920/1080",
     "hint": "venezuela tepuy landscape"

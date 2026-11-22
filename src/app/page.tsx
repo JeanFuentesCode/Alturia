@@ -1,3 +1,4 @@
+
 'use client';
 
 import React from 'react';
@@ -24,35 +25,41 @@ export default function AlturiaCorporatePage() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-slate-900 font-sans">
-      {/* Header Independiente y Blanco */}
-      <header className="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md py-5 border-b border-slate-100 h-20 flex items-center">
-        <div className="w-full px-4 md:px-12 flex items-center">
+      {/* Header con Logo a la izquierda y Navegación a la derecha */}
+      <header className="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md py-5 border-b border-slate-100 h-24 flex items-center">
+        <div className="w-full px-6 md:px-12 flex items-center justify-between">
+          
           {/* Logo a la izquierda */}
-          <div className="group flex items-center gap-3 shrink-0 cursor-default overflow-hidden mr-auto">
-            <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-primary/20 shrink-0">A</div>
-            <div className="flex flex-col">
-              <span className="text-2xl font-black tracking-widest leading-none text-slate-900 uppercase">ALTURIA</span>
-              <span className="text-[10px] font-bold uppercase tracking-wider mt-1 text-primary translate-x-[-110%] opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500 ease-out">
-                Fundación Nacional por el Turismo Social
-              </span>
+          <div className="group flex items-center gap-4 shrink-0 cursor-pointer overflow-hidden">
+            <div className="relative w-48 h-16">
+              <Image 
+                src={images.logo_alturia.url} 
+                alt="Alturia Logo" 
+                fill
+                className="object-contain object-left"
+                priority
+                data-ai-hint={images.logo_alturia.hint}
+              />
             </div>
+            <span className="text-[10px] font-bold uppercase tracking-wider text-primary translate-x-[-110%] opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500 ease-out whitespace-nowrap">
+              Fundación Nacional por el Turismo Social
+            </span>
           </div>
           
-          {/* Navegación Central */}
-          <nav className="hidden lg:flex items-center gap-10 absolute left-1/2 -translate-x-1/2">
-            {['Inicio', 'Institución', 'Valores', 'Sedes'].map((item) => (
-              <a 
-                key={item}
-                href={`#${item.toLowerCase()}`} 
-                className="nav-link-underline text-xs font-black uppercase tracking-[0.2em] text-slate-600 hover:text-primary transition-colors"
-              >
-                {item}
-              </a>
-            ))}
-          </nav>
+          {/* Navegación y Botón a la derecha */}
+          <div className="flex items-center gap-10">
+            <nav className="hidden lg:flex items-center gap-10">
+              {['Inicio', 'Institución', 'Valores', 'Sedes'].map((item) => (
+                <a 
+                  key={item}
+                  href={`#${item.toLowerCase()}`} 
+                  className="nav-link-underline text-xs font-black uppercase tracking-[0.2em] text-slate-600 hover:text-primary transition-colors"
+                >
+                  {item}
+                </a>
+              ))}
+            </nav>
 
-          {/* Botón Contacto a la derecha */}
-          <div className="ml-auto">
             <button className="bg-primary text-white text-xs font-black px-8 py-3.5 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em]">
               Contacto
             </button>
@@ -61,14 +68,14 @@ export default function AlturiaCorporatePage() {
       </header>
 
       <main className="flex-grow">
-        {/* Hero Section - Ocupa el 100% de la pantalla debajo del menú */}
-        <section id="inicio" className="relative h-[calc(100vh-5rem)] flex items-center bg-slate-900 overflow-hidden">
+        {/* Hero Section - Full screen below header */}
+        <section id="inicio" className="relative h-[calc(100vh-6rem)] flex items-center bg-slate-900 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
               src={images.hero_corporate.url}
               alt="Turismo Social Venezuela"
               fill
-              className="object-cover opacity-90 animate-in fade-in zoom-in-110 duration-1000"
+              className="object-cover opacity-90"
               priority
               quality={100}
               data-ai-hint={images.hero_corporate.hint}
@@ -219,10 +226,15 @@ export default function AlturiaCorporatePage() {
 
       <footer className="bg-slate-900 text-white py-20 mt-12">
         <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-20">
-          <div className="space-y-6">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">A</div>
-              <span className="text-2xl font-black tracking-widest uppercase">ALTURIA</span>
+          <div className="space-y-6 text-left">
+            <div className="relative w-40 h-12">
+              <Image 
+                src={images.logo_alturia.url} 
+                alt="Alturia Footer Logo" 
+                fill
+                className="object-contain object-left brightness-0 invert"
+                data-ai-hint={images.logo_alturia.hint}
+              />
             </div>
             <p className="text-slate-400 text-sm leading-relaxed">
               Fundación Nacional por el Turismo Social. Garantizando el derecho constitucional a la recreación con calidad y calidez.
