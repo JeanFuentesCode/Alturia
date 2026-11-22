@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import images from '@/app/lib/placeholder-images.json';
 import logotipo from '@/assets/logotipo.webp';
+import inicioImg from '@/assets/inicio.webp';
 
 export default function AlturiaCorporatePage() {
   const values = [
@@ -120,13 +121,12 @@ export default function AlturiaCorporatePage() {
         <section id="inicio" className="relative h-[calc(100vh-6rem)] flex items-center bg-slate-900 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
-              src={images.hero_corporate.url}
+              src={inicioImg}
               alt="Turismo Social Venezuela"
               fill
-              className="object-cover opacity-80"
+              className="object-cover opacity-90"
               priority
               quality={100}
-              data-ai-hint={images.hero_corporate.hint}
             />
           </div>
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/70 via-slate-950/20 to-transparent z-10" />
