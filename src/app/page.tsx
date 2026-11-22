@@ -9,8 +9,7 @@ import {
   Zap, 
   Flag, 
   ChevronRight,
-  MapPin,
-  Globe
+  MapPin
 } from 'lucide-react';
 import images from '@/app/lib/placeholder-images.json';
 
@@ -24,49 +23,45 @@ export default function AlturiaCorporatePage() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-background text-slate-900 font-sans">
-      {/* Header Blanco e Independiente */}
+    <div className="min-h-screen flex flex-col bg-white text-slate-900 font-sans">
+      {/* Header Independiente y Blanco */}
       <header className="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md py-5 border-b border-slate-100 h-20 flex items-center">
-        <div className="w-full px-4 md:px-12 flex justify-between items-center">
-          {/* Logo con animación lateral en hover */}
-          <div className="group flex items-center gap-3 shrink-0 cursor-default overflow-hidden">
+        <div className="w-full px-4 md:px-12 flex items-center">
+          {/* Logo a la izquierda */}
+          <div className="group flex items-center gap-3 shrink-0 cursor-default overflow-hidden mr-auto">
             <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-primary/20 shrink-0">A</div>
             <div className="flex flex-col">
-              <span className="text-xl font-bold tracking-tight leading-none text-slate-800">ALTURIA</span>
+              <span className="text-2xl font-black tracking-widest leading-none text-slate-900 uppercase">ALTURIA</span>
               <span className="text-[10px] font-bold uppercase tracking-wider mt-1 text-primary translate-x-[-110%] opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500 ease-out">
                 Fundación Nacional por el Turismo Social
               </span>
             </div>
           </div>
           
-          {/* Navegación con animación de subrayado */}
-          <div className="flex items-center gap-10">
-            <nav className="hidden lg:flex items-center gap-8 pr-10">
-              {['Inicio', 'Institución', 'Valores', 'Sedes'].map((item) => (
-                <a 
-                  key={item}
-                  href={`#${item.toLowerCase()}`} 
-                  className="nav-link-underline text-xs font-bold uppercase tracking-widest text-slate-600 hover:text-primary transition-colors"
-                >
-                  {item}
-                </a>
-              ))}
-            </nav>
+          {/* Navegación Central */}
+          <nav className="hidden lg:flex items-center gap-10 absolute left-1/2 -translate-x-1/2">
+            {['Inicio', 'Institución', 'Valores', 'Sedes'].map((item) => (
+              <a 
+                key={item}
+                href={`#${item.toLowerCase()}`} 
+                className="nav-link-underline text-xs font-black uppercase tracking-[0.2em] text-slate-600 hover:text-primary transition-colors"
+              >
+                {item}
+              </a>
+            ))}
+          </nav>
 
-            <div className="flex items-center gap-6">
-              <button className="hidden md:block text-xs font-bold px-4 py-2 rounded-md text-primary hover:bg-primary/5 transition-all uppercase tracking-wider">
-                Portal Beneficiarios
-              </button>
-              <button className="bg-primary text-white text-xs font-bold px-7 py-3 rounded-md shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-widest">
-                Contacto
-              </button>
-            </div>
+          {/* Botón Contacto a la derecha */}
+          <div className="ml-auto">
+            <button className="bg-primary text-white text-xs font-black px-8 py-3.5 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em]">
+              Contacto
+            </button>
           </div>
         </div>
       </header>
 
       <main className="flex-grow">
-        {/* Hero Section - Ocupa el 100% de la pantalla restante debajo del menú */}
+        {/* Hero Section - Ocupa el 100% de la pantalla debajo del menú */}
         <section id="inicio" className="relative h-[calc(100vh-5rem)] flex items-center bg-slate-900 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
@@ -79,7 +74,7 @@ export default function AlturiaCorporatePage() {
               data-ai-hint={images.hero_corporate.hint}
             />
           </div>
-          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-slate-950/30 to-transparent z-10" />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-slate-950/20 to-transparent z-10" />
 
           <div className="relative z-20 max-w-7xl mx-auto px-6 md:px-12 w-full">
             <div className="max-w-2xl space-y-6">
@@ -90,20 +85,12 @@ export default function AlturiaCorporatePage() {
               <p className="text-slate-200 text-lg md:text-xl leading-relaxed max-w-xl font-medium drop-shadow-md">
                 Garantizamos el derecho al descanso y la recreación de los trabajadores y estudiantes con excelencia operativa.
               </p>
-              <div className="flex flex-wrap gap-4 pt-4">
-                <button className="bg-white text-slate-900 font-bold px-8 py-4 rounded-xl flex items-center gap-2 hover:bg-sky-50 transition-all shadow-xl">
-                  Ver Planes Vacacionales <ChevronRight size={18} />
-                </button>
-                <button className="border-2 border-white/30 backdrop-blur-sm text-white font-bold px-8 py-4 rounded-xl hover:bg-white/10 transition-all">
-                  Nuestra Gestión
-                </button>
-              </div>
             </div>
           </div>
         </section>
 
         {/* Misión y Visión */}
-        <section id="institucion" className="py-24 relative z-20 bg-white">
+        <section id="institucion" className="py-24 bg-white">
           <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
               <div className="space-y-8">
@@ -112,7 +99,7 @@ export default function AlturiaCorporatePage() {
                   <h3 className="text-4xl font-extrabold text-slate-800 tracking-tight">Misión Institucional</h3>
                   <div className="w-20 h-1.5 bg-primary rounded-full" />
                 </div>
-                <p className="text-slate-700 text-lg leading-relaxed text-balance">
+                <p className="text-slate-700 text-lg leading-relaxed">
                   En <strong>Alturia</strong> (Fundación Nacional por el Turismo Social) hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle.
                 </p>
                 <div className="grid grid-cols-2 gap-6">
@@ -155,7 +142,7 @@ export default function AlturiaCorporatePage() {
                   <h3 className="text-4xl font-extrabold text-slate-800 tracking-tight">Visión de Excelencia</h3>
                   <div className="w-20 h-1.5 bg-primary rounded-full" />
                 </div>
-                <p className="text-slate-700 text-lg leading-relaxed text-balance">
+                <p className="text-slate-700 text-lg leading-relaxed">
                   Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios.
                 </p>
                 <ul className="space-y-4">
@@ -174,8 +161,8 @@ export default function AlturiaCorporatePage() {
         </section>
 
         {/* Valores */}
-        <section id="valores" className="py-24 bg-slate-50 relative overflow-hidden">
-          <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+        <section id="valores" className="py-24 bg-slate-50">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="text-center max-w-3xl mx-auto space-y-4 mb-20">
               <h2 className="text-primary font-bold text-sm uppercase tracking-[0.3em]">Cultura Organizacional</h2>
               <h3 className="text-4xl font-extrabold text-slate-900 tracking-tight">Nuestros Valores Corporativos</h3>
@@ -235,7 +222,7 @@ export default function AlturiaCorporatePage() {
           <div className="space-y-6">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">A</div>
-              <span className="text-2xl font-bold tracking-tight">ALTURIA</span>
+              <span className="text-2xl font-black tracking-widest uppercase">ALTURIA</span>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed">
               Fundación Nacional por el Turismo Social. Garantizando el derecho constitucional a la recreación con calidad y calidez.
