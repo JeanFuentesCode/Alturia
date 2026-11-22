@@ -121,25 +121,21 @@ export default function AlturiaCorporatePage() {
       </header>
 
       <main className="flex-grow">
-        {/* Hero Section - Ajuste de Estiramiento y Niebla */}
-        <section id="inicio" className="relative h-[calc(100vh-6rem)] flex items-center bg-slate-950 overflow-hidden">
-          <div className="absolute inset-0 z-0">
-            {/* Contenedor que alinea la imagen a la derecha sin estirarla */}
+        {/* Hero Section - Tamaño Natural y Niebla */}
+        <section id="inicio" className="relative h-[calc(100vh-6rem)] flex items-center justify-end bg-slate-950 overflow-hidden">
+          <div className="relative h-full w-full flex justify-end">
             <Image
               src={inicioImg}
               alt="Turismo Social Venezuela"
-              fill
-              className="object-cover object-right opacity-100"
+              className="h-full w-auto object-contain object-right"
               priority
               quality={100}
             />
+            {/* Niebla profunda desde la izquierda para suavizar la transición */}
+            <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/70 to-transparent z-10 w-[70%]" />
+            {/* Sutil viñeta superior e inferior para profundidad */}
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-slate-950/20 z-10" />
           </div>
-          
-          {/* Niebla profunda desde la izquierda para suavizar la transición */}
-          <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/70 to-transparent z-10 w-[70%]" />
-          
-          {/* Sutil viñeta superior e inferior para profundidad */}
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-slate-950/20 z-10" />
         </section>
 
         {/* Secciones de Contenido */}
