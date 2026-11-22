@@ -6,7 +6,7 @@ const inter = Inter({ subsets: ["latin"], variable: '--font-inter' });
 const dancingScript = Dancing_Script({ subsets: ["latin"], variable: '--font-dancing-script' });
 
 export const metadata: Metadata = {
-  title: "Alturia | Fundación Nacional por el Turismo Social",
+  title: "Alturia | Turismo en Potencia",
   description: "Viajar bien, sin complicaciones. Turismo social accesible para trabajadores y estudiantes en Venezuela.",
 };
 
