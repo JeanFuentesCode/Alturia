@@ -135,44 +135,33 @@ export default function OrganigramaPage() {
           </p>
         </section>
 
-        <section className="max-w-7xl mx-auto px-6 md:px-12">
-          <div className="bg-white rounded-[2.5rem] shadow-2xl shadow-slate-200/60 overflow-hidden border border-slate-100 p-4 md:p-8">
-            <div className="flex flex-col md:flex-row items-center justify-between mb-8 gap-4 px-4">
+        <section className="max-w-[90rem] mx-auto px-6 md:px-12">
+          <div className="flex flex-col gap-8">
+            <div className="flex flex-col md:flex-row items-center justify-between gap-4 px-4">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary">
                   <Maximize2 size={20} />
                 </div>
                 <h2 className="text-lg font-black uppercase tracking-widest text-slate-800">Organigrama Institucional</h2>
               </div>
-              <div className="flex items-center gap-4">
-                <a 
-                  href={ORGANIGRAMA_VIEW_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 text-[10px] font-black uppercase tracking-widest bg-slate-900 text-white px-6 py-3 rounded-full hover:bg-slate-800 transition-all"
-                >
-                  <Download size={14} />
-                  Descargar / Ver en Drive
-                </a>
-              </div>
+              <a 
+                href={ORGANIGRAMA_VIEW_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-[11px] font-black uppercase tracking-widest bg-slate-900 text-white px-8 py-4 rounded-full hover:bg-slate-800 transition-all shadow-xl hover:scale-105"
+              >
+                <Download size={16} />
+                Descargar / Ver en Drive
+              </a>
             </div>
 
-            {/* Contenedor del Organigrama - Ampliado */}
-            <div className="relative w-full aspect-[4/3] md:aspect-[16/10] lg:aspect-[21/9] bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 group">
+            {/* Contenedor del Organigrama - Directo sobre el fondo */}
+            <div className="relative w-full aspect-[4/3] md:aspect-[16/10] lg:aspect-[21/9] bg-white/40 backdrop-blur-sm rounded-[2.5rem] overflow-hidden border border-slate-300 group shadow-inner">
               <iframe 
                 src={ORGANIGRAMA_EMBED_LINK} 
                 className="w-full h-full border-none"
                 allow="autoplay"
               ></iframe>
-              <div className="absolute inset-0 pointer-events-none border-[12px] border-white/50 rounded-2xl"></div>
-            </div>
-            
-            <div className="mt-8 p-6 bg-slate-50 rounded-3xl border border-slate-200 flex flex-col md:flex-row items-center gap-6 justify-center">
-              <div className="flex gap-4 items-center">
-                <div className="w-4 h-4 rounded-full bg-[#F1D302] shadow-sm"></div>
-                <div className="w-4 h-4 rounded-full bg-[#06379E] shadow-sm"></div>
-                <div className="w-4 h-4 rounded-full bg-[#D80027] shadow-sm"></div>
-              </div>
             </div>
           </div>
         </section>
