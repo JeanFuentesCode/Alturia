@@ -10,7 +10,7 @@ import {
 
 import logotipo from '@/assets/logotipo.webp';
 import unetiLogo from '@/assets/uneti.png';
-import mapaSedesImg from '@/assets/sedes/sedes.jpg';
+import mapaSedesImg from '@/assets/sedes/sedes.png';
 
 export default function SedesPage() {
   const [showHeader, setShowHeader] = useState(true);
@@ -171,7 +171,7 @@ export default function SedesPage() {
           </p>
         </section>
 
-        {/* Mapa de Sedes - Imagen con tamaño automático */}
+        {/* Mapa de Sedes - Imagen con tamaño automático y extensión correcta */}
         <section className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col items-center">
           <div className="w-full space-y-8">
             <div className="flex items-center justify-center gap-4 text-slate-900 mb-8">
