@@ -25,37 +25,39 @@ export default function AlturiaCorporatePage() {
 
   return (
     <div className="min-h-screen flex flex-col bg-background text-slate-900 font-sans">
-      {/* Header Sólido - No solapa la imagen */}
-      <header className="sticky top-0 w-full z-50 bg-white py-4 shadow-md border-b border-slate-200">
-        <div className="w-full px-4 md:px-8 flex justify-between items-center">
-          <div className="group flex items-center gap-3 shrink-0 cursor-default">
-            <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-primary/20">A</div>
+      {/* Header Celeste - Alineado a los bordes */}
+      <header className="sticky top-0 w-full z-50 bg-background/95 backdrop-blur-md py-4 border-b border-primary/10">
+        <div className="w-full px-4 md:px-12 flex justify-between items-center">
+          {/* Logo con animación lateral en hover */}
+          <div className="group flex items-center gap-3 shrink-0 cursor-default overflow-hidden">
+            <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-primary/20 shrink-0">A</div>
             <div className="flex flex-col">
               <span className="text-xl font-bold tracking-tight leading-none text-slate-800">ALTURIA</span>
-              <span className="text-[10px] font-bold uppercase tracking-wider mt-1 text-slate-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+              <span className="text-[10px] font-bold uppercase tracking-wider mt-1 text-primary translate-x-[-110%] opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500 ease-out">
                 Fundación Nacional por el Turismo Social
               </span>
             </div>
           </div>
           
-          <div className="flex items-center gap-8">
-            <nav className="hidden lg:flex items-center gap-8 border-r border-slate-200 pr-8 mr-2">
+          {/* Navegación con animación de subrayado */}
+          <div className="flex items-center gap-10">
+            <nav className="hidden lg:flex items-center gap-8 border-r border-slate-300 pr-10">
               {['Inicio', 'Institución', 'Valores', 'Sedes'].map((item) => (
                 <a 
                   key={item}
                   href={`#${item.toLowerCase()}`} 
-                  className="text-xs font-bold uppercase tracking-widest text-slate-600 hover:text-primary transition-colors"
+                  className="nav-link-underline text-xs font-bold uppercase tracking-widest text-slate-600 hover:text-primary transition-colors"
                 >
                   {item}
                 </a>
               ))}
             </nav>
 
-            <div className="flex items-center gap-4">
-              <button className="hidden md:block text-xs font-bold px-4 py-2 rounded-md text-primary hover:bg-slate-50 transition-all uppercase tracking-wider">
+            <div className="flex items-center gap-6">
+              <button className="hidden md:block text-xs font-bold px-4 py-2 rounded-md text-primary hover:bg-primary/5 transition-all uppercase tracking-wider">
                 Portal Beneficiarios
               </button>
-              <button className="bg-primary text-white text-xs font-bold px-6 py-2.5 rounded-md shadow-lg shadow-primary/30 hover:bg-primary/90 transition-all uppercase tracking-widest">
+              <button className="bg-primary text-white text-xs font-bold px-7 py-3 rounded-md shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-widest">
                 Contacto
               </button>
             </div>
@@ -64,14 +66,14 @@ export default function AlturiaCorporatePage() {
       </header>
 
       <main className="flex-grow">
-        {/* Hero Section - Ahora empieza después del menú */}
-        <section id="inicio" className="relative h-[85vh] flex items-center bg-slate-900 overflow-hidden">
+        {/* Hero Section */}
+        <section id="inicio" className="relative h-[80vh] flex items-center bg-slate-900 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
               src={images.hero_corporate.url}
               alt="Turismo Social Venezuela"
               fill
-              className="object-cover opacity-80 animate-in fade-in duration-1000"
+              className="object-cover opacity-80 animate-in fade-in zoom-in-110 duration-1000"
               priority
               quality={100}
               sizes="100vw"
@@ -80,7 +82,7 @@ export default function AlturiaCorporatePage() {
           </div>
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/80 via-slate-950/40 to-transparent z-10" />
 
-          <div className="relative z-20 max-w-7xl mx-auto px-6 w-full">
+          <div className="relative z-20 max-w-7xl mx-auto px-6 md:px-12 w-full">
             <div className="max-w-2xl space-y-6">
               <h1 className="text-5xl md:text-7xl font-extrabold text-white leading-tight tracking-tight">
                 Viajar bien, <br/>
@@ -90,7 +92,7 @@ export default function AlturiaCorporatePage() {
                 Garantizamos el derecho al descanso y la recreación de los trabajadores y estudiantes con excelencia operativa.
               </p>
               <div className="flex flex-wrap gap-4 pt-4">
-                <button className="bg-white text-slate-900 font-bold px-8 py-4 rounded-xl flex items-center gap-2 hover:bg-slate-100 transition-all shadow-xl">
+                <button className="bg-white text-slate-900 font-bold px-8 py-4 rounded-xl flex items-center gap-2 hover:bg-sky-50 transition-all shadow-xl">
                   Ver Planes Vacacionales <ChevronRight size={18} />
                 </button>
                 <button className="border-2 border-white/30 backdrop-blur-sm text-white font-bold px-8 py-4 rounded-xl hover:bg-white/10 transition-all">
@@ -101,8 +103,9 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
+        {/* Misión y Visión */}
         <section id="institucion" className="py-24 relative z-20">
-          <div className="max-w-7xl mx-auto px-6">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
               <div className="space-y-8">
                 <div className="space-y-4">
@@ -110,21 +113,21 @@ export default function AlturiaCorporatePage() {
                   <h3 className="text-4xl font-extrabold text-slate-800 tracking-tight">Misión Institucional</h3>
                   <div className="w-20 h-1.5 bg-primary rounded-full" />
                 </div>
-                <p className="text-slate-600 text-lg leading-relaxed text-balance">
+                <p className="text-slate-700 text-lg leading-relaxed text-balance">
                   En <strong>Alturia</strong> hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana.
                 </p>
                 <div className="grid grid-cols-2 gap-6">
-                  <div className="p-5 bg-white/60 border-l-4 border-primary rounded-r-xl shadow-md border border-white/40">
-                    <p className="text-[10px] uppercase font-bold text-slate-400 mb-1">Enfoque</p>
+                  <div className="p-5 bg-white/40 border-l-4 border-primary rounded-r-xl shadow-md border border-white/40">
+                    <p className="text-[10px] uppercase font-bold text-slate-500 mb-1">Enfoque</p>
                     <p className="text-sm font-bold text-slate-700">Trabajadores y Estudiantes</p>
                   </div>
-                  <div className="p-5 bg-white/60 border-l-4 border-primary rounded-r-xl shadow-md border border-white/40">
-                    <p className="text-[10px] uppercase font-bold text-slate-400 mb-1">Alcance</p>
+                  <div className="p-5 bg-white/40 border-l-4 border-primary rounded-r-xl shadow-md border border-white/40">
+                    <p className="text-[10px] uppercase font-bold text-slate-500 mb-1">Alcance</p>
                     <p className="text-sm font-bold text-slate-700">Territorio Nacional</p>
                   </div>
                 </div>
               </div>
-              <div className="relative aspect-square rounded-3xl overflow-hidden shadow-2xl border-[12px] border-white/80">
+              <div className="relative aspect-square rounded-3xl overflow-hidden shadow-2xl border-[12px] border-white/40">
                 <Image
                   src={images.mission_corporate.url}
                   alt="Misión Alturia"
@@ -137,7 +140,7 @@ export default function AlturiaCorporatePage() {
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mt-32">
-              <div className="order-2 lg:order-1 relative aspect-square rounded-3xl overflow-hidden shadow-2xl border-[12px] border-white/80">
+              <div className="order-2 lg:order-1 relative aspect-square rounded-3xl overflow-hidden shadow-2xl border-[12px] border-white/40">
                 <Image
                   src={images.vision_corporate.url}
                   alt="Visión Alturia"
@@ -153,12 +156,12 @@ export default function AlturiaCorporatePage() {
                   <h3 className="text-4xl font-extrabold text-slate-800 tracking-tight">Visión de Excelencia</h3>
                   <div className="w-20 h-1.5 bg-primary rounded-full" />
                 </div>
-                <p className="text-slate-600 text-lg leading-relaxed text-balance">
+                <p className="text-slate-700 text-lg leading-relaxed text-balance">
                   Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios. Aspiramos a expandir nuestra cobertura mediante gestión moderna.
                 </p>
                 <ul className="space-y-4">
                   {['Liderazgo Nacional', 'Sostenibilidad', 'Innovación Tecnológica'].map((item, i) => (
-                    <li key={i} className="flex items-center gap-4 text-slate-700 font-bold bg-white/40 p-3 rounded-lg border border-white/20">
+                    <li key={i} className="flex items-center gap-4 text-slate-700 font-bold bg-white/30 p-3 rounded-lg border border-white/10">
                       <div className="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center text-primary">
                         <ChevronRight size={16} />
                       </div>
@@ -171,9 +174,10 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
+        {/* Valores */}
         <section id="valores" className="py-24 relative overflow-hidden">
           <div className="absolute inset-0 bg-primary/5 -skew-y-3 origin-right" />
-          <div className="max-w-7xl mx-auto px-6 relative z-10">
+          <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
             <div className="text-center max-w-3xl mx-auto space-y-4 mb-20">
               <h2 className="text-primary font-bold text-sm uppercase tracking-[0.3em]">Cultura Organizacional</h2>
               <h3 className="text-4xl font-extrabold text-slate-900 tracking-tight">Nuestros Valores Corporativos</h3>
@@ -181,26 +185,27 @@ export default function AlturiaCorporatePage() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8">
               {values.map((v, i) => (
-                <div key={i} className="bg-white/80 backdrop-blur-sm p-8 rounded-2xl shadow-lg border border-white/60 hover:border-primary hover:-translate-y-2 transition-all duration-300 group">
+                <div key={i} className="bg-white/40 backdrop-blur-sm p-8 rounded-2xl shadow-lg border border-white/60 hover:border-primary hover:-translate-y-2 transition-all duration-300 group">
                   <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white group-hover:rotate-6 transition-all duration-300">
                     {v.icon}
                   </div>
                   <h4 className="text-lg font-bold text-slate-800 mb-3">{v.name}</h4>
-                  <p className="text-slate-500 text-sm leading-relaxed">{v.desc}</p>
+                  <p className="text-slate-600 text-sm leading-relaxed">{v.desc}</p>
                 </div>
               ))}
             </div>
           </div>
         </section>
 
+        {/* Sedes */}
         <section id="sedes" className="py-24">
-          <div className="max-w-7xl mx-auto px-6">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="flex flex-col lg:flex-row justify-between items-end gap-6 mb-16">
               <div className="space-y-4">
                 <h2 className="text-accent text-sm font-bold uppercase tracking-[0.3em]">Cobertura</h2>
                 <h3 className="text-4xl font-extrabold text-slate-900 tracking-tight">Presencia Nacional</h3>
               </div>
-              <p className="text-slate-500 max-w-md font-medium">
+              <p className="text-slate-600 max-w-md font-medium">
                 Contamos con sedes estratégicamente ubicadas para atender a todos nuestros beneficiarios en las principales regiones del país.
               </p>
             </div>
@@ -211,14 +216,14 @@ export default function AlturiaCorporatePage() {
                 { city: "Nueva Esparta", type: "Sucursal Insular", address: "Porlamar, Av. 4 de Mayo." },
                 { city: "Bolívar", type: "Sucursal Guayana", address: "Puerto Ordaz, Alta Vista." }
               ].map((sede, i) => (
-                <div key={i} className="flex gap-4 p-8 bg-white/70 backdrop-blur-sm rounded-2xl shadow-md border border-white/60 hover:shadow-xl transition-all">
+                <div key={i} className="flex gap-4 p-8 bg-white/40 backdrop-blur-sm rounded-2xl shadow-md border border-white/60 hover:shadow-xl transition-all">
                   <div className="mt-1 text-primary">
                     <MapPin size={24} />
                   </div>
                   <div className="space-y-2">
                     <h5 className="font-extrabold text-slate-800 text-lg">{sede.city}</h5>
                     <p className="text-primary text-[10px] font-black uppercase tracking-widest bg-primary/10 px-2 py-1 rounded inline-block">{sede.type}</p>
-                    <p className="text-slate-500 text-sm leading-snug">{sede.address}</p>
+                    <p className="text-slate-600 text-sm leading-snug">{sede.address}</p>
                   </div>
                 </div>
               ))}
@@ -228,7 +233,7 @@ export default function AlturiaCorporatePage() {
       </main>
 
       <footer className="bg-slate-900 text-white py-20 rounded-t-[3rem] mt-12">
-        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-20">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-20">
           <div className="space-y-6">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">A</div>
@@ -272,7 +277,7 @@ export default function AlturiaCorporatePage() {
           </div>
         </div>
         
-        <div className="max-w-7xl mx-auto px-6 mt-20 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] text-slate-500 font-black uppercase tracking-[0.3em]">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 mt-20 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] text-slate-500 font-black uppercase tracking-[0.3em]">
           <p>© 2024 Fundación Nacional por el Turismo Social.</p>
           <div className="flex gap-8">
             <a href="#" className="hover:text-white transition-colors">Aviso Legal</a>

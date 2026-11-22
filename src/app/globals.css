@@ -40,3 +40,9 @@
 .text-balance {
   text-wrap: balance;
 }
+
+@layer utilities {
+  .nav-link-underline {
+    @apply relative after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:origin-left hover:after:scale-x-100;
+  }
+}
