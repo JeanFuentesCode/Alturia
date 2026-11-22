@@ -10,6 +10,7 @@ import {
 
 import logotipo from '@/assets/logotipo.webp';
 import unetiLogo from '@/assets/uneti.png';
+import mapaSedesImg from '@/assets/sedes/sedes.jpg';
 
 export default function SedesPage() {
   const [showHeader, setShowHeader] = useState(true);
@@ -174,15 +175,15 @@ export default function SedesPage() {
         <section className="max-w-[85rem] mx-auto px-6 md:px-12">
           <div className="relative w-full aspect-[21/9] rounded-[3rem] overflow-hidden shadow-2xl bg-slate-200 border-4 border-white">
             <Image 
-              src="https://picsum.photos/seed/venezuela_map/1600/700"
+              src={mapaSedesImg}
               alt="Mapa de Sedes Alturia"
               fill
-              className="object-cover opacity-80"
-              data-ai-hint="venezuela map landscape"
+              className="object-cover opacity-90"
+              priority
             />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent flex items-end p-12">
               <div className="flex items-center gap-4 text-white">
-                <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center">
+                <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center shadow-lg shadow-primary/40">
                   <MapPin size={24} />
                 </div>
                 <div>
