@@ -1,7 +1,6 @@
-
 'use client';
 
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { 
   Users, 
@@ -18,6 +17,26 @@ import logotipo from '@/assets/logotipo.webp';
 import inicioImg from '@/assets/inicio.jpg';
 
 export default function AlturiaCorporatePage() {
+  const [showHeader, setShowHeader] = useState(true);
+  const [lastScrollY, setLastScrollY] = useState(0);
+
+  // Lógica para ocultar el header al bajar y mostrarlo al subir
+  useEffect(() => {
+    const controlHeader = () => {
+      if (typeof window !== 'undefined') {
+        if (window.scrollY > lastScrollY && window.scrollY > 100) {
+          setShowHeader(false); // Ocultar al bajar
+        } else {
+          setShowHeader(true); // Mostrar al subir
+        }
+        setLastScrollY(window.scrollY);
+      }
+    };
+
+    window.addEventListener('scroll', controlHeader);
+    return () => window.removeEventListener('scroll', controlHeader);
+  }, [lastScrollY]);
+
   const values = [
     { icon: <Users size={28} />, name: "Accesibilidad", desc: "Turismo para trabajadores y estudiantes sin barreras." },
     { icon: <Handshake size={28} />, name: "Compromiso Social", desc: "Priorizamos el bienestar colectivo sobre el interés particular." },
@@ -29,14 +48,18 @@ export default function AlturiaCorporatePage() {
   const DRIVE_LINK = "https://drive.google.com/drive/folders/1E5RRXgq-AxRK4xADrc7ZfjgwS5y_wEMl";
 
   return (
-    <div className="min-h-screen flex flex-col bg-background text-slate-900">
-      {/* Header Corporativo */}
-      <header className="sticky top-0 w-full z-50 bg-background/95 backdrop-blur-md py-4 border-b border-slate-200 h-24 flex items-center">
+    <div className="min-h-screen flex flex-col bg-background text-slate-900 selection:bg-[#F1D302]/30">
+      {/* Header Corporativo Animado */}
+      <header 
+        className={`fixed top-0 w-full z-50 bg-background/95 backdrop-blur-md py-4 border-b border-slate-200 h-24 flex items-center transition-transform duration-500 ease-in-out ${
+          showHeader ? 'translate-y-0' : '-translate-y-full'
+        }`}
+      >
         <div className="w-full px-6 md:px-12 flex items-center justify-between">
           
-          {/* Brand Area: Logo + Texto Alturia Tricolor + Slogan */}
+          {/* Brand Area */}
           <div className="relative flex items-center shrink-0 cursor-pointer h-20">
-            <div className="relative w-64 h-20 flex items-center">
+            <div className="relative w-72 h-20 flex items-center">
               <Image 
                 src={logotipo} 
                 alt="Alturia Logo" 
@@ -46,7 +69,7 @@ export default function AlturiaCorporatePage() {
                 priority
               />
               
-              {/* Texto Alturia Superpuesto: Fuente Corrida Tricolor */}
+              {/* Texto Alturia + Slogan Reforzado */}
               <div className="absolute left-20 top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
                 <span className="font-dancing-script text-4xl font-bold tracking-tight leading-none select-none drop-shadow-md mb-1"
                       style={{
@@ -56,14 +79,14 @@ export default function AlturiaCorporatePage() {
                       }}>
                   Alturia
                 </span>
-                <span className="text-[9px] font-black uppercase tracking-[0.15em] text-slate-500 whitespace-nowrap">
+                <span className="text-[10px] font-black uppercase tracking-[0.1em] text-slate-900 whitespace-nowrap">
                   Viajar bien, Sin complicaciones
                 </span>
               </div>
             </div>
           </div>
           
-          {/* Navegación y Contacto a la derecha */}
+          {/* Navegación */}
           <div className="flex items-center gap-8">
             <nav className="hidden lg:flex items-center gap-8">
               <a href="#inicio" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
@@ -100,7 +123,6 @@ export default function AlturiaCorporatePage() {
             </nav>
 
             <div className="flex items-center gap-4">
-              {/* Botón Google Drive */}
               <a 
                 href={DRIVE_LINK}
                 target="_blank"
@@ -124,8 +146,8 @@ export default function AlturiaCorporatePage() {
         </div>
       </header>
 
-      <main className="flex-grow">
-        {/* Hero Section - Ocupando la pantalla con Niebla */}
+      <main className="flex-grow pt-24">
+        {/* Hero Section */}
         <section id="inicio" className="relative h-[calc(100vh-6rem)] w-full bg-slate-950 overflow-hidden">
           <div className="relative h-full w-full">
             <Image
@@ -136,12 +158,11 @@ export default function AlturiaCorporatePage() {
               priority
               quality={100}
             />
-            {/* Niebla profunda desde la izquierda para suavizar la transición */}
+            {/* Niebla profunda */}
             <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/70 to-transparent z-10 w-[70%]" />
-            {/* Sutil viñeta superior e inferior para profundidad */}
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-slate-950/20 z-10" />
 
-            {/* Texto en la sección principal - Todo Blanco, Lado Izquierdo */}
+            {/* Texto en la sección principal */}
             <div className="absolute inset-0 z-20 flex items-center px-6 md:px-12 lg:px-24">
               <div className="max-w-4xl space-y-8">
                 <h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-white leading-[1.1] tracking-tighter">
@@ -156,7 +177,7 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
-        {/* Secciones de Contenido */}
+        {/* Misión */}
         <section id="institucion" className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
