@@ -41,8 +41,8 @@ export default function AlturiaCorporatePage() {
                 priority
               />
               
-              {/* Texto Alturia Superpuesto: Fuente Corrida Tricolor - Desplazado a la derecha */}
-              <div className="absolute left-24 top-1/2 -translate-y-1/2 flex flex-col pointer-events-none">
+              {/* Texto Alturia Superpuesto: Fuente Corrida Tricolor - Ajustado ligeramente a la izquierda */}
+              <div className="absolute left-20 top-1/2 -translate-y-1/2 flex flex-col pointer-events-none">
                 <span className="font-dancing-script text-4xl font-bold tracking-tight mb-0.5 leading-none select-none drop-shadow-md"
                       style={{
                         background: 'linear-gradient(to bottom, #F1D302 33%, #06379E 33%, #06379E 66%, #D80027 66%)',
