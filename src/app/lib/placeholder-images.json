@@ -1,15 +1,14 @@
-
 {
-  "hero_travel": {
-    "url": "https://picsum.photos/seed/alturia1/1920/1080",
-    "hint": "luxury travel landscape"
+  "hero_corporate": {
+    "url": "https://picsum.photos/seed/alturia_hero/1920/1080",
+    "hint": "venezuela tepuy landscape"
   },
-  "mission_img": {
-    "url": "https://picsum.photos/seed/alturia2/800/1000",
-    "hint": "traveler looking horizon"
+  "mission_corporate": {
+    "url": "https://picsum.photos/seed/alturia_mission/800/600",
+    "hint": "corporate office venezuela"
   },
-  "vision_img": {
-    "url": "https://picsum.photos/seed/alturia3/800/1000",
-    "hint": "world map detail"
+  "vision_corporate": {
+    "url": "https://picsum.photos/seed/alturia_vision/800/600",
+    "hint": "modern architecture city"
   }
 }

@@ -8,238 +8,280 @@ import {
   Heart, 
   Zap, 
   Flag, 
-  ArrowRight,
+  ChevronRight,
+  MapPin,
+  Building2,
   Globe
 } from 'lucide-react';
 import images from '@/app/lib/placeholder-images.json';
 
-export default function AlturiaPage() {
+export default function AlturiaCorporatePage() {
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => setIsScrolled(window.scrollY > 50);
+    const handleScroll = () => setIsScrolled(window.scrollY > 20);
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   const values = [
-    { icon: <Users size={24} />, name: "Accesibilidad", desc: "Turismo para todos." },
-    { icon: <Handshake size={24} />, name: "Compromiso Social", desc: "Bienestar colectivo." },
-    { icon: <Heart size={24} />, name: "Calidez Humana", desc: "Atención cercana." },
-    { icon: <Zap size={24} />, name: "Eficiencia", desc: "Gestión moderna." },
-    { icon: <Flag size={24} />, name: "Identidad Nacional", desc: "Orgullo venezolano." },
+    { icon: <Users size={28} />, name: "Accesibilidad", desc: "Turismo para trabajadores y estudiantes sin barreras." },
+    { icon: <Handshake size={28} />, name: "Compromiso Social", desc: "Priorizamos el bienestar colectivo sobre el interés particular." },
+    { icon: <Heart size={28} />, name: "Calidez Humana", desc: "Atención cercana y empática en cada experiencia de viaje." },
+    { icon: <Zap size={28} />, name: "Eficiencia Operativa", desc: "Gestión moderna y tecnológica de planes vacacionales." },
+    { icon: <Flag size={28} />, name: "Identidad Nacional", desc: "Resaltamos y protegemos las riquezas de nuestra nación." },
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-background">
-      {/* Navegación */}
+    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 font-sans">
       <header 
-        className={`fixed top-0 w-full z-50 transition-all duration-500 ${
-          isScrolled ? 'bg-white/90 backdrop-blur-md py-4 shadow-sm' : 'bg-transparent py-8'
+        className={`fixed top-0 w-full z-50 transition-all duration-300 border-b ${
+          isScrolled ? 'bg-white py-3 shadow-md border-slate-200' : 'bg-white/95 py-5 border-transparent'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-8 flex justify-between items-center">
-          <div className="flex flex-col">
-            <span className="text-2xl font-light tracking-[0.3em] uppercase">Alturia</span>
-            <span className="text-[8px] tracking-[0.1em] uppercase opacity-60 hidden md:block">Fundación Nacional por el Turismo Social</span>
+        <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+          <div className="flex items-center gap-3">
+            <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white font-bold text-xl">A</div>
+            <div className="flex flex-col">
+              <span className="text-xl font-bold tracking-tight text-slate-800 leading-none">ALTURIA</span>
+              <span className="text-[10px] font-medium uppercase tracking-wider text-slate-500 mt-1">Fundación Nacional por el Turismo Social</span>
+            </div>
           </div>
           
-          <nav className="hidden md:flex items-center gap-12">
-            <a href="#" className="nav-link active">Inicio</a>
-            <a href="#mision" className="nav-link">Misión</a>
-            <a href="#vision" className="nav-link">Visión</a>
-            <a href="#valores" className="nav-link">Valores</a>
+          <nav className="hidden lg:flex items-center gap-8">
+            <a href="#inicio" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Inicio</a>
+            <a href="#institucion" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Institución</a>
+            <a href="#valores" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Valores</a>
+            <a href="#sedes" className="text-sm font-semibold text-slate-600 hover:text-primary transition-colors">Sedes</a>
           </nav>
 
-          <button className="text-xs font-bold tracking-[0.2em] uppercase border border-primary/20 px-6 py-3 hover:bg-primary hover:text-white transition-all duration-500">
-            Beneficiarios
-          </button>
+          <div className="flex items-center gap-4">
+            <button className="hidden md:block text-sm font-bold text-primary px-5 py-2 hover:bg-slate-100 rounded-md transition-all">
+              Portal Beneficiarios
+            </button>
+            <button className="bg-primary text-white text-sm font-bold px-6 py-2.5 rounded-md shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
+              Contacto
+            </button>
+          </div>
         </div>
       </header>
 
-      <main>
-        {/* Hero Section */}
-        <section className="relative h-screen flex items-center justify-center overflow-hidden">
-          <div className="absolute inset-0 z-0">
+      <main className="flex-grow">
+        <section id="inicio" className="relative h-[85vh] flex items-center bg-slate-900 overflow-hidden pt-20">
+          <div className="absolute inset-0 z-0 opacity-40">
             <Image
-              src={images.hero_travel.url}
-              alt="Alturia Hero"
+              src={images.hero_corporate.url}
+              alt="Turismo Social Venezuela"
               fill
-              className="object-cover brightness-[0.9] animate-in fade-in duration-1000"
+              className="object-cover animate-in fade-in zoom-in-105 duration-1000"
               priority
-              quality={100}
-              data-ai-hint="venezuela landscape nature"
+              quality={90}
+              sizes="100vw"
+              data-ai-hint={images.hero_corporate.hint}
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-black/10 to-transparent" />
           </div>
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-900/60 to-transparent z-10" />
 
-          <div className="relative z-10 text-left w-full max-w-7xl px-8 md:px-16 mt-[-4rem]">
-            <div className="max-w-3xl space-y-6">
-              <p className="text-white/90 text-xs tracking-[0.5em] uppercase animate-in fade-in slide-in-from-left-4 duration-1000">
-                Fundación Nacional por el Turismo Social
-              </p>
-              <h1 className="text-5xl md:text-7xl font-light text-white tracking-tight leading-[1.1] animate-in fade-in slide-in-from-left-8 duration-1000 delay-200">
-                Viajar bien,<br />
-                <span className="italic font-serif">sin complicaciones.</span>
+          <div className="relative z-20 max-w-7xl mx-auto px-6 w-full -mt-16">
+            <div className="max-w-2xl space-y-6">
+              <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/20 border border-primary/30 rounded-full">
+                <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
+                <span className="text-primary text-[10px] font-bold uppercase tracking-widest">Institución del Estado Venezolano</span>
+              </div>
+              <h1 className="text-5xl md:text-6xl font-extrabold text-white leading-tight tracking-tight">
+                Viajar bien, <br/>
+                <span className="text-primary">sin complicaciones.</span>
               </h1>
-              <div className="pt-8 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-500">
-                <a href="#mision" className="inline-flex items-center gap-6 text-white group">
-                  <span className="text-sm tracking-[0.2em] uppercase border-b border-white/30 pb-2 group-hover:border-white transition-all">Explorar Planes</span>
-                  <div className="w-10 h-10 rounded-full border border-white/30 flex items-center justify-center group-hover:bg-white group-hover:text-primary transition-all">
-                    <ArrowRight size={18} />
-                  </div>
-                </a>
+              <p className="text-slate-300 text-lg md:text-xl leading-relaxed max-w-xl">
+                Garantizamos el derecho al descanso y la recreación de los trabajadores públicos y estudiantes venezolanos con excelencia operativa.
+              </p>
+              <div className="flex flex-wrap gap-4 pt-4">
+                <button className="bg-white text-slate-900 font-bold px-8 py-4 rounded-md flex items-center gap-2 hover:bg-slate-100 transition-all">
+                  Ver Planes Vacacionales <ChevronRight size={18} />
+                </button>
+                <button className="border border-white/30 text-white font-bold px-8 py-4 rounded-md hover:bg-white/10 transition-all">
+                  Nuestra Gestión
+                </button>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Misión Section */}
-        <section id="mision" className="py-32 px-8">
-          <div className="max-w-7xl mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-sm shadow-2xl">
-                <Image
-                  src={images.mission_img.url}
-                  alt="Alturia Misión"
-                  fill
-                  className="object-cover"
-                  data-ai-hint="happy group travel"
-                />
-              </div>
-              <div className="space-y-10">
+        <section id="institucion" className="py-24 bg-white">
+          <div className="max-w-7xl mx-auto px-6">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+              <div className="space-y-8">
                 <div className="space-y-4">
-                  <span className="text-accent text-xs font-bold tracking-[0.3em] uppercase">Nuestra Misión</span>
-                  <h2 className="text-4xl md:text-5xl font-light leading-tight">
-                    El descanso es un <span className="italic">derecho,</span> no un privilegio.
-                  </h2>
+                  <h2 className="text-accent text-sm font-bold uppercase tracking-[0.2em]">Sobre Nosotros</h2>
+                  <h3 className="text-4xl font-extrabold text-slate-800 tracking-tight">Misión Institucional</h3>
+                  <div className="w-20 h-1 bg-primary rounded-full" />
                 </div>
-                <p className="text-slate-500 text-lg leading-relaxed font-light">
+                <p className="text-slate-600 text-lg leading-relaxed">
                   En <strong>Alturia</strong> hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana para que nuestra gente solo se preocupe por disfrutar al máximo.
                 </p>
-                <div className="grid grid-cols-2 gap-8 pt-8 border-t border-slate-100">
-                  <div>
-                    <h4 className="font-bold text-[10px] uppercase tracking-widest text-accent mb-2">Alcance Social</h4>
-                    <p className="text-slate-400 text-xs">Servidores públicos y estudiantes.</p>
+                <div className="grid grid-cols-2 gap-6">
+                  <div className="p-4 bg-slate-50 border-l-4 border-primary rounded-r-lg">
+                    <p className="text-[10px] uppercase font-bold text-slate-400 mb-1">Enfoque</p>
+                    <p className="text-sm font-bold text-slate-700">Trabajadores y Estudiantes</p>
                   </div>
-                  <div>
-                    <h4 className="font-bold text-[10px] uppercase tracking-widest text-accent mb-2">Enfoque Local</h4>
-                    <p className="text-slate-400 text-xs">Impulso a regiones venezolanas.</p>
+                  <div className="p-4 bg-slate-50 border-l-4 border-primary rounded-r-lg">
+                    <p className="text-[10px] uppercase font-bold text-slate-400 mb-1">Alcance</p>
+                    <p className="text-sm font-bold text-slate-700">Territorio Nacional</p>
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Visión Section */}
-        <section id="vision" className="py-32 px-8 bg-secondary/30">
-          <div className="max-w-7xl mx-auto">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
-              <div className="order-2 lg:order-1 space-y-10">
-                <div className="space-y-4">
-                  <span className="text-accent text-xs font-bold tracking-[0.3em] uppercase">Nuestra Visión</span>
-                  <h2 className="text-4xl md:text-5xl font-light leading-tight">
-                    Referencia nacional en <span className="italic text-primary">turismo social.</span>
-                  </h2>
-                </div>
-                <p className="text-slate-500 text-lg leading-relaxed font-light">
-                  Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios. Aspiramos a expandir nuestra cobertura en todo el territorio nacional mediante una gestión tecnológica moderna, eficiente y sostenible.
-                </p>
-                <div className="flex gap-4 pt-4">
-                  <div className="px-4 py-2 bg-white shadow-sm border border-slate-100 text-[10px] tracking-widest uppercase font-bold text-slate-600">Excelencia</div>
-                  <div className="px-4 py-2 bg-white shadow-sm border border-slate-100 text-[10px] tracking-widest uppercase font-bold text-slate-600">Sostenibilidad</div>
-                </div>
-              </div>
-              <div className="order-1 lg:order-2 relative aspect-[4/5] overflow-hidden rounded-sm shadow-2xl">
+              <div className="relative aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-2xl border-8 border-slate-50">
                 <Image
-                  src={images.vision_img.url}
-                  alt="Alturia Visión"
+                  src={images.mission_corporate.url}
+                  alt="Misión Alturia"
                   fill
                   className="object-cover"
-                  data-ai-hint="modern technology travel"
+                  quality={90}
+                  data-ai-hint={images.mission_corporate.hint}
                 />
               </div>
             </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mt-32">
+              <div className="order-2 lg:order-1 relative aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-2xl border-8 border-slate-50">
+                <Image
+                  src={images.vision_corporate.url}
+                  alt="Visión Alturia"
+                  fill
+                  className="object-cover"
+                  quality={90}
+                  data-ai-hint={images.vision_corporate.hint}
+                />
+              </div>
+              <div className="order-1 lg:order-2 space-y-8">
+                <div className="space-y-4">
+                  <h2 className="text-accent text-sm font-bold uppercase tracking-[0.2em]">Futuro</h2>
+                  <h3 className="text-4xl font-extrabold text-slate-800 tracking-tight">Visión de Excelencia</h3>
+                  <div className="w-20 h-1 bg-primary rounded-full" />
+                </div>
+                <p className="text-slate-600 text-lg leading-relaxed">
+                  Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios. Aspiramos a expandir nuestra cobertura en todo el territorio nacional mediante una gestión tecnológica moderna, eficiente y sostenible.
+                </p>
+                <ul className="space-y-3">
+                  {['Liderazgo Nacional', 'Sostenibilidad', 'Innovación Tecnológica'].map((item, i) => (
+                    <li key={i} className="flex items-center gap-3 text-slate-700 font-semibold">
+                      <div className="w-5 h-5 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                        <ChevronRight size={14} />
+                      </div>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </div>
         </section>
 
-        {/* Valores Section */}
-        <section id="valores" className="py-32 px-8">
-          <div className="max-w-7xl mx-auto">
-            <div className="text-center space-y-4 mb-20">
-              <span className="text-accent text-xs font-bold tracking-[0.3em] uppercase">Valores Corporativos</span>
-              <h2 className="text-4xl font-light">Nuestros Pilares</h2>
+        <section id="valores" className="py-24 bg-slate-100">
+          <div className="max-w-7xl mx-auto px-6">
+            <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
+              <h2 className="text-primary font-bold text-sm uppercase tracking-[0.3em]">Cultura Organizacional</h2>
+              <h3 className="text-4xl font-extrabold text-slate-900 tracking-tight">Nuestros Valores Corporativos</h3>
+              <p className="text-slate-500">Los pilares que sostienen nuestra gestión diaria en pro del bienestar nacional.</p>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
               {values.map((v, i) => (
-                <div key={i} className="flex flex-col items-center text-center space-y-4 group">
-                  <div className="w-16 h-16 rounded-full border border-slate-100 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-all duration-500">
+                <div key={i} className="bg-white p-8 rounded-xl shadow-sm border border-slate-200 hover:border-primary hover:shadow-xl hover:shadow-primary/5 transition-all group">
+                  <div className="w-14 h-14 bg-slate-50 rounded-lg flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
                     {v.icon}
                   </div>
-                  <div className="space-y-1">
-                    <h3 className="font-bold text-xs uppercase tracking-widest">{v.name}</h3>
-                    <p className="text-slate-400 text-[10px] uppercase tracking-[0.1em]">{v.desc}</p>
-                  </div>
+                  <h4 className="text-lg font-bold text-slate-800 mb-3">{v.name}</h4>
+                  <p className="text-slate-500 text-sm leading-relaxed">{v.desc}</p>
                 </div>
               ))}
             </div>
           </div>
         </section>
 
-        {/* Cierre */}
-        <section className="py-40 bg-primary text-white text-center px-8 relative overflow-hidden">
-          <div className="absolute inset-0 opacity-10">
-             <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]" />
-          </div>
-          <div className="max-w-3xl mx-auto space-y-8 relative z-10">
-            <Globe className="mx-auto text-accent" size={40} />
-            <h3 className="text-3xl md:text-5xl font-light italic font-serif">
-              "Turismo accesible para fortalecer el alma de nuestra nación."
-            </h3>
-            <p className="text-white/40 text-[10px] tracking-[0.4em] uppercase">Gestión Moderna y Sostenible</p>
+        <section id="sedes" className="py-24 bg-white border-b border-slate-100">
+          <div className="max-w-7xl mx-auto px-6">
+            <div className="flex flex-col lg:flex-row justify-between items-end gap-6 mb-16">
+              <div className="space-y-4">
+                <h2 className="text-accent text-sm font-bold uppercase tracking-[0.3em]">Cobertura</h2>
+                <h3 className="text-4xl font-extrabold text-slate-900 tracking-tight">Presencia Nacional</h3>
+              </div>
+              <p className="text-slate-500 max-w-md text-sm">
+                Contamos con sedes estratégicamente ubicadas para atender a todos nuestros beneficiarios en las principales regiones del país.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {[
+                { city: "Caracas", type: "Sede Principal", address: "Av. Principal El Rosal, Edif. Alturia." },
+                { city: "Mérida", type: "Sucursal Los Andes", address: "Sector Belén, C.C. Las Cumbres." },
+                { city: "Nueva Esparta", type: "Sucursal Insular", address: "Porlamar, Av. 4 de Mayo." },
+                { city: "Bolívar", type: "Sucursal Guayana", address: "Puerto Ordaz, Alta Vista." }
+              ].map((sede, i) => (
+                <div key={i} className="flex gap-4 p-6 bg-slate-50 rounded-xl">
+                  <div className="mt-1 text-primary">
+                    <MapPin size={20} />
+                  </div>
+                  <div className="space-y-1">
+                    <h5 className="font-bold text-slate-800">{sede.city}</h5>
+                    <p className="text-primary text-[10px] font-bold uppercase tracking-wider">{sede.type}</p>
+                    <p className="text-slate-500 text-xs">{sede.address}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
       </main>
 
-      {/* Footer */}
-      <footer className="bg-background border-t border-slate-100 py-20 px-8">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-16">
+      <footer className="bg-slate-900 text-white py-20">
+        <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-20">
           <div className="space-y-6">
-            <div>
-              <span className="text-xl font-light tracking-[0.3em] uppercase block">Alturia</span>
-              <span className="text-[9px] tracking-[0.1em] uppercase opacity-50">Fundación Nacional por el Turismo Social</span>
+            <div className="flex items-center gap-3">
+              <div className="w-8 h-8 bg-primary rounded flex items-center justify-center text-white font-bold">A</div>
+              <span className="text-lg font-bold tracking-tight">ALTURIA</span>
             </div>
-            <p className="text-slate-400 text-xs leading-relaxed max-w-xs">
-              Impulsando el derecho a la recreación y el bienestar de los trabajadores y estudiantes venezolanos.
+            <p className="text-slate-400 text-sm leading-relaxed">
+              Fundación Nacional por el Turismo Social. Institución dedicada a garantizar el derecho constitucional a la recreación.
             </p>
-          </div>
-          
-          <div className="space-y-6">
-            <h4 className="text-[10px] font-bold uppercase tracking-[0.2em]">Enlaces</h4>
-            <div className="flex flex-col gap-4">
-              <a href="#" className="text-xs text-slate-500 hover:text-accent transition-colors">Planes Vacacionales</a>
-              <a href="#" className="text-xs text-slate-500 hover:text-accent transition-colors">Sedes y Cobertura</a>
-              <a href="#" className="text-xs text-slate-500 hover:text-accent transition-colors">Atención al Beneficiario</a>
+            <div className="flex gap-4">
+              <a href="#" className="p-2 bg-slate-800 rounded-full hover:bg-primary transition-all"><Globe size={18} aria-label="Sitio Web Global" /></a>
             </div>
           </div>
 
           <div className="space-y-6">
-            <h4 className="text-[10px] font-bold uppercase tracking-[0.2em]">Contacto</h4>
-            <div className="flex flex-col gap-4">
-              <p className="text-xs text-slate-500">Sede Principal: Caracas, Venezuela.</p>
-              <p className="text-xs text-slate-500">contacto@alturia.gob.ve</p>
-            </div>
-            <div className="flex gap-6 pt-2">
-              <a href="#" className="text-slate-400 hover:text-accent transition-colors"><Globe size={18} /></a>
+            <h4 className="text-xs font-bold uppercase tracking-widest text-slate-400">Institución</h4>
+            <nav className="flex flex-col gap-4 text-sm text-slate-300">
+              <a href="#" className="hover:text-primary transition-colors">Transparencia</a>
+              <a href="#" className="hover:text-primary transition-colors">Organigrama</a>
+              <a href="#" className="hover:text-primary transition-colors">Marco Legal</a>
+              <a href="#" className="hover:text-primary transition-colors">Sedes Regionales</a>
+            </nav>
+          </div>
+
+          <div className="space-y-6">
+            <h4 className="text-xs font-bold uppercase tracking-widest text-slate-400">Servicios</h4>
+            <nav className="flex flex-col gap-4 text-sm text-slate-300">
+              <a href="#" className="hover:text-primary transition-colors">Planes para Trabajadores</a>
+              <a href="#" className="hover:text-primary transition-colors">Rutas Estudiantiles</a>
+              <a href="#" className="hover:text-primary transition-colors">Convenios Hoteleros</a>
+              <a href="#" className="hover:text-primary transition-colors">Seguro de Viaje</a>
+            </nav>
+          </div>
+
+          <div className="space-y-6">
+            <h4 className="text-xs font-bold uppercase tracking-widest text-slate-400">Atención Ciudadana</h4>
+            <div className="space-y-3 text-sm text-slate-300">
+              <p className="flex items-center gap-2"><MapPin size={16} className="text-primary" /> Caracas, El Rosal.</p>
+              <p className="flex items-center gap-2">contacto@alturia.gob.ve</p>
+              <p className="flex items-center gap-2">0800-ALTURIA (258-8742)</p>
             </div>
           </div>
         </div>
-        <div className="max-w-7xl mx-auto mt-20 pt-8 border-t border-slate-50 flex justify-between items-center">
-          <p className="text-slate-300 text-[9px] tracking-[0.2em] uppercase">© 2024 Alturia. Todos los derechos reservados.</p>
+        
+        <div className="max-w-7xl mx-auto px-6 mt-20 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] text-slate-500 font-bold uppercase tracking-[0.2em]">
+          <p>© 2024 Fundación Nacional por el Turismo Social. Todos los derechos reservados.</p>
           <div className="flex gap-8">
-            <a href="#" className="text-slate-300 text-[9px] tracking-[0.2em] uppercase hover:text-accent">Privacidad</a>
-            <a href="#" className="text-slate-300 text-[9px] tracking-[0.2em] uppercase hover:text-accent">Términos</a>
+            <a href="#" className="hover:text-white transition-colors">Aviso Legal</a>
+            <a href="#" className="hover:text-white transition-colors">Políticas de Privacidad</a>
           </div>
         </div>
       </footer>
