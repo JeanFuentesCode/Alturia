@@ -12,6 +12,12 @@ import logotipo from '@/assets/logotipo.webp';
 import unetiLogo from '@/assets/uneti.png';
 import mapaSedesImg from '@/assets/sedes/sedes.png';
 
+// Importación de imágenes de sedes locales
+import imgCaracas from '@/assets/sedes/caracas.jpg';
+import imgMerida from '@/assets/sedes/merida.jpg';
+import imgNuevaEsparta from '@/assets/sedes/nueva esparta.jpg';
+import imgBolivar from '@/assets/sedes/bolivar.jpg';
+
 export default function SedesPage() {
   const [showHeader, setShowHeader] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
@@ -43,32 +49,28 @@ export default function SedesPage() {
       name: "Distrito Capital",
       type: "Sede Principal (Equipo IT)",
       desc: "Ubicada en el corazón de la capital, nuestra sede principal coordina las operaciones nacionales y lidera los proyectos de innovación tecnológica y soporte técnico para garantizar que cada viaje sea perfecto.",
-      image: "https://picsum.photos/seed/caracas/800/600",
-      hint: "caracas city venezuela"
+      image: imgCaracas
     },
     {
       id: "merida",
       name: "Mérida",
       type: "Sede Regional",
       desc: "Desde los Andes venezolanos, nuestra sede en Mérida se especializa en el turismo de montaña y aventura, promoviendo la riqueza cultural y los paisajes gélidos que caracterizan a esta región.",
-      image: "https://picsum.photos/seed/merida/800/600",
-      hint: "merida venezuela mountains"
+      image: imgMerida
     },
     {
       id: "nueva-esparta",
       name: "Nueva Esparta",
       type: "Sede Regional",
       desc: "En la Perla del Caribe, gestionamos planes vacacionales en la Isla de Margarita, Coche y Cubagua, enfocados en el disfrute de nuestras hermosas playas y el desarrollo del turismo insular.",
-      image: "https://picsum.photos/seed/margarita/800/600",
-      hint: "margarita island beach"
+      image: imgNuevaEsparta
     },
     {
       id: "bolivar",
       name: "Bolívar",
       type: "Sede Regional",
       desc: "Nuestra sede en el estado Bolívar es la puerta de entrada a la majestuosidad de la Gran Sabana y los tepuyes, fomentando un turismo consciente y respetuoso con nuestras raíces ancestrales.",
-      image: "https://picsum.photos/seed/bolivar/800/600",
-      hint: "canaima venezuela tepuy"
+      image: imgBolivar
     }
   ];
 
@@ -171,10 +173,10 @@ export default function SedesPage() {
           </p>
         </section>
 
-        {/* Mapa de Sedes - Imagen con tamaño automático y extensión correcta */}
+        {/* Mapa de Sedes - Imagen Directa sobre el fondo */}
         <section className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col items-center">
-          <div className="w-full space-y-8">
-            <div className="flex items-center justify-center gap-4 text-slate-900 mb-8">
+          <div className="w-full space-y-12">
+            <div className="flex items-center justify-center gap-4 text-slate-900">
               <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary">
                 <MapPin size={24} />
               </div>
@@ -185,7 +187,7 @@ export default function SedesPage() {
               <Image 
                 src={mapaSedesImg}
                 alt="Mapa de Sedes Alturia"
-                className="rounded-[2.5rem] shadow-2xl border border-slate-200 max-w-full h-auto"
+                className="max-w-full h-auto select-none"
                 priority
               />
             </div>
@@ -201,7 +203,7 @@ export default function SedesPage() {
                   <span className="text-primary font-black uppercase tracking-[0.3em] text-xs">{sede.type}</span>
                   <h2 className="text-5xl md:text-6xl font-black text-slate-900 relative inline-block mx-auto lg:mx-0">
                     {sede.name}
-                    <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 w-full h-1" style={{ backgroundColor: idx % 2 === 0 ? VZLA_YELLOW : VZLA_BLUE }}></span>
+                    <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 w-full h-1" style={{ backgroundColor: idx % 3 === 0 ? VZLA_YELLOW : idx % 3 === 1 ? VZLA_BLUE : VZLA_RED }}></span>
                   </h2>
                 </div>
                 <p className="text-xl text-slate-700 leading-relaxed font-medium">
@@ -223,7 +225,6 @@ export default function SedesPage() {
                       alt={`Sede ${sede.name}`} 
                       fill 
                       className="object-cover hover:scale-110 transition-transform duration-700"
-                      data-ai-hint={sede.hint}
                     />
                   </div>
                 </div>
