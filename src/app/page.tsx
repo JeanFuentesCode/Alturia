@@ -5,7 +5,8 @@ import Image from 'next/image';
 import { 
   FolderOpen,
   ArrowRight,
-  Mail
+  Mail,
+  ChevronDown
 } from 'lucide-react';
 import logotipo from '@/assets/logotipo.webp';
 import unetiLogo from '@/assets/uneti.png';
@@ -72,9 +73,26 @@ export default function AlturiaCorporatePage() {
               <a href="/" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                 Inicio
               </a>
-              <a href="/institucion" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
-                Institución
-              </a>
+              
+              {/* Dropdown Nosotros */}
+              <div className="relative group py-4">
+                <button className="flex items-center gap-1 text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
+                  Nosotros
+                  <ChevronDown size={12} className="group-hover:rotate-180 transition-transform duration-300" />
+                </button>
+                <div className="absolute left-0 top-full hidden group-hover:block w-48 bg-white border border-slate-200 shadow-xl rounded-2xl overflow-hidden py-2 animate-in fade-in slide-in-from-top-2">
+                  <a href="/institucion" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
+                    Identidad
+                  </a>
+                  <a href="#" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
+                    Organigrama
+                  </a>
+                  <a href="#" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
+                    Nuestras Sedes
+                  </a>
+                </div>
+              </div>
+
               <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                 Diagnóstico Tecnológico
               </a>

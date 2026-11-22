@@ -9,7 +9,8 @@ import {
   Zap,
   Flag,
   Users,
-  CheckCircle2
+  CheckCircle2,
+  ChevronDown
 } from 'lucide-react';
 import logotipo from '@/assets/logotipo.webp';
 import unetiLogo from '@/assets/uneti.png';
@@ -47,7 +48,6 @@ export default function InstitucionPage() {
 
   return (
     <div className="min-h-screen bg-background text-slate-900 selection:bg-[#F1D302]/30">
-      {/* Header Sincronizado */}
       <header 
         className={`fixed top-0 w-full z-50 bg-background/95 backdrop-blur-md py-4 border-b border-slate-300 h-24 flex items-center transition-transform duration-500 ease-in-out ${
           showHeader ? 'translate-y-0' : '-translate-y-full'
@@ -85,9 +85,26 @@ export default function InstitucionPage() {
               <a href="/" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                 Inicio
               </a>
-              <a href="/institucion" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
-                Institución
-              </a>
+              
+              {/* Dropdown Nosotros */}
+              <div className="relative group py-4">
+                <button className="flex items-center gap-1 text-[11px] font-black uppercase tracking-[0.15em] text-primary transition-colors">
+                  Nosotros
+                  <ChevronDown size={12} className="group-hover:rotate-180 transition-transform duration-300" />
+                </button>
+                <div className="absolute left-0 top-full hidden group-hover:block w-48 bg-white border border-slate-200 shadow-xl rounded-2xl overflow-hidden py-2 animate-in fade-in slide-in-from-top-2">
+                  <a href="/institucion" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-primary bg-slate-50 transition-colors border-l-2 border-primary">
+                    Identidad
+                  </a>
+                  <a href="#" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
+                    Organigrama
+                  </a>
+                  <a href="#" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
+                    Nuestras Sedes
+                  </a>
+                </div>
+              </div>
+
               <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                 Diagnóstico Tecnológico
               </a>
@@ -134,10 +151,10 @@ export default function InstitucionPage() {
         <section className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="w-full lg:w-3/5 space-y-8">
-              <div className="text-center lg:text-left">
+              <div className="text-center">
                 <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
                   Misión
-                  <span className="absolute -bottom-2 left-1/2 lg:left-0 -translate-x-1/2 lg:translate-x-0 w-full h-1 bg-primary"></span>
+                  <span className="absolute -bottom-2 left-0 w-full h-1 bg-primary"></span>
                 </h2>
               </div>
               <p className="text-xl text-slate-700 leading-relaxed font-medium text-center lg:text-left">
@@ -189,10 +206,10 @@ export default function InstitucionPage() {
             </div>
 
             <div className="w-full lg:w-3/5 space-y-8 order-1 lg:order-2">
-              <div className="text-center lg:text-left">
+              <div className="text-center">
                 <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
                   Visión
-                  <span className="absolute -bottom-2 left-1/2 lg:left-0 -translate-x-1/2 lg:translate-x-0 w-full h-1 bg-accent"></span>
+                  <span className="absolute -bottom-2 left-0 w-full h-1 bg-accent"></span>
                 </h2>
               </div>
               <p className="text-xl text-slate-700 leading-relaxed font-medium text-center lg:text-left">
