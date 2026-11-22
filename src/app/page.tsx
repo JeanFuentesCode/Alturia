@@ -130,22 +130,22 @@ export default function AlturiaCorporatePage() {
           </div>
         </div>
 
-        {/* Mobile Menu */}
-        <div className={`xl:hidden fixed inset-0 top-24 bg-white z-[60] transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
-          <div className="flex flex-col p-6 space-y-4">
-            <a href="/" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Inicio</a>
-            <div className="py-3 border-b border-slate-100">
+        {/* Mobile Menu - Corregido fondo y legibilidad */}
+        <div className={`xl:hidden fixed inset-0 top-24 bg-white opacity-100 z-[100] transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+          <div className="flex flex-col p-6 space-y-4 h-full bg-white">
+            <a href="/" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Inicio</a>
+            <div className="py-4 border-b border-slate-100">
               <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-4">Sobre Nosotros</p>
               <div className="flex flex-col pl-4 space-y-4">
-                <a href="/institucion" className="text-sm font-bold text-slate-700">Identidad</a>
-                <a href="/organigrama" className="text-sm font-bold text-slate-700">Organigrama</a>
-                <a href="/sedes" className="text-sm font-bold text-slate-700">Nuestras Sedes</a>
+                <a href="/institucion" className="text-base font-bold text-slate-700 hover:text-primary">Identidad</a>
+                <a href="/organigrama" className="text-base font-bold text-slate-700 hover:text-primary">Organigrama</a>
+                <a href="/sedes" className="text-base font-bold text-slate-700 hover:text-primary">Nuestras Sedes</a>
               </div>
             </div>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Diagnóstico</a>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Habilidades</a>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Soporte</a>
-            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Contacto</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Diagnóstico</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Habilidades</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Soporte</a>
+            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Contacto</a>
             <a 
               href={DRIVE_LINK}
               target="_blank"
@@ -211,13 +211,13 @@ export default function AlturiaCorporatePage() {
                 </div>
 
                 <div className="max-w-6xl">
-                  <p className="text-slate-800 text-lg md:text-3xl font-bold leading-[1.3] tracking-tight text-center lg:text-left">
+                  <p className="text-slate-800 text-lg md:text-3xl font-bold leading-[1.3] tracking-tight text-center lg:text-left text-balance px-4 md:px-0">
                     La <span className="text-primary">Fundación Nacional por el Turismo Social — Alturia</span> nace con el propósito fundamental de garantizar que el derecho al descanso, la recreación y el turismo sea accesible para todos los trabajadores de organismos públicos y la comunidad estudiantil de Venezuela.
                   </p>
                 </div>
               </div>
 
-              <div className="flex flex-col sm:flex-row justify-center gap-4 md:gap-6 pt-6 md:pt-10 w-full sm:w-auto">
+              <div className="flex flex-col sm:flex-row justify-center gap-4 md:gap-6 pt-6 md:pt-10 w-full sm:w-auto px-6 md:px-0">
                 <a 
                   href={DRIVE_LINK} 
                   target="_blank" 

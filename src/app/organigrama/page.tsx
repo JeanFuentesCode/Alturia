@@ -132,27 +132,27 @@ export default function OrganigramaPage() {
           </div>
         </div>
 
-        {/* Mobile Menu */}
-        <div className={`xl:hidden fixed inset-0 top-24 bg-white z-[60] transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
-          <div className="flex flex-col p-6 space-y-4">
-            <a href="/" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Inicio</a>
-            <div className="py-3 border-b border-slate-100">
+        {/* Mobile Menu - Corregido */}
+        <div className={`xl:hidden fixed inset-0 top-24 bg-white opacity-100 z-[100] transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+          <div className="flex flex-col p-6 space-y-4 h-full bg-white">
+            <a href="/" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Inicio</a>
+            <div className="py-4 border-b border-slate-100">
               <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-4">Sobre Nosotros</p>
               <div className="flex flex-col pl-4 space-y-4">
-                <a href="/institucion" className="text-sm font-bold text-slate-700">Identidad</a>
-                <a href="/organigrama" className="text-sm font-bold text-primary">Organigrama</a>
-                <a href="/sedes" className="text-sm font-bold text-slate-700">Nuestras Sedes</a>
+                <a href="/institucion" className="text-base font-bold text-slate-700 hover:text-primary">Identidad</a>
+                <a href="/organigrama" className="text-base font-bold text-primary">Organigrama</a>
+                <a href="/sedes" className="text-base font-bold text-slate-700 hover:text-primary">Nuestras Sedes</a>
               </div>
             </div>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Diagnóstico</a>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Habilidades</a>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Soporte</a>
-            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Contacto</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Diagnóstico</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Habilidades</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Soporte</a>
+            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Contacto</a>
             <a 
               href={DRIVE_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-primary text-white text-center py-4 rounded-xl font-black uppercase tracking-widest text-xs mt-4"
+              className="bg-primary text-white text-center py-4 rounded-xl font-black uppercase tracking-widest text-xs mt-4 shadow-lg shadow-primary/30"
             >
               Abrir Drive
             </a>
@@ -168,19 +168,19 @@ export default function OrganigramaPage() {
             </h1>
             <div className="w-16 md:w-24 h-1 md:h-1.5 bg-accent mx-auto rounded-full"></div>
           </div>
-          <p className="text-lg md:text-2xl text-slate-600 max-w-4xl mx-auto font-medium leading-relaxed">
+          <p className="text-lg md:text-2xl text-slate-600 max-w-4xl mx-auto font-medium leading-relaxed px-4 md:px-0">
             Conoce cómo nos organizamos para brindar el mejor servicio de turismo social en Venezuela.
           </p>
         </section>
 
-        <section className="max-w-[90rem] mx-auto px-6 md:px-12">
+        <section className="max-w-[90rem] mx-auto px-4 md:px-12">
           <div className="flex flex-col gap-6 md:gap-8">
             <div className="flex flex-col md:flex-row items-center justify-between gap-4 px-2 md:px-4">
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 md:w-10 md:h-10 bg-primary/10 rounded-full flex items-center justify-center text-primary">
-                  <Maximize2 className="w-[18px] h-[18px] md:w-5 md:h-5" />
+                  <Maximize2 className="w-5 h-5" />
                 </div>
-                <h2 className="text-base md:text-lg font-black uppercase tracking-widest text-slate-800">Organigrama Institucional</h2>
+                <h2 className="text-base md:text-lg font-black uppercase tracking-widest text-slate-800 text-center md:text-left leading-tight">Organigrama Institucional</h2>
               </div>
               <a 
                 href={ORGANIGRAMA_VIEW_LINK}
@@ -193,7 +193,7 @@ export default function OrganigramaPage() {
               </a>
             </div>
 
-            {/* Contenedor del Organigrama */}
+            {/* Contenedor del Organigrama - Mejorado para móvil */}
             <div className="relative w-full aspect-[3/4] sm:aspect-[4/3] md:aspect-[16/10] lg:aspect-[21/9] bg-white/40 backdrop-blur-sm rounded-3xl md:rounded-[2.5rem] overflow-hidden border border-slate-300 group shadow-inner">
               <iframe 
                 src={ORGANIGRAMA_EMBED_LINK} 

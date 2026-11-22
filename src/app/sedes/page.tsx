@@ -172,27 +172,27 @@ export default function SedesPage() {
           </div>
         </div>
 
-        {/* Mobile Menu */}
-        <div className={`xl:hidden fixed inset-0 top-24 bg-white z-[60] transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
-          <div className="flex flex-col p-6 space-y-4">
-            <a href="/" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Inicio</a>
-            <div className="py-3 border-b border-slate-100">
+        {/* Mobile Menu - Corregido fondo y legibilidad */}
+        <div className={`xl:hidden fixed inset-0 top-24 bg-white opacity-100 z-[100] transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+          <div className="flex flex-col p-6 space-y-4 h-full bg-white">
+            <a href="/" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Inicio</a>
+            <div className="py-4 border-b border-slate-100">
               <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-4">Sobre Nosotros</p>
               <div className="flex flex-col pl-4 space-y-4">
-                <a href="/institucion" className="text-sm font-bold text-slate-700">Identidad</a>
-                <a href="/organigrama" className="text-sm font-bold text-slate-700">Organigrama</a>
-                <a href="/sedes" className="text-sm font-bold text-primary">Nuestras Sedes</a>
+                <a href="/institucion" className="text-base font-bold text-slate-700 hover:text-primary">Identidad</a>
+                <a href="/organigrama" className="text-base font-bold text-slate-700 hover:text-primary">Organigrama</a>
+                <a href="/sedes" className="text-base font-bold text-primary">Nuestras Sedes</a>
               </div>
             </div>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Diagnóstico</a>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Habilidades</a>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Soporte</a>
-            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Contacto</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Diagnóstico</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Habilidades</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Soporte</a>
+            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Contacto</a>
             <a 
               href={DRIVE_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-primary text-white text-center py-4 rounded-xl font-black uppercase tracking-widest text-xs mt-4"
+              className="bg-primary text-white text-center py-4 rounded-xl font-black uppercase tracking-widest text-xs mt-4 shadow-lg shadow-primary/30"
             >
               Abrir Drive
             </a>
@@ -208,7 +208,7 @@ export default function SedesPage() {
             </h1>
             <div className="w-16 md:w-24 h-1 md:h-1.5 bg-accent mx-auto rounded-full"></div>
           </div>
-          <p className="text-lg md:text-2xl text-slate-600 max-w-4xl mx-auto font-medium leading-relaxed">
+          <p className="text-lg md:text-2xl text-slate-600 max-w-4xl mx-auto font-medium leading-relaxed px-4 md:px-0">
             Estamos donde nos necesites, cubriendo los destinos más emblemáticos de Venezuela.
           </p>
         </section>
@@ -220,10 +220,10 @@ export default function SedesPage() {
               <div className="w-10 h-10 md:w-12 md:h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary">
                 <MapPin size={24} />
               </div>
-              <h3 className="text-xl md:text-2xl font-black uppercase tracking-widest">Nuestra Red Nacional</h3>
+              <h3 className="text-xl md:text-2xl font-black uppercase tracking-widest text-center">Nuestra Red Nacional</h3>
             </div>
             
-            <div className="flex justify-center w-full">
+            <div className="flex justify-center w-full px-4 md:px-0">
               <Image 
                 src={mapaSedesImg}
                 alt="Mapa de Sedes Alturia"
@@ -246,7 +246,7 @@ export default function SedesPage() {
                     <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 w-full h-1" style={{ backgroundColor: tricolorColors[idx % 3] }}></span>
                   </h2>
                 </div>
-                <p className="text-base md:text-xl text-slate-700 leading-relaxed font-medium">
+                <p className="text-base md:text-xl text-slate-700 leading-relaxed font-medium px-4 md:px-0">
                   {sede.desc}
                 </p>
               </div>

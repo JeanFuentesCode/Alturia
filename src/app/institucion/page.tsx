@@ -177,27 +177,27 @@ export default function InstitucionPage() {
           </div>
         </div>
 
-        {/* Mobile Menu */}
-        <div className={`xl:hidden fixed inset-0 top-24 bg-white z-[60] transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
-          <div className="flex flex-col p-6 space-y-4">
-            <a href="/" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Inicio</a>
-            <div className="py-3 border-b border-slate-100">
+        {/* Mobile Menu - Corregido fondo y legibilidad */}
+        <div className={`xl:hidden fixed inset-0 top-24 bg-white opacity-100 z-[100] transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+          <div className="flex flex-col p-6 space-y-4 h-full bg-white">
+            <a href="/" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Inicio</a>
+            <div className="py-4 border-b border-slate-100">
               <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-4">Sobre Nosotros</p>
               <div className="flex flex-col pl-4 space-y-4">
-                <a href="/institucion" className="text-sm font-bold text-primary">Identidad</a>
-                <a href="/organigrama" className="text-sm font-bold text-slate-700">Organigrama</a>
-                <a href="/sedes" className="text-sm font-bold text-slate-700">Nuestras Sedes</a>
+                <a href="/institucion" className="text-base font-bold text-primary">Identidad</a>
+                <a href="/organigrama" className="text-base font-bold text-slate-700">Organigrama</a>
+                <a href="/sedes" className="text-base font-bold text-slate-700">Nuestras Sedes</a>
               </div>
             </div>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Diagnóstico</a>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Habilidades</a>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Soporte</a>
-            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-sm font-black uppercase tracking-widest text-slate-900 py-3 border-b border-slate-100">Contacto</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Diagnóstico</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Habilidades</a>
+            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Soporte</a>
+            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Contacto</a>
             <a 
               href={DRIVE_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-primary text-white text-center py-4 rounded-xl font-black uppercase tracking-widest text-xs mt-4"
+              className="bg-primary text-white text-center py-4 rounded-xl font-black uppercase tracking-widest text-xs mt-4 shadow-lg shadow-primary/30"
             >
               Abrir Drive
             </a>
@@ -213,7 +213,7 @@ export default function InstitucionPage() {
             </h1>
             <div className="w-16 md:w-24 h-1 md:h-1.5 bg-accent mx-auto rounded-full"></div>
           </div>
-          <p className="text-lg md:text-2xl text-slate-600 max-w-4xl mx-auto font-medium leading-relaxed">
+          <p className="text-lg md:text-2xl text-slate-600 max-w-4xl mx-auto font-medium leading-relaxed px-4 md:px-0">
             Descubre los pilares que sustentan nuestra labor en Alturia.
           </p>
         </section>
@@ -226,7 +226,7 @@ export default function InstitucionPage() {
                 Misión
                 <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 w-full h-1 bg-primary"></span>
               </h2>
-              <p className="text-base md:text-xl text-slate-700 leading-relaxed font-medium">
+              <p className="text-base md:text-xl text-slate-700 leading-relaxed font-medium px-4 md:px-0">
                 En <span className="font-black text-primary">Alturia</span> (Fundación Nacional por el Turismo Social) hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana para que nuestra gente solo se preocupe por disfrutar al máximo.
               </p>
             </div>
@@ -277,7 +277,7 @@ export default function InstitucionPage() {
                 Visión
                 <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 w-full h-1 bg-accent"></span>
               </h2>
-              <p className="text-base md:text-xl text-slate-700 leading-relaxed font-medium">
+              <p className="text-base md:text-xl text-slate-700 leading-relaxed font-medium px-4 md:px-0">
                 Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios. Aspiramos a expandir nuestra cobertura en todo el territorio nacional mediante una gestión tecnológica moderna, eficiente y sostenible.
               </p>
             </div>
