@@ -4,9 +4,13 @@ import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { 
   FolderOpen,
-  Landmark, 
   Target, 
-  Eye 
+  Eye,
+  ShieldCheck,
+  Heart,
+  Zap,
+  Flag,
+  Users
 } from 'lucide-react';
 import logotipo from '@/assets/logotipo.webp';
 import unetiLogo from '@/assets/uneti.png';
@@ -34,7 +38,8 @@ export default function InstitucionPage() {
   const DRIVE_LINK = "https://drive.google.com/drive/folders/1E5RRXgq-AxRK4xADrc7ZfjgwS5y_wEMl";
 
   return (
-    <div className="min-h-screen bg-background text-slate-900">
+    <div className="min-h-screen bg-background text-slate-900 selection:bg-[#F1D302]/30">
+      {/* Header Sincronizado */}
       <header 
         className={`fixed top-0 w-full z-50 bg-background/95 backdrop-blur-md py-4 border-b border-slate-300 h-24 flex items-center transition-transform duration-500 ease-in-out ${
           showHeader ? 'translate-y-0' : '-translate-y-full'
@@ -103,77 +108,76 @@ export default function InstitucionPage() {
         </div>
       </header>
 
-      <main className="max-w-7xl mx-auto px-6 md:px-12 py-32 space-y-32">
-        <section className="text-center space-y-8 pt-10">
-          <div className="inline-flex items-center gap-6 mb-8">
-            <div className="relative w-40 h-20">
-              <Image 
-                src={logotipo} 
-                alt="Alturia" 
-                fill 
-                className="object-contain"
-              />
-            </div>
-            <div className="h-16 w-px bg-slate-300"></div>
-            <h1 className="text-4xl md:text-5xl font-black tracking-tight text-slate-900">
-              Nuestra <span className="text-primary">Institución</span>
-            </h1>
-          </div>
+      <main className="pt-32 pb-24 max-w-7xl mx-auto px-6 md:px-12 space-y-24">
+        {/* Hero de la página */}
+        <section className="text-center space-y-6">
+          <h1 className="text-5xl md:text-6xl font-black tracking-tight text-slate-900">
+            Nuestra <span className="text-primary">Identidad</span>
+          </h1>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-            La Fundación Nacional por el Turismo Social — Alturia es el pilar fundamental para el desarrollo de un turismo inclusivo y humano en Venezuela.
+            Conoce el motor que impulsa a la Fundación Nacional por el Turismo Social.
           </p>
         </section>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-          <div className="bg-white p-12 rounded-[2.5rem] shadow-xl shadow-slate-200/50 border border-slate-100 space-y-6">
-            <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary">
-              <Landmark size={32} />
+        {/* Sección Misión y Visión */}
+        <section className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          {/* Tarjeta Misión */}
+          <div className="bg-white p-10 md:p-14 rounded-[3rem] shadow-xl shadow-slate-200/50 border border-slate-100 space-y-8 relative overflow-hidden group">
+            <div className="relative z-10 space-y-6">
+              <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+                <Target size={32} />
+              </div>
+              <h2 className="text-3xl font-black text-slate-900">Misión</h2>
+              <p className="text-slate-700 text-lg leading-relaxed">
+                En <span className="font-bold text-primary">Alturia</span> hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana para que nuestra gente solo se preocupe por disfrutar al máximo.
+              </p>
             </div>
-            <h2 className="text-2xl font-black text-slate-900">Propósito</h2>
-            <p className="text-slate-600 leading-relaxed">
-              Garantizar el derecho al descanso y la recreación para trabajadores públicos y estudiantes venezolanos, rompiendo las barreras económicas del turismo convencional.
-            </p>
+            <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700"></div>
           </div>
 
-          <div className="bg-white p-12 rounded-[2.5rem] shadow-xl shadow-slate-200/50 border border-slate-100 space-y-6">
-            <div className="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center text-accent">
-              <Target size={32} />
+          {/* Tarjeta Visión */}
+          <div className="bg-slate-900 p-10 md:p-14 rounded-[3rem] shadow-2xl text-white space-y-8 relative overflow-hidden group">
+            <div className="relative z-10 space-y-6">
+              <div className="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center text-white group-hover:scale-110 transition-transform">
+                <Eye size={32} />
+              </div>
+              <h2 className="text-3xl font-black">Visión</h2>
+              <p className="text-slate-300 text-lg leading-relaxed">
+                Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios. Aspiramos a expandir nuestra cobertura en todo el territorio nacional mediante una gestión tecnológica moderna, eficiente y sostenible.
+              </p>
             </div>
-            <h2 className="text-2xl font-black text-slate-900">Misión</h2>
-            <p className="text-slate-600 leading-relaxed">
-              Promover el desarrollo sustentable de las comunidades receptoras a través de un turismo responsable que valore la identidad nacional y la calidez humana.
-            </p>
+            <div className="absolute bottom-0 right-0 w-40 h-40 bg-white/5 rounded-full -mb-20 -mr-20 group-hover:scale-150 transition-transform duration-700"></div>
           </div>
+        </section>
 
-          <div className="bg-white p-12 rounded-[2.5rem] shadow-xl shadow-slate-200/50 border border-slate-100 space-y-6">
-            <div className="w-16 h-16 bg-slate-900/10 rounded-2xl flex items-center justify-center text-slate-900">
-              <Eye size={32} />
-            </div>
-            <h2 className="text-2xl font-black text-slate-900">Visión</h2>
-            <p className="text-slate-600 leading-relaxed">
-              Ser la institución líder en Venezuela reconocida por su eficiencia tecnológica y compromiso social, transformando cada viaje en una oportunidad de bienestar integral.
-            </p>
+        {/* Sección Valores Corporativos */}
+        <section className="space-y-16">
+          <div className="text-center space-y-4">
+            <h2 className="text-4xl font-black text-slate-900">Valores Corporativos</h2>
+            <p className="text-slate-500 uppercase tracking-[0.2em] text-[11px] font-bold">Los pilares de nuestra gestión</p>
           </div>
-        </div>
-
-        <section className="bg-slate-900 rounded-[3rem] p-12 md:p-20 text-white relative overflow-hidden">
-          <div className="relative z-10 max-w-4xl space-y-8">
-            <h3 className="text-3xl font-black tracking-tight">Compromiso con la Nación</h3>
-            <p className="text-slate-300 text-lg leading-relaxed">
-              En Alturia, entendemos que el turismo no es un lujo, sino una necesidad para la salud mental y el fortalecimiento de lazos sociales. Nuestra gestión se enfoca en optimizar recursos para que cada bolívar invertido se traduzca en una sonrisa y un recuerdo inolvidable para el pueblo venezolano.
-            </p>
-            <div className="flex items-center gap-4 text-primary font-black uppercase tracking-widest text-xs">
-              <span>Eficiencia</span>
-              <span className="w-1 h-1 bg-slate-700 rounded-full"></span>
-              <span>Transparencia</span>
-              <span className="w-1 h-1 bg-slate-700 rounded-full"></span>
-              <span>Solidaridad</span>
-            </div>
+          
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            {[
+              { icon: <Users size={24} />, title: "Accesibilidad", desc: "Turismo para todos sin barreras." },
+              { icon: <ShieldCheck size={24} />, title: "Compromiso Social", desc: "Bienestar colectivo como prioridad." },
+              { icon: <Heart size={24} />, title: "Calidez Humana", desc: "Atención cercana y empática." },
+              { icon: <Zap size={24} />, title: "Eficiencia", desc: "Gestión tecnológica moderna." },
+              { icon: <Flag size={24} />, title: "Identidad", desc: "Orgullo por nuestra tierra." },
+            ].map((valor, idx) => (
+              <div key={idx} className="bg-white p-8 rounded-[2rem] border border-slate-100 shadow-lg shadow-slate-200/30 flex flex-col items-center text-center space-y-4 hover:border-primary/30 transition-all hover:-translate-y-1">
+                <div className="w-12 h-12 bg-slate-50 rounded-xl flex items-center justify-center text-primary">
+                  {valor.icon}
+                </div>
+                <h3 className="font-black text-slate-900 text-sm uppercase tracking-wider">{valor.title}</h3>
+                <p className="text-slate-500 text-xs leading-relaxed font-medium">{valor.desc}</p>
+              </div>
+            ))}
           </div>
-          <div className="absolute top-0 right-0 w-96 h-96 bg-primary/20 blur-[120px] rounded-full -mr-48 -mt-48"></div>
         </section>
       </main>
 
+      {/* Footer Sincronizado */}
       <footer id="contacto" className="bg-slate-900 text-white pt-20 pb-10">
         <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
           <div className="space-y-8">
