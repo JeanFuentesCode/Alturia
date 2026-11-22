@@ -1,3 +1,4 @@
+
 'use client';
 
 import React, { useState, useEffect } from 'react';
@@ -205,33 +206,11 @@ export default function InstitucionPage() {
 
         {/* Sección Valores */}
         <section className="max-w-7xl mx-auto px-6 md:px-12 space-y-24">
-          <div className="text-center space-y-12">
-            <div className="space-y-6">
-              <h2 className="text-5xl md:text-6xl font-black text-slate-900">
-                Valores <span className="text-primary">Corporativos</span>
-              </h2>
-              <p className="text-slate-500 uppercase tracking-[0.4em] text-xs font-black">Los pilares de nuestra gestión</p>
-            </div>
-
-            {/* Imagen Central con Bordes Tricolores */}
-            <div className="flex justify-center">
-              <div className="relative p-6 group w-full max-w-2xl">
-                <div className="absolute top-0 left-0 w-16 h-16 border-t-8 border-l-8 z-20" style={{ borderColor: VZLA_YELLOW }}></div>
-                <div className="absolute top-0 right-0 w-16 h-16 border-t-8 border-r-8 z-20" style={{ borderColor: VZLA_BLUE }}></div>
-                <div className="absolute bottom-0 left-0 w-16 h-16 border-b-8 border-l-8 z-20" style={{ borderColor: VZLA_RED }}></div>
-                <div className="absolute bottom-0 right-0 w-16 h-16 border-b-8 border-r-8 z-20" style={{ borderColor: VZLA_YELLOW }}></div>
-                
-                <div className="relative aspect-video w-full overflow-hidden shadow-2xl rounded-sm bg-slate-200">
-                  <Image 
-                    src={images.valores_img.url} 
-                    alt="Valores Alturia" 
-                    fill 
-                    className="object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
-                    data-ai-hint={images.valores_img.hint}
-                  />
-                </div>
-              </div>
-            </div>
+          <div className="text-center space-y-6">
+            <h2 className="text-5xl md:text-6xl font-black text-slate-900">
+              Valores <span className="text-primary">Corporativos</span>
+            </h2>
+            <p className="text-slate-500 uppercase tracking-[0.4em] text-xs font-black">Los pilares de nuestra gestión</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
