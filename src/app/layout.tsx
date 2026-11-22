@@ -5,8 +5,8 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "EduOnyx | Plataforma de Educación de Alta Fidelidad",
-  description: "Aprende las habilidades del futuro con los mejores mentores. Diseño, tecnología y negocios en un solo lugar.",
+  title: "Alturia | Fundación Nacional por el Turismo Social",
+  description: "Viajar bien, sin complicaciones. Turismo social accesible para trabajadores y estudiantes en Venezuela.",
 };
 
 export default function RootLayout({
@@ -15,7 +15,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es">
+    <html lang="es" className="scroll-smooth">
       <body className={inter.className}>{children}</body>
     </html>
   );
