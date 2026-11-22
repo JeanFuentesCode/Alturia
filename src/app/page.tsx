@@ -36,12 +36,21 @@ export default function AlturiaCorporatePage() {
     return () => window.removeEventListener('scroll', controlHeader);
   }, [lastScrollY]);
 
+  // Bloquear scroll cuando el menú está abierto
+  useEffect(() => {
+    if (isMobileMenuOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = 'unset';
+    }
+  }, [isMobileMenuOpen]);
+
   const DRIVE_LINK = "https://drive.google.com/drive/folders/1E5RRXgq-AxRK4xADrc7ZfjgwS5y_wEMl";
 
   return (
     <div className="min-h-screen flex flex-col bg-background text-slate-900 selection:bg-[#F1D302]/30 overflow-x-hidden">
       <header 
-        className={`fixed top-0 w-full z-50 bg-background/95 backdrop-blur-md py-4 border-b border-slate-300 h-24 flex items-center transition-transform duration-500 ease-in-out ${
+        className={`fixed top-0 w-full z-[100] bg-white py-4 border-b border-slate-200 h-24 flex items-center transition-transform duration-500 ease-in-out ${
           showHeader ? 'translate-y-0' : '-translate-y-full'
         }`}
       >
@@ -53,11 +62,11 @@ export default function AlturiaCorporatePage() {
                 alt="Alturia Logo" 
                 width={300}
                 height={100}
-                className="object-contain object-left opacity-90 h-full w-auto"
+                className="object-contain object-left h-full w-auto"
                 priority
               />
               <div className="absolute left-[65px] md:left-[110px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
-                <span className="font-dancing-script text-2xl md:text-4xl font-bold tracking-tight leading-none select-none drop-shadow-md mb-0.5 md:mb-1"
+                <span className="font-dancing-script text-2xl md:text-4xl font-bold tracking-tight leading-none select-none drop-shadow-sm mb-0.5 md:mb-1"
                       style={{
                         background: 'linear-gradient(to bottom, #F1D302 33%, #06379E 33%, #06379E 66%, #D80027 66%)',
                         WebkitBackgroundClip: 'text',
@@ -74,90 +83,78 @@ export default function AlturiaCorporatePage() {
           
           <div className="flex items-center gap-4 md:gap-8">
             <nav className="hidden xl:flex items-center gap-6">
-              <a href="/" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
-                Inicio
-              </a>
-              
+              <a href="/" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">Inicio</a>
               <div className="relative group py-4">
                 <button className="flex items-center gap-1 text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                   Nosotros
                   <ChevronDown size={12} className="group-hover:rotate-180 transition-transform duration-300" />
                 </button>
-                <div className="absolute left-0 top-full hidden group-hover:block w-48 bg-white border border-slate-200 shadow-xl rounded-2xl overflow-hidden py-2 animate-in fade-in slide-in-from-top-2">
-                  <a href="/institucion" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
-                    Identidad
-                  </a>
-                  <a href="/organigrama" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
-                    Organigrama
-                  </a>
-                  <a href="/sedes" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
-                    Nuestras Sedes
-                  </a>
+                <div className="absolute left-0 top-full hidden group-hover:block w-48 bg-white border border-slate-200 shadow-xl rounded-2xl overflow-hidden py-2">
+                  <a href="/institucion" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary">Identidad</a>
+                  <a href="/organigrama" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary">Organigrama</a>
+                  <a href="/sedes" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary">Nuestras Sedes</a>
                 </div>
               </div>
-
-              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
-                Diagnóstico Tecnológico
-              </a>
-              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
-                Habilidades
-              </a>
-              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
-                Soporte Técnico
-              </a>
-              <a href="#contacto" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
-                Contacto
-              </a>
+              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary">Diagnóstico Tecnológico</a>
+              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary">Habilidades</a>
+              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary">Soporte Técnico</a>
+              <a href="#contacto" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">Contacto</a>
             </nav>
 
             <div className="flex items-center gap-2 md:gap-4">
-              <a 
-                href={DRIVE_LINK}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hidden md:flex bg-primary text-white text-[11px] font-black px-6 py-3 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em] items-center gap-2"
-              >
-                <FolderOpen size={14} />
-                Drive
+              <a href={DRIVE_LINK} target="_blank" rel="noopener noreferrer" className="hidden md:flex bg-primary text-white text-[11px] font-black px-6 py-3 rounded-full shadow-lg shadow-primary/30 hover:scale-105 transition-all uppercase tracking-[0.2em] items-center gap-2">
+                <FolderOpen size={14} /> Drive
               </a>
-              
               <button 
-                onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                className="xl:hidden p-2 text-slate-900 hover:bg-slate-100 rounded-lg transition-colors z-[110]"
+                onClick={() => setIsMobileMenuOpen(true)}
+                className="xl:hidden p-2 text-slate-900 hover:bg-slate-100 rounded-lg transition-colors"
+                aria-label="Open menu"
               >
-                {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+                <Menu size={28} />
               </button>
             </div>
           </div>
         </div>
+      </header>
 
-        {/* Mobile Menu - CORREGIDO FONDO SÓLIDO Y OPACO */}
-        <div className={`xl:hidden fixed inset-0 top-24 bg-white z-[100] transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
-          <div className="flex flex-col p-6 space-y-4 h-full bg-white overflow-y-auto">
-            <a href="/" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Inicio</a>
-            <div className="py-4 border-b border-slate-100">
-              <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-4">Sobre Nosotros</p>
-              <div className="flex flex-col pl-4 space-y-4">
-                <a href="/institucion" className="text-base font-bold text-slate-700 hover:text-primary">Identidad</a>
-                <a href="/organigrama" className="text-base font-bold text-slate-700 hover:text-primary">Organigrama</a>
-                <a href="/sedes" className="text-base font-bold text-slate-700 hover:text-primary">Nuestras Sedes</a>
+      {/* Menu Móvil Rediseñado (Pantalla Completa) */}
+      <div className={`fixed inset-0 bg-white z-[9999] flex flex-col transition-transform duration-500 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
+        <div className="flex items-center justify-between p-6 border-b border-slate-100 h-24">
+          <div className="relative flex items-center h-16">
+            <Image src={logotipo} alt="Alturia Logo" width={200} height={60} className="object-contain h-full w-auto" />
+            <span className="font-dancing-script text-2xl font-bold ml-2 text-primary">Alturia</span>
+          </div>
+          <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-slate-900" aria-label="Close menu">
+            <X size={32} />
+          </button>
+        </div>
+        
+        <div className="flex-grow overflow-y-auto p-8 flex flex-col space-y-8 bg-white">
+          <nav className="flex flex-col space-y-6">
+            <a href="/" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter border-b-4 border-slate-50 pb-2">Inicio</a>
+            
+            <div className="space-y-4">
+              <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]">Nosotros</p>
+              <div className="flex flex-col space-y-4 pl-4 border-l-2 border-primary/20">
+                <a href="/institucion" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-bold text-slate-800">Identidad</a>
+                <a href="/organigrama" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-bold text-slate-800">Organigrama</a>
+                <a href="/sedes" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-bold text-slate-800">Nuestras Sedes</a>
               </div>
             </div>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Diagnóstico</a>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Habilidades</a>
-            <a href="#" className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Soporte</a>
-            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-sm font-black uppercase tracking-widest text-slate-900 py-4 border-b border-slate-100">Contacto</a>
-            <a 
-              href={DRIVE_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-primary text-white text-center py-4 rounded-xl font-black uppercase tracking-widest text-xs mt-4 shadow-lg shadow-primary/30"
-            >
-              Abrir Drive
+
+            <a href="#" className="text-lg font-black text-slate-950 uppercase tracking-tighter">Diagnóstico</a>
+            <a href="#" className="text-lg font-black text-slate-950 uppercase tracking-tighter">Habilidades</a>
+            <a href="#" className="text-lg font-black text-slate-950 uppercase tracking-tighter">Soporte</a>
+            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-black text-slate-950 uppercase tracking-tighter">Contacto</a>
+          </nav>
+
+          <div className="pt-8">
+            <a href={DRIVE_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-3 bg-primary text-white w-full py-5 rounded-2xl font-black uppercase tracking-widest text-xs shadow-xl shadow-primary/20">
+              <FolderOpen size={20} /> Abrir Google Drive
             </a>
           </div>
         </div>
-      </header>
+      </div>
 
       <main className="flex-grow pt-24">
         <section id="inicio" className="relative h-[calc(100vh-6rem)] w-full bg-slate-950 overflow-hidden">
