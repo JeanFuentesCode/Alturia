@@ -144,15 +144,15 @@ export default function AlturiaCorporatePage() {
               priority
               quality={100}
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/70 to-transparent z-10 w-[70%]" />
+            <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-transparent z-10 w-[70%]" />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-slate-950/20 z-10" />
             <div className="absolute inset-0 z-20 flex items-center px-6 md:px-12 lg:px-24">
-              <div className="max-w-4xl space-y-8">
-                <h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-white leading-[1.1] tracking-tighter">
+              <div className="max-w-4xl space-y-6">
+                <h1 className="text-5xl md:text-7xl lg:text-9xl font-black text-white leading-[0.9] tracking-tighter">
                   Tu mejor opción <br />
                   para descubrir el mundo.
                 </h1>
-                <p className="text-xl md:text-2xl text-white font-medium max-w-2xl leading-relaxed opacity-90">
+                <p className="text-xl md:text-2xl text-white font-medium max-w-2xl leading-relaxed opacity-95">
                   En Alturia hacemos que cada experiencia sea única, memorable y que genere recuerdos.
                 </p>
               </div>
@@ -182,16 +182,13 @@ export default function AlturiaCorporatePage() {
                           }}>
                       Alturia
                     </span>
-                    <span className="text-[12px] font-black uppercase tracking-[0.2em] text-slate-900 mt-2 whitespace-nowrap">
-                      Viajar bien, Sin complicaciones
-                    </span>
                   </div>
                 </div>
               </div>
 
               {/* Text Block - Adjusted to max 4 lines */}
-              <div className="max-w-4xl">
-                <p className="text-slate-800 text-2xl md:text-3xl font-bold leading-[1.4] tracking-tight text-center lg:text-left">
+              <div className="max-w-5xl">
+                <p className="text-slate-800 text-2xl md:text-3xl font-bold leading-[1.3] tracking-tight text-center lg:text-left">
                   La <span className="text-primary">Fundación Nacional por el Turismo Social — Alturia</span> nace con el propósito fundamental de garantizar que el derecho al descanso, la recreación y el turismo sea accesible para todos los trabajadores de organismos públicos y la comunidad estudiantil de Venezuela.
                 </p>
               </div>
