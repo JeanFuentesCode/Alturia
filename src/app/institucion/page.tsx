@@ -4,12 +4,6 @@ import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { 
   FolderOpen,
-  ShieldCheck,
-  Heart,
-  Zap,
-  Flag,
-  Users,
-  CheckCircle2,
   ChevronDown
 } from 'lucide-react';
 
@@ -49,7 +43,6 @@ export default function InstitucionPage() {
 
   const DRIVE_LINK = "https://drive.google.com/drive/folders/1E5RRXgq-AxRK4xADrc7ZfjgwS5y_wEMl";
 
-  // Colores de la bandera de Venezuela
   const VZLA_YELLOW = "#F1D302";
   const VZLA_BLUE = "#06379E";
   const VZLA_RED = "#D80027";
@@ -135,7 +128,6 @@ export default function InstitucionPage() {
                 Inicio
               </a>
               
-              {/* Dropdown Nosotros */}
               <div className="relative group py-4">
                 <button className="flex items-center gap-1 text-[11px] font-black uppercase tracking-[0.15em] text-primary transition-colors">
                   Nosotros
@@ -183,7 +175,6 @@ export default function InstitucionPage() {
       </header>
 
       <main className="pt-32 pb-24 space-y-40">
-        {/* Hero Section */}
         <section className="max-w-7xl mx-auto px-6 md:px-12 text-center space-y-8">
           <div className="space-y-4">
             <h1 className="text-6xl md:text-8xl font-black tracking-tighter text-slate-950">
@@ -200,9 +191,9 @@ export default function InstitucionPage() {
         <section className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="w-full lg:w-3/5 space-y-8 text-center lg:text-left">
-              <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block mx-auto lg:mx-0">
+              <h2 className="text-5xl md:text-6xl font-black text-slate-900 relative inline-block mx-auto lg:mx-0">
                 Misión
-                <span className="absolute -bottom-2 left-0 w-full h-1 bg-primary"></span>
+                <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 w-full h-1 bg-primary"></span>
               </h2>
               <p className="text-xl text-slate-700 leading-relaxed font-medium">
                 En <span className="font-black text-primary">Alturia</span> (Fundación Nacional por el Turismo Social) hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana para que nuestra gente solo se preocupe por disfrutar al máximo.
@@ -210,18 +201,18 @@ export default function InstitucionPage() {
             </div>
             
             <div className="w-full lg:w-2/5 flex justify-center">
-              <div className="relative p-4 group">
-                <div className="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
-                <div className="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 z-10" style={{ borderColor: VZLA_BLUE }}></div>
-                <div className="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 z-10" style={{ borderColor: VZLA_RED }}></div>
-                <div className="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
+              <div className="relative p-6 group w-full max-w-md">
+                <div className="absolute top-0 left-0 w-12 h-12 border-t-8 border-l-8 z-10 rounded-tl-xl" style={{ borderColor: VZLA_YELLOW }}></div>
+                <div className="absolute top-0 right-0 w-12 h-12 border-t-8 border-r-8 z-10 rounded-tr-xl" style={{ borderColor: VZLA_BLUE }}></div>
+                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-8 border-l-8 z-10 rounded-bl-xl" style={{ borderColor: VZLA_RED }}></div>
+                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-8 border-r-8 z-10 rounded-br-xl" style={{ borderColor: VZLA_YELLOW }}></div>
                 
-                <div className="relative w-64 h-64 md:w-72 md:h-72 overflow-hidden shadow-2xl rounded-sm">
+                <div className="relative aspect-[4/3] overflow-hidden shadow-2xl rounded-2xl bg-slate-100">
                   <Image 
                     src={misionImg} 
                     alt="Misión Alturia" 
                     fill 
-                    className="object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
+                    className="object-cover hover:scale-110 transition-transform duration-700"
                   />
                 </div>
               </div>
@@ -233,27 +224,27 @@ export default function InstitucionPage() {
         <section className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="w-full lg:w-2/5 flex justify-center order-2 lg:order-1">
-              <div className="relative p-4 group">
-                <div className="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
-                <div className="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 z-10" style={{ borderColor: VZLA_BLUE }}></div>
-                <div className="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 z-10" style={{ borderColor: VZLA_RED }}></div>
-                <div className="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
+              <div className="relative p-6 group w-full max-w-md">
+                <div className="absolute top-0 left-0 w-12 h-12 border-t-8 border-l-8 z-10 rounded-tl-xl" style={{ borderColor: VZLA_YELLOW }}></div>
+                <div className="absolute top-0 right-0 w-12 h-12 border-t-8 border-r-8 z-10 rounded-tr-xl" style={{ borderColor: VZLA_BLUE }}></div>
+                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-8 border-l-8 z-10 rounded-bl-xl" style={{ borderColor: VZLA_RED }}></div>
+                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-8 border-r-8 z-10 rounded-br-xl" style={{ borderColor: VZLA_YELLOW }}></div>
                 
-                <div className="relative w-64 h-64 md:w-72 md:h-72 overflow-hidden shadow-2xl rounded-sm">
+                <div className="relative aspect-[4/3] overflow-hidden shadow-2xl rounded-2xl bg-slate-100">
                   <Image 
                     src={visionImg} 
                     alt="Visión Alturia" 
                     fill 
-                    className="object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
+                    className="object-cover hover:scale-110 transition-transform duration-700"
                   />
                 </div>
               </div>
             </div>
 
             <div className="w-full lg:w-3/5 space-y-8 text-center lg:text-left order-1 lg:order-2">
-              <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block mx-auto lg:mx-0">
+              <h2 className="text-5xl md:text-6xl font-black text-slate-900 relative inline-block mx-auto lg:mx-0">
                 Visión
-                <span className="absolute -bottom-2 left-0 w-full h-1 bg-accent"></span>
+                <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 w-full h-1 bg-accent"></span>
               </h2>
               <p className="text-xl text-slate-700 leading-relaxed font-medium">
                 Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios. Aspiramos a expandir nuestra cobertura en todo el territorio nacional mediante una gestión tecnológica moderna, eficiente y sostenible.
@@ -265,36 +256,37 @@ export default function InstitucionPage() {
         {/* Sección Valores */}
         <section className="max-w-7xl mx-auto px-6 md:px-12 space-y-24">
           <div className="text-center space-y-6">
-            <h2 className="text-5xl md:text-6xl font-black text-slate-900">
+            <h2 className="text-5xl md:text-7xl font-black text-slate-900">
               Valores <span className="text-primary">Corporativos</span>
             </h2>
-            <p className="text-slate-500 uppercase tracking-[0.4em] text-xs font-black">Los pilares de nuestra gestión</p>
+            <p className="text-slate-500 uppercase tracking-[0.4em] text-xs font-black">Nuestra esencia en cada acción</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {valores.map((valor, idx) => (
-              <div key={idx} className={`group p-10 rounded-[2.5rem] ${valor.color} border-none shadow-xl shadow-slate-200/50 hover:scale-[1.02] transition-all duration-500 flex flex-col items-center`}>
-                <div className="relative w-full aspect-video rounded-2xl overflow-hidden mb-8 shadow-md">
-                  <Image 
-                    src={valor.image} 
-                    alt={valor.title} 
-                    fill 
-                    className="object-cover transition-transform duration-700 group-hover:scale-110"
-                  />
-                  <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
+              <div key={idx} className={`group p-8 md:p-10 rounded-[2.5rem] ${valor.color} border-none shadow-xl shadow-slate-200/40 hover:scale-[1.03] transition-all duration-500 flex flex-col items-center`}>
+                <div className="relative w-full aspect-[16/10] rounded-3xl overflow-hidden mb-10 shadow-lg bg-white/50 p-2">
+                  <div className="relative w-full h-full rounded-2xl overflow-hidden">
+                    <Image 
+                      src={valor.image} 
+                      alt={valor.title} 
+                      fill 
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                  </div>
                 </div>
                 
-                <div className="text-center mb-6 space-y-3 w-full">
-                  <h3 className="text-xl font-black text-slate-900 uppercase tracking-tight">
+                <div className="text-center mb-6 space-y-4 w-full">
+                  <h3 className="text-2xl font-black text-slate-900 uppercase tracking-tighter">
                     {valor.title}
                   </h3>
                   <div 
-                    className="h-1.5 mx-auto rounded-full transition-all duration-500 w-16 group-hover:w-24"
+                    className="h-1.5 mx-auto rounded-full transition-all duration-500 w-16 group-hover:w-32"
                     style={{ backgroundColor: tricolorColors[idx % 3] }}
                   ></div>
                 </div>
                 
-                <p className="text-slate-700 font-medium leading-relaxed text-center">
+                <p className="text-slate-700 font-medium leading-relaxed text-center px-2">
                   {valor.desc}
                 </p>
               </div>
