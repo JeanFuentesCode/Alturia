@@ -31,7 +31,6 @@ export default function AlturiaCorporatePage() {
           
           {/* Brand Area: Logo + Texto Tricolor */}
           <div className="relative flex items-center shrink-0 cursor-pointer h-20">
-            {/* El logo es la base */}
             <div className="relative w-56 h-20">
               <Image 
                 src={logotipo} 
@@ -41,7 +40,7 @@ export default function AlturiaCorporatePage() {
                 priority
               />
               
-              {/* Texto Alturia Superpuesto: Fuente Corrida Tricolor - Ajustado ligeramente a la izquierda */}
+              {/* Texto Alturia Superpuesto: Fuente Corrida Tricolor */}
               <div className="absolute left-20 top-1/2 -translate-y-1/2 flex flex-col pointer-events-none">
                 <span className="font-dancing-script text-4xl font-bold tracking-tight mb-0.5 leading-none select-none drop-shadow-md"
                       style={{
@@ -51,8 +50,8 @@ export default function AlturiaCorporatePage() {
                       }}>
                   Alturia
                 </span>
-                <span className="text-[9px] font-black uppercase tracking-[0.15em] text-slate-600 whitespace-nowrap drop-shadow-sm">
-                  Fundación Nacional por el Turismo Social
+                <span className="text-[10px] font-black uppercase tracking-[0.15em] text-slate-600 whitespace-nowrap drop-shadow-sm">
+                  Viajar bien, Sin complicaciones
                 </span>
               </div>
             </div>
@@ -102,7 +101,7 @@ export default function AlturiaCorporatePage() {
                 <span className="text-sky-400">sin complicaciones.</span>
               </h1>
               <p className="text-slate-200 text-lg md:text-xl leading-relaxed max-w-xl font-medium drop-shadow-md">
-                Garantizamos el derecho al descanso y la recreación de los trabajadores y estudiantes con excelencia operativa.
+                Garantizamos el derecho al descanso y la recreación con excelencia operativa y calidez humana.
               </p>
             </div>
           </div>
@@ -119,7 +118,7 @@ export default function AlturiaCorporatePage() {
                   <div className="w-20 h-1.5 bg-primary rounded-full" />
                 </div>
                 <p className="text-slate-700 text-lg leading-relaxed">
-                  En <strong>Alturia</strong> (Fundación Nacional por el Turismo Social) hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana.
+                  En <strong>Alturia</strong> hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región.
                 </p>
               </div>
               <div className="relative aspect-video lg:aspect-square rounded-3xl overflow-hidden shadow-2xl">
@@ -152,7 +151,7 @@ export default function AlturiaCorporatePage() {
                   <div className="w-20 h-1.5 bg-primary rounded-full" />
                 </div>
                 <p className="text-slate-700 text-lg leading-relaxed">
-                  Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios.
+                  Consolidarnos como la referencia en turismo social, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios.
                 </p>
                 <ul className="space-y-4">
                   {['Liderazgo Nacional', 'Sostenibilidad', 'Innovación Tecnológica'].map((item, i) => (
@@ -175,7 +174,7 @@ export default function AlturiaCorporatePage() {
             <div className="text-center max-w-3xl mx-auto space-y-4 mb-20">
               <h2 className="text-primary font-bold text-sm uppercase tracking-[0.3em]">Cultura Organizacional</h2>
               <h3 className="text-4xl font-extrabold text-slate-900 tracking-tight">Nuestros Valores Corporativos</h3>
-              <p className="text-slate-500 font-medium">Los pilares que sostienen nuestra gestión diaria en pro del bienestar nacional.</p>
+              <p className="text-slate-500 font-medium">Los pilares que sostienen nuestra gestión diaria.</p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8">
               {values.map((v, i) => (
@@ -200,7 +199,7 @@ export default function AlturiaCorporatePage() {
                 <h3 className="text-4xl font-extrabold text-slate-900 tracking-tight">Presencia Nacional</h3>
               </div>
               <p className="text-slate-600 max-w-md font-medium">
-                Contamos con sedes estratégicamente ubicadas para atender a todos nuestros beneficiarios en las principales regiones del país.
+                Contamos con sedes estratégicamente ubicadas para atender a todos nuestros beneficiarios.
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -238,7 +237,7 @@ export default function AlturiaCorporatePage() {
               />
             </div>
             <p className="text-slate-400 text-sm leading-relaxed">
-              Fundación Nacional por el Turismo Social. Garantizando el derecho constitucional a la recreación con calidad y calidez.
+              Viajar bien, Sin complicaciones. Garantizando el derecho a la recreación con calidad y calidez.
             </p>
           </div>
 
@@ -269,7 +268,7 @@ export default function AlturiaCorporatePage() {
         </div>
         
         <div className="max-w-7xl mx-auto px-6 md:px-12 mt-20 pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] text-slate-500 font-black uppercase tracking-[0.3em]">
-          <p>© 2024 Fundación Nacional por el Turismo Social.</p>
+          <p>© 2024 Alturia. Todos los derechos reservados.</p>
         </div>
       </footer>
     </div>
