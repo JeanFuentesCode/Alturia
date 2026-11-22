@@ -199,7 +199,7 @@ export default function InstitucionPage() {
             </p>
             <div className="pt-4 border-t border-slate-800">
               <p className="text-[11px] text-slate-500 font-black uppercase tracking-[0.3em]">
-                © 2024 Alturia. Todos los derechos reservados.
+                © 2026 Alturia. Todos los derechos reservados.
               </p>
             </div>
           </div>
