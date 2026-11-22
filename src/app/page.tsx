@@ -121,8 +121,8 @@ export default function AlturiaCorporatePage() {
       </header>
 
       <main className="flex-grow">
-        {/* Hero Section - Visual Puro */}
-        <section id="inicio" className="relative h-[calc(100vh-6rem)] flex items-center bg-slate-900 overflow-hidden">
+        {/* Hero Section - Visual Puro con Niebla para evitar estiramiento */}
+        <section id="inicio" className="relative h-[calc(100vh-6rem)] flex items-center bg-slate-950 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
               src={inicioImg}
@@ -133,8 +133,13 @@ export default function AlturiaCorporatePage() {
               quality={100}
             />
           </div>
-          {/* Capa de degradado suave para profundidad */}
-          <div className="absolute inset-0 bg-gradient-to-b from-slate-950/10 via-transparent to-slate-950/20 z-10" />
+          
+          {/* Capas de Niebla/Vignette para suavizar bordes y evitar sensación de "estirado" */}
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-slate-950/30 z-10" />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/20 via-transparent to-slate-950/20 z-10" />
+          
+          {/* Overlay de profundidad */}
+          <div className="absolute inset-0 bg-slate-950/5 z-10" />
         </section>
 
         {/* Secciones de Contenido */}
