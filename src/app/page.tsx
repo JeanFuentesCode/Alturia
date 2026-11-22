@@ -4,13 +4,8 @@
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { 
-  ChevronDown,
-  MonitorCheck,
-  BrainCircuit,
-  FileText,
   FolderOpen,
   ArrowRight,
-  Wrench,
   Mail
 } from 'lucide-react';
 import logotipo from '@/assets/logotipo.webp';
@@ -81,13 +76,13 @@ export default function AlturiaCorporatePage() {
               <a href="/institucion" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                 Institución
               </a>
-              <a href="#diagnostico" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
+              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                 Diagnóstico Tecnológico
               </a>
-              <a href="#habilidades" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
+              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                 Habilidades
               </a>
-              <a href="#soporte" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
+              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
                 Soporte Técnico
               </a>
               <a href="#contacto" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
@@ -171,48 +166,27 @@ export default function AlturiaCorporatePage() {
                 </div>
               </div>
 
-              {/* Botones de acción debajo de la información */}
+              {/* Botones de acción solicitados: Drive y Contáctanos */}
               <div className="flex flex-wrap justify-center gap-6 pt-10">
-                <a href="#diagnostico" className="flex items-center gap-3 bg-white text-slate-900 border border-slate-200 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-primary hover:text-white transition-all group shadow-md">
-                  <FileText size={18} />
-                  Diagnóstico Tecnológico
-                  <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
-                </a>
-                <a href="#habilidades" className="flex items-center gap-3 bg-white text-slate-900 border border-slate-200 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-primary hover:text-white transition-all group shadow-md">
-                  <BrainCircuit size={18} />
-                  Habilidades
-                </a>
-                <a href="#soporte" className="flex items-center gap-3 bg-white text-slate-900 border border-slate-200 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-primary hover:text-white transition-all group shadow-md">
-                  <Wrench size={18} />
-                  Soporte Técnico
-                </a>
-                <a href={DRIVE_LINK} target="_blank" className="flex items-center gap-3 bg-accent text-white px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:brightness-110 transition-all shadow-lg shadow-accent/20">
+                <a 
+                  href={DRIVE_LINK} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3 bg-primary text-white px-10 py-5 rounded-full font-black uppercase tracking-widest text-[11px] hover:scale-105 transition-all shadow-lg shadow-primary/30"
+                >
                   <FolderOpen size={18} />
-                  Carpeta Drive
+                  Ir al Drive
+                </a>
+                <a 
+                  href="#contacto" 
+                  className="flex items-center gap-3 bg-white text-slate-900 border border-slate-200 px-10 py-5 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-slate-50 hover:scale-105 transition-all group shadow-md"
+                >
+                  <Mail size={18} />
+                  Contáctanos
+                  <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
                 </a>
               </div>
             </div>
-          </div>
-        </section>
-
-        {/* Sección Placeholder para Diagnóstico */}
-        <section id="diagnostico" className="py-24 bg-white/50">
-          <div className="max-w-7xl mx-auto px-6 text-center">
-            <h2 className="text-3xl font-black uppercase tracking-widest text-slate-300">Sección de Diagnóstico Tecnológico</h2>
-          </div>
-        </section>
-
-        {/* Sección Placeholder para Habilidades */}
-        <section id="habilidades" className="py-24 bg-background">
-          <div className="max-w-7xl mx-auto px-6 text-center">
-            <h2 className="text-3xl font-black uppercase tracking-widest text-slate-300">Sección de Habilidades</h2>
-          </div>
-        </section>
-
-        {/* Sección Placeholder para Soporte */}
-        <section id="soporte" className="py-24 bg-white/50">
-          <div className="max-w-7xl mx-auto px-6 text-center">
-            <h2 className="text-3xl font-black uppercase tracking-widest text-slate-300">Sección de Soporte Técnico</h2>
           </div>
         </section>
       </main>
@@ -271,7 +245,7 @@ export default function AlturiaCorporatePage() {
               </div>
             </div>
 
-            <div className="space-y-6 pt-4 border-t border-slate-700/50">
+            <div className="space-y-6 pt-4">
               <div>
                 <span className="text-[10px] text-slate-500 font-black uppercase tracking-widest block mb-4">Autores del Proyecto</span>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
