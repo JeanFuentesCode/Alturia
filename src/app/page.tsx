@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 import images from '@/app/lib/placeholder-images.json';
 import logotipo from '@/assets/logotipo.webp';
-import inicioImg from '@/assets/inicio.webp';
+import inicioImg from '@/assets/inicio.jpg';
 
 export default function AlturiaCorporatePage() {
   const values = [
@@ -30,9 +30,9 @@ export default function AlturiaCorporatePage() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-slate-900">
+    <div className="min-h-screen flex flex-col bg-background text-slate-900">
       {/* Header Corporativo */}
-      <header className="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md py-4 border-b border-slate-100 h-24 flex items-center">
+      <header className="sticky top-0 w-full z-50 bg-background/95 backdrop-blur-md py-4 border-b border-slate-200 h-24 flex items-center">
         <div className="w-full px-6 md:px-12 flex items-center justify-between">
           
           {/* Brand Area: Logo + Texto Tricolor */}
@@ -66,16 +66,16 @@ export default function AlturiaCorporatePage() {
           {/* Navegación y Contacto a la derecha */}
           <div className="flex items-center gap-8">
             <nav className="hidden lg:flex items-center gap-8">
-              <a href="#inicio" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-600 hover:text-primary transition-colors">
+              <a href="#inicio" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-700 hover:text-primary transition-colors">
                 Inicio
               </a>
-              <a href="#diagnostico" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-600 hover:text-primary transition-colors">
+              <a href="#diagnostico" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-700 hover:text-primary transition-colors">
                 Diagnóstico Tecnológico
               </a>
               
               {/* Dropdown Habilidades */}
               <div className="relative group">
-                <button className="flex items-center gap-1 text-[11px] font-black uppercase tracking-[0.15em] text-slate-600 hover:text-primary transition-colors group">
+                <button className="flex items-center gap-1 text-[11px] font-black uppercase tracking-[0.15em] text-slate-700 hover:text-primary transition-colors group">
                   Habilidades
                   <ChevronDown size={14} className="group-hover:rotate-180 transition-transform" />
                 </button>
@@ -91,14 +91,14 @@ export default function AlturiaCorporatePage() {
                 </div>
               </div>
 
-              <a href="#soporte" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-600 hover:text-primary transition-colors">
+              <a href="#soporte" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-700 hover:text-primary transition-colors">
                 Soporte Técnico
               </a>
             </nav>
 
             <div className="flex items-center gap-4">
               {/* Botón Google Drive */}
-              <button className="flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] font-black px-5 py-3 rounded-full transition-all uppercase tracking-widest">
+              <button className="flex items-center gap-2 bg-slate-200 hover:bg-slate-300 text-slate-800 text-[11px] font-black px-5 py-3 rounded-full transition-all uppercase tracking-widest shadow-sm">
                 <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M15.42 2H8.58L2 13.4L5.42 19.4H18.58L22 13.4L15.42 2Z" fill="#0066DA" stroke="#0066DA" strokeWidth="0.5" strokeLinejoin="round"/>
                   <path d="M12 9.5L8.58 15.4H15.42L12 9.5Z" fill="white"/>
@@ -134,8 +134,7 @@ export default function AlturiaCorporatePage() {
           <div className="relative z-20 max-w-7xl mx-auto px-6 md:px-12 w-full">
             <div className="max-w-2xl space-y-6">
               <h1 className="text-5xl md:text-7xl font-extrabold text-white leading-tight tracking-tight">
-                Viajar bien, <br/>
-                <span className="text-sky-400">sin complicaciones.</span>
+                <span className="text-sky-400">Sin complicaciones.</span>
               </h1>
               <p className="text-slate-200 text-lg md:text-xl leading-relaxed max-w-xl font-medium drop-shadow-md">
                 Garantizamos el derecho al descanso y la recreación con excelencia operativa y calidez humana.
@@ -145,7 +144,7 @@ export default function AlturiaCorporatePage() {
         </section>
 
         {/* Misión y Visión */}
-        <section id="institucion" className="py-24 bg-white">
+        <section id="institucion" className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
               <div className="space-y-8">
@@ -192,7 +191,7 @@ export default function AlturiaCorporatePage() {
                 </p>
                 <ul className="space-y-4">
                   {['Liderazgo Nacional', 'Sostenibilidad', 'Innovación Tecnológica'].map((item, i) => (
-                    <li key={i} className="flex items-center gap-4 text-slate-700 font-bold bg-slate-50 p-3 rounded-lg border border-slate-100">
+                    <li key={i} className="flex items-center gap-4 text-slate-700 font-bold bg-white p-3 rounded-lg border border-slate-200">
                       <div className="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center text-primary">
                         <ChevronRight size={16} />
                       </div>
@@ -206,7 +205,7 @@ export default function AlturiaCorporatePage() {
         </section>
 
         {/* Valores */}
-        <section id="valores" className="py-24 bg-slate-50">
+        <section id="valores" className="py-24 bg-slate-100">
           <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="text-center max-w-3xl mx-auto space-y-4 mb-20">
               <h2 className="text-primary font-bold text-sm uppercase tracking-[0.3em]">Cultura Organizacional</h2>
@@ -228,7 +227,7 @@ export default function AlturiaCorporatePage() {
         </section>
 
         {/* Sedes */}
-        <section id="sedes" className="py-24 bg-white">
+        <section id="sedes" className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="flex flex-col lg:flex-row justify-between items-end gap-6 mb-16">
               <div className="space-y-4">
@@ -246,7 +245,7 @@ export default function AlturiaCorporatePage() {
                 { city: "Nueva Esparta", type: "Sucursal Insular", address: "Porlamar, Av. 4 de Mayo." },
                 { city: "Bolívar", type: "Sucursal Guayana", address: "Puerto Ordaz, Alta Vista." }
               ].map((sede, i) => (
-                <div key={i} className="flex gap-4 p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:shadow-lg transition-all">
+                <div key={i} className="flex gap-4 p-8 bg-white rounded-2xl border border-slate-200 hover:shadow-lg transition-all">
                   <div className="mt-1 text-primary">
                     <MapPin size={24} />
                   </div>
