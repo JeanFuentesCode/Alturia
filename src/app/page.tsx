@@ -104,8 +104,9 @@ export default function AlturiaCorporatePage() {
                 href={DRIVE_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-primary text-white text-[12px] font-black px-8 py-3.5 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em]"
+                className="bg-primary text-white text-[12px] font-black px-8 py-3.5 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em] flex items-center gap-2"
               >
+                <FolderOpen size={16} />
                 Drive Proyecto
               </a>
             </div>
@@ -135,22 +136,6 @@ export default function AlturiaCorporatePage() {
                 <p className="text-lg md:text-xl text-white font-medium max-w-2xl leading-relaxed opacity-95">
                   En Alturia hacemos que cada experiencia sea única, memorable y que genere recuerdos.
                 </p>
-                
-                <div className="flex flex-wrap gap-4 pt-4">
-                  <a href="#diagnostico" className="flex items-center gap-3 bg-white text-slate-900 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-primary hover:text-white transition-all group">
-                    <FileText size={18} />
-                    Diagnóstico
-                    <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
-                  </a>
-                  <a href="#habilidades" className="flex items-center gap-3 bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-white hover:text-slate-900 transition-all group">
-                    <BrainCircuit size={18} />
-                    Habilidades
-                  </a>
-                  <a href={DRIVE_LINK} target="_blank" className="flex items-center gap-3 bg-accent text-white px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:brightness-110 transition-all shadow-lg shadow-accent/20">
-                    <FolderOpen size={18} />
-                    Carpeta Drive
-                  </a>
-                </div>
               </div>
             </div>
           </div>
@@ -158,33 +143,52 @@ export default function AlturiaCorporatePage() {
 
         <section id="institucion" className="py-24 bg-background border-b border-slate-200 overflow-hidden">
           <div className="max-w-[100rem] mx-auto px-6 md:px-12">
-            <div className="flex flex-col lg:flex-row items-center justify-center gap-12 lg:gap-20">
-              <div className="shrink-0">
-                <div className="relative flex items-center w-80 h-32">
-                  <Image 
-                    src={logotipo} 
-                    alt="Alturia Branding Logo" 
-                    width={400}
-                    height={120}
-                    className="object-contain opacity-95 h-full w-auto"
-                  />
-                  <div className="absolute left-[110px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
-                    <span className="font-dancing-script text-7xl font-bold tracking-tight leading-none select-none drop-shadow-xl"
-                          style={{
-                            background: 'linear-gradient(to bottom, #F1D302 33%, #06379E 33%, #06379E 66%, #D80027 66%)',
-                            WebkitBackgroundClip: 'text',
-                            WebkitTextFillColor: 'transparent',
-                          }}>
-                      Alturia
-                    </span>
+            <div className="flex flex-col items-center justify-center gap-12">
+              <div className="flex flex-col lg:flex-row items-center justify-center gap-12 lg:gap-20">
+                <div className="shrink-0">
+                  <div className="relative flex items-center w-80 h-32">
+                    <Image 
+                      src={logotipo} 
+                      alt="Alturia Branding Logo" 
+                      width={400}
+                      height={120}
+                      className="object-contain opacity-95 h-full w-auto"
+                    />
+                    <div className="absolute left-[110px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
+                      <span className="font-dancing-script text-7xl font-bold tracking-tight leading-none select-none drop-shadow-xl"
+                            style={{
+                              background: 'linear-gradient(to bottom, #F1D302 33%, #06379E 33%, #06379E 66%, #D80027 66%)',
+                              WebkitBackgroundClip: 'text',
+                              WebkitTextFillColor: 'transparent',
+                            }}>
+                        Alturia
+                      </span>
+                    </div>
                   </div>
+                </div>
+
+                <div className="max-w-6xl">
+                  <p className="text-slate-800 text-2xl md:text-3xl font-bold leading-[1.3] tracking-tight text-center lg:text-left">
+                    La <span className="text-primary">Fundación Nacional por el Turismo Social — Alturia</span> nace con el propósito fundamental de garantizar que el derecho al descanso, la recreación y el turismo sea accesible para todos los trabajadores de organismos públicos y la comunidad estudiantil de Venezuela.
+                  </p>
                 </div>
               </div>
 
-              <div className="max-w-6xl">
-                <p className="text-slate-800 text-2xl md:text-3xl font-bold leading-[1.3] tracking-tight text-center lg:text-left">
-                  La <span className="text-primary">Fundación Nacional por el Turismo Social — Alturia</span> nace con el propósito fundamental de garantizar que el derecho al descanso, la recreación y el turismo sea accesible para todos los trabajadores de organismos públicos y la comunidad estudiantil de Venezuela.
-                </p>
+              {/* Botones de acción movidos debajo de la información */}
+              <div className="flex flex-wrap justify-center gap-6 pt-10">
+                <a href="#diagnostico" className="flex items-center gap-3 bg-white text-slate-900 border border-slate-200 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-primary hover:text-white transition-all group shadow-md">
+                  <FileText size={18} />
+                  Diagnóstico
+                  <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
+                </a>
+                <a href="#habilidades" className="flex items-center gap-3 bg-white text-slate-900 border border-slate-200 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-primary hover:text-white transition-all group shadow-md">
+                  <BrainCircuit size={18} />
+                  Habilidades
+                </a>
+                <a href={DRIVE_LINK} target="_blank" className="flex items-center gap-3 bg-accent text-white px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:brightness-110 transition-all shadow-lg shadow-accent/20">
+                  <FolderOpen size={18} />
+                  Carpeta Drive
+                </a>
               </div>
             </div>
           </div>
@@ -223,7 +227,7 @@ export default function AlturiaCorporatePage() {
             </div>
           </div>
 
-          {/* Lado Derecho: Info Universitaria (Sin recuadro) */}
+          {/* Lado Derecho: Info Universitaria */}
           <div className="space-y-8">
             <div className="flex items-start gap-6">
               <div className="w-16 h-16 bg-white rounded-xl flex items-center justify-center shrink-0 p-2 overflow-hidden">
@@ -233,7 +237,6 @@ export default function AlturiaCorporatePage() {
                   width={64}
                   height={64}
                   className="object-contain"
-                  data-ai-hint="university technology logo"
                 />
               </div>
               <div className="space-y-2">
