@@ -147,12 +147,13 @@ export default function InstitucionPage() {
             
             <div className="w-full lg:w-2/5 flex justify-center">
               <div className="relative p-6 group">
-                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4" style={{ borderColor: VZLA_YELLOW }}></div>
-                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4" style={{ borderColor: VZLA_BLUE }}></div>
-                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4" style={{ borderColor: VZLA_RED }}></div>
-                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4" style={{ borderColor: VZLA_YELLOW }}></div>
+                {/* Bordes Tricolores */}
+                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
+                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 z-10" style={{ borderColor: VZLA_BLUE }}></div>
+                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 z-10" style={{ borderColor: VZLA_RED }}></div>
+                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
                 
-                <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm">
+                <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm bg-slate-100">
                   <Image 
                     src={images.mision_img.url} 
                     alt="Misión Alturia" 
@@ -171,12 +172,13 @@ export default function InstitucionPage() {
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="w-full lg:w-2/5 flex justify-center order-2 lg:order-1">
               <div className="relative p-6 group">
-                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4" style={{ borderColor: VZLA_YELLOW }}></div>
-                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4" style={{ borderColor: VZLA_BLUE }}></div>
-                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4" style={{ borderColor: VZLA_RED }}></div>
-                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4" style={{ borderColor: VZLA_YELLOW }}></div>
+                {/* Bordes Tricolores */}
+                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
+                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 z-10" style={{ borderColor: VZLA_BLUE }}></div>
+                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 z-10" style={{ borderColor: VZLA_RED }}></div>
+                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
                 
-                <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm">
+                <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm bg-slate-100">
                   <Image 
                     src={images.vision_img.url} 
                     alt="Visión Alturia" 
@@ -214,13 +216,14 @@ export default function InstitucionPage() {
 
             {/* Imagen Central de Referencia con Bordes Tricolores */}
             <div className="flex justify-center">
-              <div className="relative p-6 group">
-                <div className="absolute top-0 left-0 w-16 h-16 border-t-8 border-l-8" style={{ borderColor: VZLA_YELLOW }}></div>
-                <div className="absolute top-0 right-0 w-16 h-16 border-t-8 border-r-8" style={{ borderColor: VZLA_BLUE }}></div>
-                <div className="absolute bottom-0 left-0 w-16 h-16 border-b-8 border-l-8" style={{ borderColor: VZLA_RED }}></div>
-                <div className="absolute bottom-0 right-0 w-16 h-16 border-b-8 border-r-8" style={{ borderColor: VZLA_YELLOW }}></div>
+              <div className="relative p-6 group w-full max-w-2xl">
+                {/* Bordes esquinados corregidos */}
+                <div className="absolute top-0 left-0 w-16 h-16 border-t-8 border-l-8 z-20" style={{ borderColor: VZLA_YELLOW }}></div>
+                <div className="absolute top-0 right-0 w-16 h-16 border-t-8 border-r-8 z-20" style={{ borderColor: VZLA_BLUE }}></div>
+                <div className="absolute bottom-0 left-0 w-16 h-16 border-b-8 border-l-8 z-20" style={{ borderColor: VZLA_RED }}></div>
+                <div className="absolute bottom-0 right-0 w-16 h-16 border-b-8 border-r-8 z-20" style={{ borderColor: VZLA_YELLOW }}></div>
                 
-                <div className="relative w-full max-w-2xl h-64 md:h-96 overflow-hidden shadow-2xl rounded-sm">
+                <div className="relative aspect-video w-full overflow-hidden shadow-2xl rounded-sm bg-slate-200">
                   <Image 
                     src={images.valores_img.url} 
                     alt="Valores Alturia" 
