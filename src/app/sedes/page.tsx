@@ -158,7 +158,7 @@ export default function SedesPage() {
         </div>
       </header>
 
-      <main className="pt-32 pb-24 space-y-32">
+      <main className="pt-32 pb-24 space-y-24">
         <section className="max-w-7xl mx-auto px-6 md:px-12 text-center space-y-8">
           <div className="space-y-4">
             <h1 className="text-6xl md:text-8xl font-black tracking-tighter text-slate-950">
@@ -171,32 +171,29 @@ export default function SedesPage() {
           </p>
         </section>
 
-        {/* Mapa de Sedes */}
-        <section className="max-w-[85rem] mx-auto px-6 md:px-12">
-          <div className="relative w-full aspect-[21/9] rounded-[3rem] overflow-hidden shadow-2xl bg-slate-200 border-4 border-white">
-            <Image 
-              src={mapaSedesImg}
-              alt="Mapa de Sedes Alturia"
-              fill
-              className="object-cover opacity-90"
-              priority
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent flex items-end p-12">
-              <div className="flex items-center gap-4 text-white">
-                <div className="w-12 h-12 bg-primary rounded-full flex items-center justify-center shadow-lg shadow-primary/40">
-                  <MapPin size={24} />
-                </div>
-                <div>
-                  <h3 className="text-2xl font-black uppercase tracking-widest">Nuestra Red</h3>
-                  <p className="text-sm font-bold opacity-80 uppercase tracking-[0.2em]">4 Sedes Estratégicas</p>
-                </div>
+        {/* Mapa de Sedes - Imagen con tamaño automático */}
+        <section className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col items-center">
+          <div className="w-full space-y-8">
+            <div className="flex items-center justify-center gap-4 text-slate-900 mb-8">
+              <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary">
+                <MapPin size={24} />
               </div>
+              <h3 className="text-2xl font-black uppercase tracking-widest">Nuestra Red Nacional</h3>
+            </div>
+            
+            <div className="flex justify-center">
+              <Image 
+                src={mapaSedesImg}
+                alt="Mapa de Sedes Alturia"
+                className="rounded-[2.5rem] shadow-2xl border border-slate-200 max-w-full h-auto"
+                priority
+              />
             </div>
           </div>
         </section>
 
         {/* Listado de Sedes Alternado */}
-        <section className="max-w-7xl mx-auto px-6 md:px-12 space-y-40">
+        <section className="max-w-7xl mx-auto px-6 md:px-12 space-y-40 pt-20">
           {sedes.map((sede, idx) => (
             <div key={sede.id} className={`flex flex-col ${idx % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} items-center gap-16 lg:gap-24`}>
               <div className="w-full lg:w-3/5 space-y-8 text-center lg:text-left">
