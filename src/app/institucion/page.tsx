@@ -1,3 +1,4 @@
+
 'use client';
 
 import React, { useState, useEffect } from 'react';
@@ -10,10 +11,12 @@ import {
   Heart,
   Zap,
   Flag,
-  Users
+  Users,
+  CheckCircle2
 } from 'lucide-react';
 import logotipo from '@/assets/logotipo.webp';
 import unetiLogo from '@/assets/uneti.png';
+import images from '@/app/lib/placeholder-images.json';
 
 export default function InstitucionPage() {
   const [showHeader, setShowHeader] = useState(true);
@@ -108,69 +111,131 @@ export default function InstitucionPage() {
         </div>
       </header>
 
-      <main className="pt-32 pb-24 max-w-7xl mx-auto px-6 md:px-12 space-y-24">
-        {/* Hero de la página */}
-        <section className="text-center space-y-6">
-          <h1 className="text-5xl md:text-6xl font-black tracking-tight text-slate-900">
-            Nuestra <span className="text-primary">Identidad</span>
-          </h1>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-            Conoce el motor que impulsa a la Fundación Nacional por el Turismo Social.
+      <main className="pt-32 pb-24 space-y-32">
+        {/* Hero Section */}
+        <section className="max-w-7xl mx-auto px-6 md:px-12 text-center space-y-8">
+          <div className="space-y-4">
+            <h1 className="text-6xl md:text-8xl font-black tracking-tighter text-slate-950">
+              Nuestra <span className="text-primary">Identidad</span>
+            </h1>
+            <div className="w-24 h-1.5 bg-accent mx-auto rounded-full"></div>
+          </div>
+          <p className="text-xl md:text-2xl text-slate-600 max-w-4xl mx-auto font-medium leading-relaxed">
+            Descubre los pilares que sustentan nuestra labor en la Fundación Nacional por el Turismo Social.
           </p>
         </section>
 
-        {/* Sección Misión y Visión */}
-        <section className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-          {/* Tarjeta Misión */}
-          <div className="bg-white p-10 md:p-14 rounded-[3rem] shadow-xl shadow-slate-200/50 border border-slate-100 space-y-8 relative overflow-hidden group">
-            <div className="relative z-10 space-y-6">
-              <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
-                <Target size={32} />
-              </div>
-              <h2 className="text-3xl font-black text-slate-900">Misión</h2>
-              <p className="text-slate-700 text-lg leading-relaxed">
-                En <span className="font-bold text-primary">Alturia</span> hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana para que nuestra gente solo se preocupe por disfrutar al máximo.
-              </p>
-            </div>
-            <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -mr-16 -mt-16 group-hover:scale-150 transition-transform duration-700"></div>
+        {/* Sección Misión */}
+        <section className="w-full flex flex-col lg:flex-row items-center">
+          <div className="w-full lg:w-1/2 h-[500px] lg:h-[700px] relative order-2 lg:order-1">
+            <Image 
+              src={images.mision_img.url} 
+              alt="Misión Alturia" 
+              fill 
+              className="object-cover"
+              data-ai-hint={images.mision_img.hint}
+            />
+            <div className="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
           </div>
-
-          {/* Tarjeta Visión */}
-          <div className="bg-slate-900 p-10 md:p-14 rounded-[3rem] shadow-2xl text-white space-y-8 relative overflow-hidden group">
-            <div className="relative z-10 space-y-6">
-              <div className="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center text-white group-hover:scale-110 transition-transform">
-                <Eye size={32} />
-              </div>
-              <h2 className="text-3xl font-black">Visión</h2>
-              <p className="text-slate-300 text-lg leading-relaxed">
-                Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios. Aspiramos a expandir nuestra cobertura en todo el territorio nacional mediante una gestión tecnológica moderna, eficiente y sostenible.
-              </p>
+          <div className="w-full lg:w-1/2 p-12 md:p-24 lg:p-32 space-y-8 order-1 lg:order-2">
+            <div className="space-y-4">
+              <span className="text-primary font-black uppercase tracking-[0.3em] text-xs">Propósito Fundamental</span>
+              <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
+                Misión
+                <span className="absolute -bottom-2 left-0 w-full h-1 bg-primary"></span>
+              </h2>
             </div>
-            <div className="absolute bottom-0 right-0 w-40 h-40 bg-white/5 rounded-full -mb-20 -mr-20 group-hover:scale-150 transition-transform duration-700"></div>
+            <p className="text-xl text-slate-700 leading-relaxed font-medium">
+              En <span className="font-black text-primary">Alturia</span> hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana para que nuestra gente solo se preocupe por disfrutar al máximo.
+            </p>
           </div>
         </section>
 
-        {/* Sección Valores Corporativos */}
-        <section className="space-y-16">
-          <div className="text-center space-y-4">
-            <h2 className="text-4xl font-black text-slate-900">Valores Corporativos</h2>
-            <p className="text-slate-500 uppercase tracking-[0.2em] text-[11px] font-bold">Los pilares de nuestra gestión</p>
+        {/* Sección Visión */}
+        <section className="w-full flex flex-col lg:flex-row items-center bg-slate-950 text-white">
+          <div className="w-full lg:w-1/2 p-12 md:p-24 lg:p-32 space-y-8">
+            <div className="space-y-4">
+              <span className="text-accent font-black uppercase tracking-[0.3em] text-xs">Proyección a Futuro</span>
+              <h2 className="text-4xl md:text-5xl font-black relative inline-block">
+                Visión
+                <span className="absolute -bottom-2 left-0 w-full h-1 bg-accent"></span>
+              </h2>
+            </div>
+            <p className="text-xl text-slate-300 leading-relaxed font-medium">
+              Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios. Aspiramos a expandir nuestra cobertura en todo el territorio nacional mediante una gestión tecnológica moderna, eficiente y sostenible.
+            </p>
+          </div>
+          <div className="w-full lg:w-1/2 h-[500px] lg:h-[700px] relative">
+            <Image 
+              src={images.vision_img.url} 
+              alt="Visión Alturia" 
+              fill 
+              className="object-cover"
+              data-ai-hint={images.vision_img.hint}
+            />
+            <div className="absolute inset-0 bg-slate-900/40"></div>
+          </div>
+        </section>
+
+        {/* Sección Valores */}
+        <section className="max-w-7xl mx-auto px-6 md:px-12 space-y-20">
+          <div className="text-center space-y-6">
+            <h2 className="text-5xl md:text-6xl font-black text-slate-900">
+              Valores <span className="text-primary">Corporativos</span>
+            </h2>
+            <p className="text-slate-500 uppercase tracking-[0.4em] text-xs font-black">Los pilares de nuestra gestión</p>
           </div>
           
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
-              { icon: <Users size={24} />, title: "Accesibilidad", desc: "Turismo para todos sin barreras." },
-              { icon: <ShieldCheck size={24} />, title: "Compromiso Social", desc: "Bienestar colectivo como prioridad." },
-              { icon: <Heart size={24} />, title: "Calidez Humana", desc: "Atención cercana y empática." },
-              { icon: <Zap size={24} />, title: "Eficiencia", desc: "Gestión tecnológica moderna." },
-              { icon: <Flag size={24} />, title: "Identidad", desc: "Orgullo por nuestra tierra." },
+              { 
+                icon: <Users size={32} />, 
+                title: "Accesibilidad", 
+                desc: "Garantizamos el turismo para todos, eliminando barreras y democratizando el descanso.",
+                color: "bg-blue-50"
+              },
+              { 
+                icon: <ShieldCheck size={32} />, 
+                title: "Compromiso Social", 
+                desc: "Priorizamos el bienestar colectivo sobre cualquier interés, construyendo país desde el servicio.",
+                color: "bg-green-50"
+              },
+              { 
+                icon: <Heart size={32} />, 
+                title: "Calidez Humana", 
+                desc: "Atención cercana y empática que hace sentir a cada beneficiario parte de nuestra familia.",
+                color: "bg-red-50"
+              },
+              { 
+                icon: <Zap size={32} />, 
+                title: "Eficiencia Operativa", 
+                desc: "Optimización constante de procesos para brindar la mejor experiencia tecnológica y logística.",
+                color: "bg-yellow-50"
+              },
+              { 
+                icon: <Flag size={32} />, 
+                title: "Identidad Nacional", 
+                desc: "Orgullo profundo por nuestras raíces, promoviendo con pasión las bellezas de Venezuela.",
+                color: "bg-orange-50"
+              },
+              { 
+                icon: <CheckCircle2 size={32} />, 
+                title: "Excelencia", 
+                desc: "Búsqueda incansable de la calidad en cada detalle de nuestras experiencias turísticas.",
+                color: "bg-purple-50"
+              },
             ].map((valor, idx) => (
-              <div key={idx} className="bg-white p-8 rounded-[2rem] border border-slate-100 shadow-lg shadow-slate-200/30 flex flex-col items-center text-center space-y-4 hover:border-primary/30 transition-all hover:-translate-y-1">
-                <div className="w-12 h-12 bg-slate-50 rounded-xl flex items-center justify-center text-primary">
+              <div key={idx} className="group p-10 rounded-[2.5rem] bg-white border border-slate-100 shadow-2xl shadow-slate-200/50 hover:border-primary/20 transition-all hover:-translate-y-2">
+                <div className={`w-16 h-16 ${valor.color} rounded-2xl flex items-center justify-center text-primary mb-8 group-hover:scale-110 transition-transform duration-500`}>
                   {valor.icon}
                 </div>
-                <h3 className="font-black text-slate-900 text-sm uppercase tracking-wider">{valor.title}</h3>
-                <p className="text-slate-500 text-xs leading-relaxed font-medium">{valor.desc}</p>
+                <h3 className="text-xl font-black text-slate-900 mb-4 flex items-center gap-3">
+                  {valor.title}
+                  <span className="w-8 h-[2px] bg-slate-200 group-hover:w-12 group-hover:bg-primary transition-all"></span>
+                </h3>
+                <p className="text-slate-600 font-medium leading-relaxed">
+                  {valor.desc}
+                </p>
               </div>
             ))}
           </div>

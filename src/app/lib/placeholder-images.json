@@ -11,5 +11,17 @@
   "uneti_logo": {
     "url": "https://picsum.photos/seed/uneti/200/200",
     "hint": "university technology logo"
+  },
+  "mision_img": {
+    "url": "https://picsum.photos/seed/mision_alturia/800/600",
+    "hint": "social tourism people"
+  },
+  "vision_img": {
+    "url": "https://picsum.photos/seed/vision_alturia/800/600",
+    "hint": "modern architecture horizon"
+  },
+  "valores_img": {
+    "url": "https://picsum.photos/seed/valores_alturia/800/600",
+    "hint": "abstract group connection"
   }
 }
