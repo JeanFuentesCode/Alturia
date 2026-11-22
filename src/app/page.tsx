@@ -9,8 +9,8 @@ import {
   Mail
 } from 'lucide-react';
 import logotipo from '@/assets/logotipo.webp';
+import unetiLogo from '@/assets/uneti.svg';
 import inicioImg from '@/assets/inicio.jpg';
-import placeholderData from '@/app/lib/placeholder-images.json';
 
 export default function AlturiaCorporatePage() {
   const [showHeader, setShowHeader] = useState(true);
@@ -166,7 +166,6 @@ export default function AlturiaCorporatePage() {
                 </div>
               </div>
 
-              {/* Botones de acción solicitados: Drive y Contáctanos */}
               <div className="flex flex-wrap justify-center gap-6 pt-10">
                 <a 
                   href={DRIVE_LINK} 
@@ -228,7 +227,7 @@ export default function AlturiaCorporatePage() {
             <div className="flex items-start gap-6">
               <div className="w-16 h-16 bg-white rounded-xl flex items-center justify-center shrink-0 p-2 overflow-hidden">
                 <Image 
-                  src={placeholderData.uneti_logo.url} 
+                  src={unetiLogo} 
                   alt="UNETI Logo" 
                   width={64}
                   height={64}
@@ -255,7 +254,7 @@ export default function AlturiaCorporatePage() {
                   </div>
                   <div className="space-y-1">
                     <p className="text-[13px] font-bold text-slate-200">Terry Graterol</p>
-                    <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. (Pendiente)</p>
+                    <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. 30.953.846</p>
                   </div>
                   <div className="space-y-1">
                     <p className="text-[13px] font-bold text-slate-200">Aldi Rios</p>
@@ -265,8 +264,8 @@ export default function AlturiaCorporatePage() {
               </div>
 
               <div className="text-[11px] text-slate-400 leading-relaxed font-medium">
-                Sede Principal • Dto. Capital, Venezuela <br />
-                Aragua, Carabobo y Yaracuy
+                <span className="text-slate-200 font-bold">Sede Principal:</span> Dto. Capital (Equipo IT)<br />
+                <span className="text-slate-200 font-bold">Sedes Regionales:</span> Mérida, Nueva Esparta y Bolívar
               </div>
             </div>
           </div>
