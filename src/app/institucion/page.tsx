@@ -238,7 +238,7 @@ export default function InstitucionPage() {
                     <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. 30.953.846</p>
                   </div>
                   <div className="space-y-1">
-                    <p className="text-[13px] font-bold text-slate-200">Aldi Rios</p>
+                    <p className="text-[13px] font-bold text-slate-200">Aldri Rios</p>
                     <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. 30.850.874</p>
                   </div>
                 </div>
