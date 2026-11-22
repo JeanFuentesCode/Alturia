@@ -124,13 +124,14 @@ export default function AlturiaCorporatePage() {
       </header>
 
       <main className="flex-grow">
-        {/* Hero Section - Tamaño Natural y Niebla */}
-        <section id="inicio" className="relative h-[calc(100vh-6rem)] flex items-center justify-end bg-slate-950 overflow-hidden">
-          <div className="relative h-full w-full flex justify-end">
+        {/* Hero Section - Ocupando la pantalla con Niebla */}
+        <section id="inicio" className="relative h-[calc(100vh-6rem)] w-full bg-slate-950 overflow-hidden">
+          <div className="relative h-full w-full">
             <Image
               src={inicioImg}
               alt="Turismo Social Venezuela"
-              className="h-auto w-auto object-none object-right"
+              fill
+              className="object-cover object-right"
               priority
               quality={100}
             />
