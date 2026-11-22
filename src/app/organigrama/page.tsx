@@ -34,7 +34,6 @@ export default function OrganigramaPage() {
 
   const DRIVE_LINK = "https://drive.google.com/drive/folders/1E5RRXgq-AxRK4xADrc7ZfjgwS5y_wEMl";
   const ORGANIGRAMA_VIEW_LINK = "https://drive.google.com/file/d/1u64M1lO_pRdFZzXSltZaFWkGzfy4XWsg/view?usp=sharing";
-  // Link de previsualización incrustado para mayor fiabilidad con Drive
   const ORGANIGRAMA_EMBED_LINK = "https://drive.google.com/file/d/1u64M1lO_pRdFZzXSltZaFWkGzfy4XWsg/preview";
 
   return (
@@ -158,8 +157,8 @@ export default function OrganigramaPage() {
               </div>
             </div>
 
-            {/* Contenedor del Organigrama */}
-            <div className="relative w-full aspect-[16/9] md:aspect-[21/9] bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 group">
+            {/* Contenedor del Organigrama - Ampliado */}
+            <div className="relative w-full aspect-[4/3] md:aspect-[16/10] lg:aspect-[21/9] bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 group">
               <iframe 
                 src={ORGANIGRAMA_EMBED_LINK} 
                 className="w-full h-full border-none"
@@ -168,14 +167,11 @@ export default function OrganigramaPage() {
               <div className="absolute inset-0 pointer-events-none border-[12px] border-white/50 rounded-2xl"></div>
             </div>
             
-            <div className="mt-8 p-6 bg-slate-50 rounded-3xl border border-slate-200 flex flex-col md:flex-row items-center gap-6 justify-between">
-              <p className="text-slate-500 text-sm font-medium text-center md:text-left">
-                Nuestra estructura está diseñada para garantizar la eficiencia operativa y la transparencia en cada uno de nuestros procesos turísticos.
-              </p>
-              <div className="flex gap-2">
-                <div className="w-3 h-3 rounded-full bg-[#F1D302]"></div>
-                <div className="w-3 h-3 rounded-full bg-[#06379E]"></div>
-                <div className="w-3 h-3 rounded-full bg-[#D80027]"></div>
+            <div className="mt-8 p-6 bg-slate-50 rounded-3xl border border-slate-200 flex flex-col md:flex-row items-center gap-6 justify-center">
+              <div className="flex gap-4 items-center">
+                <div className="w-4 h-4 rounded-full bg-[#F1D302] shadow-sm"></div>
+                <div className="w-4 h-4 rounded-full bg-[#06379E] shadow-sm"></div>
+                <div className="w-4 h-4 rounded-full bg-[#D80027] shadow-sm"></div>
               </div>
             </div>
           </div>
