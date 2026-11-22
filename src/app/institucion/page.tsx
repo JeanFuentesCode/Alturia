@@ -19,7 +19,6 @@ import imgCompromisoSocial from '@/assets/valores/compromiso social.webp';
 import imgCalidezHumana from '@/assets/valores/calidez humana.webp';
 import imgEficienciaOperativa from '@/assets/valores/eficiencia operativa.webp';
 import imgIdentidadNacional from '@/assets/valores/identidad nacional.webp';
-import imgExcelencia from '@/assets/valores/excelencia.webp';
 
 export default function InstitucionPage() {
   const [showHeader, setShowHeader] = useState(true);
@@ -79,13 +78,7 @@ export default function InstitucionPage() {
       desc: "Orgullo profundo por nuestras raíces, promoviendo con pasión las bellezas de Venezuela.",
       color: "bg-[#06379E]/10",
       image: imgIdentidadNacional
-    },
-    { 
-      title: "Excelencia", 
-      desc: "Búsqueda incansable de la calidad en cada detalle de nuestras experiencias turísticas.",
-      color: "bg-[#D80027]/10",
-      image: imgExcelencia
-    },
+    }
   ];
 
   return (
@@ -137,7 +130,7 @@ export default function InstitucionPage() {
                   <a href="/institucion" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-primary bg-slate-50 transition-colors border-l-2 border-primary">
                     Identidad
                   </a>
-                  <a href="#" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
+                  <a href="/organigrama" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
                     Organigrama
                   </a>
                   <a href="#" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
