@@ -13,6 +13,7 @@ import {
   MapPin
 } from 'lucide-react';
 import images from '@/app/lib/placeholder-images.json';
+import logotipo from '@/assets/logotipo.webp';
 
 export default function AlturiaCorporatePage() {
   const values = [
@@ -29,16 +30,15 @@ export default function AlturiaCorporatePage() {
       <header className="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md py-5 border-b border-slate-100 h-24 flex items-center">
         <div className="w-full px-6 md:px-12 flex items-center justify-between">
           
-          {/* Logo a la izquierda */}
+          {/* Logo a la izquierda con subtítulo animado al hacer hover */}
           <div className="group flex items-center gap-4 shrink-0 cursor-pointer overflow-hidden">
             <div className="relative w-48 h-16">
               <Image 
-                src={images.logo_alturia.url} 
+                src={logotipo} 
                 alt="Alturia Logo" 
                 fill
                 className="object-contain object-left"
                 priority
-                data-ai-hint={images.logo_alturia.hint}
               />
             </div>
             <span className="text-[10px] font-bold uppercase tracking-wider text-primary translate-x-[-110%] opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500 ease-out whitespace-nowrap">
@@ -68,7 +68,7 @@ export default function AlturiaCorporatePage() {
       </header>
 
       <main className="flex-grow">
-        {/* Hero Section - Full screen below header */}
+        {/* Hero Section - Pantalla completa por debajo del header */}
         <section id="inicio" className="relative h-[calc(100vh-6rem)] flex items-center bg-slate-900 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
@@ -224,16 +224,15 @@ export default function AlturiaCorporatePage() {
         </section>
       </main>
 
-      <footer className="bg-slate-900 text-white py-20 mt-12">
+      <footer className="bg-slate-900 text-white py-20">
         <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-20">
           <div className="space-y-6 text-left">
             <div className="relative w-40 h-12">
               <Image 
-                src={images.logo_alturia.url} 
+                src={logotipo} 
                 alt="Alturia Footer Logo" 
                 fill
                 className="object-contain object-left brightness-0 invert"
-                data-ai-hint={images.logo_alturia.hint}
               />
             </div>
             <p className="text-slate-400 text-sm leading-relaxed">
