@@ -133,7 +133,7 @@ export default function InstitucionPage() {
                   <a href="/organigrama" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
                     Organigrama
                   </a>
-                  <a href="#" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
+                  <a href="/sedes" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">
                     Nuestras Sedes
                   </a>
                 </div>
@@ -341,7 +341,7 @@ export default function InstitucionPage() {
 
             <div className="space-y-6 pt-4">
               <div>
-                <span className="text-[10px] text-slate-500 font-black uppercase tracking-widest block mb-4 text-white">Autores del Proyecto</span>
+                <span className="text-[10px] text-slate-500 font-black uppercase tracking-widest block mb-4">Autores del Proyecto</span>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                   <div className="space-y-1">
                     <p className="text-[13px] font-bold text-white">Jean Fuentes</p>
