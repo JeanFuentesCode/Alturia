@@ -1,4 +1,3 @@
-
 'use client';
 
 import React, { useState, useEffect } from 'react';
@@ -14,7 +13,8 @@ import {
 } from 'lucide-react';
 import logotipo from '@/assets/logotipo.webp';
 import unetiLogo from '@/assets/uneti.png';
-import images from '@/app/lib/placeholder-images.json';
+import misionImg from '@/assets/mision.jpg';
+import visionImg from '@/assets/vision.jpg';
 
 export default function InstitucionPage() {
   const [showHeader, setShowHeader] = useState(true);
@@ -155,11 +155,10 @@ export default function InstitucionPage() {
                 
                 <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm bg-slate-100">
                   <Image 
-                    src={images.mision_img.url} 
+                    src={misionImg} 
                     alt="Misión Alturia" 
                     fill 
                     className="object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100"
-                    data-ai-hint={images.mision_img.hint}
                   />
                 </div>
               </div>
@@ -180,11 +179,10 @@ export default function InstitucionPage() {
                 
                 <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm bg-slate-100">
                   <Image 
-                    src={images.vision_img.url} 
+                    src={visionImg} 
                     alt="Visión Alturia" 
                     fill 
                     className="object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100"
-                    data-ai-hint={images.vision_img.hint}
                   />
                 </div>
               </div>
@@ -219,19 +217,19 @@ export default function InstitucionPage() {
                 icon: <Users size={32} />, 
                 title: "Accesibilidad", 
                 desc: "Garantizamos el turismo para todos, eliminando barreras y democratizando el descanso.",
-                color: "bg-[#F1D302]/10" // Amarillo suave
+                color: "bg-[#F1D302]/10" 
               },
               { 
                 icon: <ShieldCheck size={32} />, 
                 title: "Compromiso Social", 
                 desc: "Priorizamos el bienestar colectivo sobre cualquier interés, construyendo país desde el servicio.",
-                color: "bg-[#06379E]/10" // Azul suave
+                color: "bg-[#06379E]/10" 
               },
               { 
                 icon: <Heart size={32} />, 
                 title: "Calidez Humana", 
                 desc: "Atención cercana y empática que hace sentir a cada beneficiario parte de nuestra familia.",
-                color: "bg-[#D80027]/10" // Rojo suave
+                color: "bg-[#D80027]/10" 
               },
               { 
                 icon: <Zap size={32} />, 
@@ -328,18 +326,18 @@ export default function InstitucionPage() {
 
             <div className="space-y-6 pt-4">
               <div>
-                <span className="text-[10px] text-slate-500 font-black uppercase tracking-widest block mb-4">Autores del Proyecto</span>
+                <span className="text-[10px] text-slate-500 font-black uppercase tracking-widest block mb-4 text-white">Autores del Proyecto</span>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                   <div className="space-y-1">
-                    <p className="text-[13px] font-bold text-slate-200">Jean Fuentes</p>
+                    <p className="text-[13px] font-bold text-white">Jean Fuentes</p>
                     <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. 31.549.489</p>
                   </div>
                   <div className="space-y-1">
-                    <p className="text-[13px] font-bold text-slate-200">Terry Graterol</p>
+                    <p className="text-[13px] font-bold text-white">Terry Graterol</p>
                     <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. 30.953.846</p>
                   </div>
                   <div className="space-y-1">
-                    <p className="text-[13px] font-bold text-slate-200">Aldri Rios</p>
+                    <p className="text-[13px] font-bold text-white">Aldri Rios</p>
                     <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. 30.850.874</p>
                   </div>
                 </div>
