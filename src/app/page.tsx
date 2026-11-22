@@ -33,7 +33,7 @@ export default function AlturiaCorporatePage() {
       <header className="sticky top-0 w-full z-50 bg-background/95 backdrop-blur-md py-4 border-b border-slate-200 h-24 flex items-center">
         <div className="w-full px-6 md:px-12 flex items-center justify-between">
           
-          {/* Brand Area: Logo + Texto Alturia + Slogan */}
+          {/* Brand Area: Logo + Texto Alturia Tricolor + Slogan */}
           <div className="relative flex items-center shrink-0 cursor-pointer h-20">
             <div className="relative w-64 h-20 flex items-center">
               <Image 
@@ -121,25 +121,25 @@ export default function AlturiaCorporatePage() {
       </header>
 
       <main className="flex-grow">
-        {/* Hero Section - Visual Puro con Niebla para evitar estiramiento */}
+        {/* Hero Section - Ajuste de Estiramiento y Niebla */}
         <section id="inicio" className="relative h-[calc(100vh-6rem)] flex items-center bg-slate-950 overflow-hidden">
           <div className="absolute inset-0 z-0">
+            {/* Contenedor que alinea la imagen a la derecha sin estirarla */}
             <Image
               src={inicioImg}
               alt="Turismo Social Venezuela"
               fill
-              className="object-cover opacity-100"
+              className="object-cover object-right opacity-100"
               priority
               quality={100}
             />
           </div>
           
-          {/* Capas de Niebla/Vignette para suavizar bordes y evitar sensación de "estirado" */}
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-slate-950/30 z-10" />
-          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/20 via-transparent to-slate-950/20 z-10" />
+          {/* Niebla profunda desde la izquierda para suavizar la transición */}
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/70 to-transparent z-10 w-[70%]" />
           
-          {/* Overlay de profundidad */}
-          <div className="absolute inset-0 bg-slate-950/5 z-10" />
+          {/* Sutil viñeta superior e inferior para profundidad */}
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-slate-950/20 z-10" />
         </section>
 
         {/* Secciones de Contenido */}
