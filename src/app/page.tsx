@@ -161,7 +161,7 @@ export default function AlturiaCorporatePage() {
         </section>
 
         <section id="institucion" className="py-24 bg-background border-b border-slate-200 overflow-hidden">
-          <div className="max-w-7xl mx-auto px-6 md:px-12">
+          <div className="max-w-[100rem] mx-auto px-6 md:px-12">
             <div className="flex flex-col lg:flex-row items-center justify-center gap-12 lg:gap-20">
               {/* Branding Block */}
               <div className="shrink-0">
@@ -186,8 +186,8 @@ export default function AlturiaCorporatePage() {
                 </div>
               </div>
 
-              {/* Text Block - Adjusted to max 4 lines */}
-              <div className="max-w-5xl">
+              {/* Text Block - Widened to force max 4 lines */}
+              <div className="max-w-6xl">
                 <p className="text-slate-800 text-2xl md:text-3xl font-bold leading-[1.3] tracking-tight text-center lg:text-left">
                   La <span className="text-primary">Fundación Nacional por el Turismo Social — Alturia</span> nace con el propósito fundamental de garantizar que el derecho al descanso, la recreación y el turismo sea accesible para todos los trabajadores de organismos públicos y la comunidad estudiantil de Venezuela.
                 </p>
