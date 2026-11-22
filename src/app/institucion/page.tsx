@@ -123,12 +123,11 @@ export default function InstitucionPage() {
           </p>
         </section>
 
-        {/* Sección Misión: Texto Izquierda, Imagen Derecha (Pequeña y Esquinada) */}
+        {/* Sección Misión: Texto Izquierda, Imagen Derecha */}
         <section className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="w-full lg:w-3/5 space-y-8">
-              <div className="space-y-4">
-                <span className="text-primary font-black uppercase tracking-[0.3em] text-xs">Propósito Fundamental</span>
+              <div className="text-center lg:text-left">
                 <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
                   Misión
                   <span className="absolute -bottom-2 left-0 w-full h-1 bg-primary"></span>
@@ -141,7 +140,6 @@ export default function InstitucionPage() {
             
             <div className="w-full lg:w-2/5 flex justify-center">
               <div className="relative p-6 group">
-                {/* Bordes Esquinados Misión */}
                 <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 border-primary"></div>
                 <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 border-primary"></div>
                 <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 border-primary"></div>
@@ -161,12 +159,11 @@ export default function InstitucionPage() {
           </div>
         </section>
 
-        {/* Sección Visión: Imagen Izquierda (Pequeña y Esquinada), Texto Derecha */}
+        {/* Sección Visión: Imagen Izquierda, Texto Derecha */}
         <section className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="w-full lg:w-2/5 flex justify-center order-2 lg:order-1">
               <div className="relative p-6 group">
-                {/* Bordes Esquinados Visión */}
                 <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 border-accent"></div>
                 <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 border-accent"></div>
                 <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 border-accent"></div>
@@ -185,8 +182,7 @@ export default function InstitucionPage() {
             </div>
 
             <div className="w-full lg:w-3/5 space-y-8 order-1 lg:order-2">
-              <div className="space-y-4">
-                <span className="text-accent font-black uppercase tracking-[0.3em] text-xs">Proyección a Futuro</span>
+              <div className="text-center lg:text-left">
                 <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
                   Visión
                   <span className="absolute -bottom-2 left-0 w-full h-1 bg-accent"></span>
@@ -199,7 +195,7 @@ export default function InstitucionPage() {
           </div>
         </section>
 
-        {/* Sección Valores: Tarjetas Profesionales sobre el fondo */}
+        {/* Sección Valores */}
         <section className="max-w-7xl mx-auto px-6 md:px-12 space-y-20">
           <div className="text-center space-y-6">
             <h2 className="text-5xl md:text-6xl font-black text-slate-900">
@@ -346,3 +342,4 @@ export default function InstitucionPage() {
     </div>
   );
 }
+
