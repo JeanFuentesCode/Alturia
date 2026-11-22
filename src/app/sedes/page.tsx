@@ -46,6 +46,8 @@ export default function SedesPage() {
   const VZLA_BLUE = "#06379E";
   const VZLA_RED = "#D80027";
 
+  const tricolorColors = [VZLA_YELLOW, VZLA_BLUE, VZLA_RED];
+
   const sedes = [
     {
       id: "caracas",
