@@ -38,6 +38,11 @@ export default function InstitucionPage() {
 
   const DRIVE_LINK = "https://drive.google.com/drive/folders/1E5RRXgq-AxRK4xADrc7ZfjgwS5y_wEMl";
 
+  // Colores de la bandera de Venezuela
+  const VZLA_YELLOW = "#F1D302";
+  const VZLA_BLUE = "#06379E";
+  const VZLA_RED = "#D80027";
+
   return (
     <div className="min-h-screen bg-background text-slate-900 selection:bg-[#F1D302]/30">
       {/* Header Sincronizado */}
@@ -127,7 +132,7 @@ export default function InstitucionPage() {
         <section className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="w-full lg:w-3/5 space-y-8">
-              <div className="text-center lg:text-left">
+              <div className="text-center">
                 <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
                   Misión
                   <span className="absolute -bottom-2 left-0 w-full h-1 bg-primary"></span>
@@ -140,10 +145,11 @@ export default function InstitucionPage() {
             
             <div className="w-full lg:w-2/5 flex justify-center">
               <div className="relative p-6 group">
-                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 border-primary"></div>
-                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 border-primary"></div>
-                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 border-primary"></div>
-                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4 border-primary"></div>
+                {/* Bordes Esquinados - Bandera de Venezuela */}
+                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4" style={{ borderColor: VZLA_YELLOW }}></div>
+                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4" style={{ borderColor: VZLA_BLUE }}></div>
+                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4" style={{ borderColor: VZLA_RED }}></div>
+                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4" style={{ borderColor: VZLA_YELLOW }}></div>
                 
                 <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm">
                   <Image 
@@ -164,10 +170,11 @@ export default function InstitucionPage() {
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="w-full lg:w-2/5 flex justify-center order-2 lg:order-1">
               <div className="relative p-6 group">
-                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 border-accent"></div>
-                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 border-accent"></div>
-                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 border-accent"></div>
-                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4 border-accent"></div>
+                {/* Bordes Esquinados - Bandera de Venezuela */}
+                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4" style={{ borderColor: VZLA_YELLOW }}></div>
+                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4" style={{ borderColor: VZLA_BLUE }}></div>
+                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4" style={{ borderColor: VZLA_RED }}></div>
+                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4" style={{ borderColor: VZLA_YELLOW }}></div>
                 
                 <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm">
                   <Image 
@@ -182,7 +189,7 @@ export default function InstitucionPage() {
             </div>
 
             <div className="w-full lg:w-3/5 space-y-8 order-1 lg:order-2">
-              <div className="text-center lg:text-left">
+              <div className="text-center">
                 <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
                   Visión
                   <span className="absolute -bottom-2 left-0 w-full h-1 bg-accent"></span>
@@ -342,4 +349,3 @@ export default function InstitucionPage() {
     </div>
   );
 }
-
