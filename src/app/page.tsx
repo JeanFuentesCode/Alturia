@@ -54,7 +54,7 @@ export default function AlturiaCorporatePage() {
       >
         <div className="w-full px-6 md:px-12 flex items-center justify-between">
           <div className="relative flex items-center shrink-0 cursor-pointer h-20">
-            <div className="relative w-72 h-20 flex items-center">
+            <div className="relative w-80 h-20 flex items-center">
               <Image 
                 src={logotipo} 
                 alt="Alturia Logo" 
@@ -63,7 +63,7 @@ export default function AlturiaCorporatePage() {
                 className="object-contain object-left opacity-90 h-full w-auto"
                 priority
               />
-              <div className="absolute left-20 top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
+              <div className="absolute left-[100px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
                 <span className="font-dancing-script text-4xl font-bold tracking-tight leading-none select-none drop-shadow-md mb-1"
                       style={{
                         background: 'linear-gradient(to bottom, #F1D302 33%, #06379E 33%, #06379E 66%, #D80027 66%)',
@@ -173,7 +173,7 @@ export default function AlturiaCorporatePage() {
                     height={120}
                     className="object-contain opacity-95 h-full w-auto"
                   />
-                  <div className="absolute left-[88px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
+                  <div className="absolute left-[110px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
                     <span className="font-dancing-script text-7xl font-bold tracking-tight leading-none select-none drop-shadow-xl"
                           style={{
                             background: 'linear-gradient(to bottom, #F1D302 33%, #06379E 33%, #06379E 66%, #D80027 66%)',
