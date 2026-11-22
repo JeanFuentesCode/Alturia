@@ -139,6 +139,23 @@ export default function AlturiaCorporatePage() {
             <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/70 to-transparent z-10 w-[70%]" />
             {/* Sutil viñeta superior e inferior para profundidad */}
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-slate-950/20 z-10" />
+
+            {/* Texto en la sección principal */}
+            <div className="absolute inset-0 z-20 flex items-center px-6 md:px-12 lg:px-24">
+              <div className="max-w-2xl space-y-8">
+                <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white leading-[1.1] tracking-tighter">
+                  Tu mejor opción para <span className="text-primary">descubrir el mundo.</span>
+                </h1>
+                <p className="text-xl md:text-2xl text-slate-100 font-medium max-w-xl leading-relaxed opacity-90">
+                  En Alturia hacemos que cada viaje sea simple, cómodo y memorable.
+                </p>
+                <div className="pt-4">
+                  <button className="bg-primary text-white text-[12px] font-black px-10 py-4 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em]">
+                    Saber Más
+                  </button>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
