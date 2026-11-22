@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 210 20% 98%; /* Gris institucional muy claro (Slate 50) */
+    --background: 210 16% 93%; /* Gris institucional más oscuro (Slate 100/200) */
     --foreground: 222 47% 11%;
     --card: 0 0% 100%;
     --card-foreground: 222 47% 11%;
@@ -26,19 +26,26 @@
     --radius: 0.75rem;
   }
 
-  /* Barra de desplazamiento personalizada y delgada */
+  /* Barra de desplazamiento personalizada robusta */
   ::-webkit-scrollbar {
     width: 8px;
   }
   ::-webkit-scrollbar-track {
-    @apply bg-background;
+    background: hsl(var(--background));
   }
   ::-webkit-scrollbar-thumb {
-    background-color: #F1D302; /* Amarillo Alturia */
+    background-color: #F1D302;
     border-radius: 100px;
+    border: 2px solid hsl(var(--background));
   }
   ::-webkit-scrollbar-thumb:hover {
     background-color: #d4b902;
+  }
+
+  /* Soporte para Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #F1D302 transparent;
   }
 }
 

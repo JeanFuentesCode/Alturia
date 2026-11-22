@@ -20,14 +20,13 @@ export default function AlturiaCorporatePage() {
   const [showHeader, setShowHeader] = useState(true);
   const [lastScrollY, setLastScrollY] = useState(0);
 
-  // Lógica para ocultar el header al bajar y mostrarlo al subir
   useEffect(() => {
     const controlHeader = () => {
       if (typeof window !== 'undefined') {
         if (window.scrollY > lastScrollY && window.scrollY > 100) {
-          setShowHeader(false); // Ocultar al bajar
+          setShowHeader(false);
         } else {
-          setShowHeader(true); // Mostrar al subir
+          setShowHeader(true);
         }
         setLastScrollY(window.scrollY);
       }
@@ -49,15 +48,12 @@ export default function AlturiaCorporatePage() {
 
   return (
     <div className="min-h-screen flex flex-col bg-background text-slate-900 selection:bg-[#F1D302]/30">
-      {/* Header Corporativo Animado */}
       <header 
-        className={`fixed top-0 w-full z-50 bg-background/95 backdrop-blur-md py-4 border-b border-slate-200 h-24 flex items-center transition-transform duration-500 ease-in-out ${
+        className={`fixed top-0 w-full z-50 bg-background/95 backdrop-blur-md py-4 border-b border-slate-300 h-24 flex items-center transition-transform duration-500 ease-in-out ${
           showHeader ? 'translate-y-0' : '-translate-y-full'
         }`}
       >
         <div className="w-full px-6 md:px-12 flex items-center justify-between">
-          
-          {/* Brand Area */}
           <div className="relative flex items-center shrink-0 cursor-pointer h-20">
             <div className="relative w-72 h-20 flex items-center">
               <Image 
@@ -68,8 +64,6 @@ export default function AlturiaCorporatePage() {
                 className="object-contain object-left opacity-90 h-full w-auto"
                 priority
               />
-              
-              {/* Texto Alturia + Slogan Reforzado */}
               <div className="absolute left-20 top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
                 <span className="font-dancing-script text-4xl font-bold tracking-tight leading-none select-none drop-shadow-md mb-1"
                       style={{
@@ -86,7 +80,6 @@ export default function AlturiaCorporatePage() {
             </div>
           </div>
           
-          {/* Navegación */}
           <div className="flex items-center gap-8">
             <nav className="hidden lg:flex items-center gap-8">
               <a href="#inicio" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
@@ -98,14 +91,12 @@ export default function AlturiaCorporatePage() {
               <a href="#diagnostico" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
                 Diagnóstico Tecnológico
               </a>
-              
-              {/* Dropdown Habilidades */}
               <div className="relative group">
                 <button className="flex items-center gap-1 text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors group">
                   Habilidades
                   <ChevronDown size={14} className="group-hover:rotate-180 transition-transform" />
                 </button>
-                <div className="absolute top-full right-0 lg:left-0 mt-2 w-52 bg-white border border-slate-100 shadow-xl rounded-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all transform origin-top scale-95 group-hover:scale-100 py-2">
+                <div className="absolute top-full right-0 lg:left-0 mt-2 w-52 bg-white border border-slate-200 shadow-xl rounded-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all transform origin-top scale-95 group-hover:scale-100 py-2">
                   <a href="#tecnicas" className="flex items-center gap-3 px-4 py-3 text-[11px] font-black uppercase tracking-widest text-slate-800 hover:bg-slate-50 hover:text-primary transition-colors">
                     <MonitorCheck size={16} className="text-primary" />
                     Habilidades Técnicas
@@ -116,12 +107,10 @@ export default function AlturiaCorporatePage() {
                   </a>
                 </div>
               </div>
-
               <a href="#soporte" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
                 Soporte Técnico
               </a>
             </nav>
-
             <div className="flex items-center gap-4">
               <a 
                 href={DRIVE_LINK}
@@ -137,7 +126,6 @@ export default function AlturiaCorporatePage() {
                 </svg>
                 Drive
               </a>
-
               <button className="bg-primary text-white text-[12px] font-black px-8 py-3.5 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em]">
                 Contacto
               </button>
@@ -147,7 +135,6 @@ export default function AlturiaCorporatePage() {
       </header>
 
       <main className="flex-grow pt-24">
-        {/* Hero Section */}
         <section id="inicio" className="relative h-[calc(100vh-6rem)] w-full bg-slate-950 overflow-hidden">
           <div className="relative h-full w-full">
             <Image
@@ -158,11 +145,8 @@ export default function AlturiaCorporatePage() {
               priority
               quality={100}
             />
-            {/* Niebla profunda */}
             <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/70 to-transparent z-10 w-[70%]" />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-slate-950/20 z-10" />
-
-            {/* Texto en la sección principal */}
             <div className="absolute inset-0 z-20 flex items-center px-6 md:px-12 lg:px-24">
               <div className="max-w-4xl space-y-8">
                 <h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-white leading-[1.1] tracking-tighter">
@@ -177,7 +161,6 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
-        {/* Misión */}
         <section id="institucion" className="py-24 bg-background">
           <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -205,8 +188,7 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
-        {/* Valores */}
-        <section id="valores" className="py-24 bg-slate-100/50">
+        <section id="valores" className="py-24 bg-slate-200/40">
           <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="text-center max-w-3xl mx-auto space-y-4 mb-20">
               <h2 className="text-primary font-black text-xs uppercase tracking-[0.3em]">Cultura</h2>
