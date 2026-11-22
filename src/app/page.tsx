@@ -9,7 +9,12 @@ import {
   Zap, 
   Flag, 
   ChevronRight,
-  MapPin
+  MapPin,
+  ChevronDown,
+  MonitorCheck,
+  Settings,
+  BrainCircuit,
+  LifeBuoy
 } from 'lucide-react';
 import images from '@/app/lib/placeholder-images.json';
 import logotipo from '@/assets/logotipo.webp';
@@ -58,28 +63,60 @@ export default function AlturiaCorporatePage() {
           </div>
           
           {/* Navegación y Contacto a la derecha */}
-          <div className="flex items-center gap-10">
-            <nav className="hidden lg:flex items-center gap-10">
-              {['Inicio', 'Institución', 'Valores', 'Sedes'].map((item) => (
-                <a 
-                  key={item}
-                  href={`#${item.toLowerCase()}`} 
-                  className="nav-link-underline text-xs font-black uppercase tracking-[0.2em] text-slate-600 hover:text-primary transition-colors"
-                >
-                  {item}
-                </a>
-              ))}
+          <div className="flex items-center gap-8">
+            <nav className="hidden lg:flex items-center gap-8">
+              <a href="#inicio" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-600 hover:text-primary transition-colors">
+                Inicio
+              </a>
+              <a href="#diagnostico" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-600 hover:text-primary transition-colors">
+                Diagnóstico Tecnológico
+              </a>
+              
+              {/* Dropdown Habilidades */}
+              <div className="relative group">
+                <button className="flex items-center gap-1 text-[11px] font-black uppercase tracking-[0.15em] text-slate-600 hover:text-primary transition-colors group">
+                  Habilidades
+                  <ChevronDown size={14} className="group-hover:rotate-180 transition-transform" />
+                </button>
+                <div className="absolute top-full left-0 mt-2 w-48 bg-white border border-slate-100 shadow-xl rounded-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all transform origin-top scale-95 group-hover:scale-100 py-2">
+                  <a href="#tecnicas" className="flex items-center gap-3 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-slate-600 hover:bg-slate-50 hover:text-primary transition-colors">
+                    <MonitorCheck size={16} className="text-primary" />
+                    Técnicas
+                  </a>
+                  <a href="#blandas" className="flex items-center gap-3 px-4 py-3 text-[10px] font-black uppercase tracking-widest text-slate-600 hover:bg-slate-50 hover:text-primary transition-colors">
+                    <BrainCircuit size={16} className="text-primary" />
+                    Blandas
+                  </a>
+                </div>
+              </div>
+
+              <a href="#soporte" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-600 hover:text-primary transition-colors">
+                Soporte Técnico
+              </a>
             </nav>
 
-            <button className="bg-primary text-white text-xs font-black px-8 py-3.5 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em]">
-              Contacto
-            </button>
+            <div className="flex items-center gap-4">
+              {/* Botón Google Drive */}
+              <button className="flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] font-black px-5 py-3 rounded-full transition-all uppercase tracking-widest">
+                <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M15.42 2H8.58L2 13.4L5.42 19.4H18.58L22 13.4L15.42 2Z" fill="#0066DA" stroke="#0066DA" strokeWidth="0.5" strokeLinejoin="round"/>
+                  <path d="M12 9.5L8.58 15.4H15.42L12 9.5Z" fill="white"/>
+                  <path d="M8.58 15.4H15.42L18.58 19.4H5.42L8.58 15.4Z" fill="#00AC47"/>
+                  <path d="M12 9.5L15.42 15.4L18.58 13.4L15.42 2L12 9.5Z" fill="#FFBA00"/>
+                </svg>
+                Drive
+              </button>
+
+              <button className="bg-primary text-white text-[11px] font-black px-8 py-3.5 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em]">
+                Contacto
+              </button>
+            </div>
           </div>
         </div>
       </header>
 
       <main className="flex-grow">
-        {/* Hero Section - Pantalla completa por debajo del header */}
+        {/* Hero Section */}
         <section id="inicio" className="relative h-[calc(100vh-6rem)] flex items-center bg-slate-900 overflow-hidden">
           <div className="absolute inset-0 z-0">
             <Image
