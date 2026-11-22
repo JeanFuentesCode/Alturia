@@ -12,10 +12,20 @@ import {
   CheckCircle2,
   ChevronDown
 } from 'lucide-react';
+
+// Importación de activos generales
 import logotipo from '@/assets/logotipo.webp';
 import unetiLogo from '@/assets/uneti.png';
 import misionImg from '@/assets/mision.jpg';
 import visionImg from '@/assets/vision.jpg';
+
+// Importación de imágenes de valores
+import imgAccesibilidad from '@/assets/valores/accesibilidad.webp';
+import imgCompromisoSocial from '@/assets/valores/compromiso social.webp';
+import imgCalidezHumana from '@/assets/valores/calidez humana.webp';
+import imgEficienciaOperativa from '@/assets/valores/eficiencia operativa.webp';
+import imgIdentidadNacional from '@/assets/valores/identidad nacional.webp';
+import imgExcelencia from '@/assets/valores/excelencia.webp';
 
 export default function InstitucionPage() {
   const [showHeader, setShowHeader] = useState(true);
@@ -45,6 +55,45 @@ export default function InstitucionPage() {
   const VZLA_RED = "#D80027";
 
   const tricolorColors = [VZLA_YELLOW, VZLA_BLUE, VZLA_RED];
+
+  const valores = [
+    { 
+      title: "Accesibilidad", 
+      desc: "Garantizamos el turismo para todos, eliminando barreras y democratizando el descanso.",
+      color: "bg-[#F1D302]/10",
+      image: imgAccesibilidad
+    },
+    { 
+      title: "Compromiso Social", 
+      desc: "Priorizamos el bienestar colectivo sobre cualquier interés, construyendo país desde el servicio.",
+      color: "bg-[#06379E]/10",
+      image: imgCompromisoSocial
+    },
+    { 
+      title: "Calidez Humana", 
+      desc: "Atención cercana y empática que hace sentir a cada beneficiario parte de nuestra familia.",
+      color: "bg-[#D80027]/10",
+      image: imgCalidezHumana
+    },
+    { 
+      title: "Eficiencia Operativa", 
+      desc: "Optimización constante de procesos para brindar la mejor experiencia tecnológica y logística.",
+      color: "bg-[#F1D302]/10",
+      image: imgEficienciaOperativa
+    },
+    { 
+      title: "Identidad Nacional", 
+      desc: "Orgullo profundo por nuestras raíces, promoviendo con pasión las bellezas de Venezuela.",
+      color: "bg-[#06379E]/10",
+      image: imgIdentidadNacional
+    },
+    { 
+      title: "Excelencia", 
+      desc: "Búsqueda incansable de la calidad en cada detalle de nuestras experiencias turísticas.",
+      color: "bg-[#D80027]/10",
+      image: imgExcelencia
+    },
+  ];
 
   return (
     <div className="min-h-screen bg-background text-slate-900 selection:bg-[#F1D302]/30">
@@ -150,32 +199,29 @@ export default function InstitucionPage() {
         {/* Sección Misión */}
         <section className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
-            <div className="w-full lg:w-3/5 space-y-8">
-              <div className="text-center">
-                <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
-                  Misión
-                  <span className="absolute -bottom-2 left-0 w-full h-1 bg-primary"></span>
-                </h2>
-              </div>
-              <p className="text-xl text-slate-700 leading-relaxed font-medium text-center lg:text-left">
+            <div className="w-full lg:w-3/5 space-y-8 text-center lg:text-left">
+              <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block mx-auto lg:mx-0">
+                Misión
+                <span className="absolute -bottom-2 left-0 w-full h-1 bg-primary"></span>
+              </h2>
+              <p className="text-xl text-slate-700 leading-relaxed font-medium">
                 En <span className="font-black text-primary">Alturia</span> (Fundación Nacional por el Turismo Social) hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana para que nuestra gente solo se preocupe por disfrutar al máximo.
               </p>
             </div>
             
             <div className="w-full lg:w-2/5 flex justify-center">
-              <div className="relative p-6 group">
-                {/* Bordes Tricolores en Imagen */}
-                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
-                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 z-10" style={{ borderColor: VZLA_BLUE }}></div>
-                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 z-10" style={{ borderColor: VZLA_RED }}></div>
-                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
+              <div className="relative p-4 group">
+                <div className="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
+                <div className="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 z-10" style={{ borderColor: VZLA_BLUE }}></div>
+                <div className="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 z-10" style={{ borderColor: VZLA_RED }}></div>
+                <div className="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
                 
-                <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm bg-slate-100">
+                <div className="relative w-64 h-64 md:w-72 md:h-72 overflow-hidden shadow-2xl rounded-sm">
                   <Image 
                     src={misionImg} 
                     alt="Misión Alturia" 
                     fill 
-                    className="object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100"
+                    className="object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
                   />
                 </div>
               </div>
@@ -187,32 +233,29 @@ export default function InstitucionPage() {
         <section className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="w-full lg:w-2/5 flex justify-center order-2 lg:order-1">
-              <div className="relative p-6 group">
-                {/* Bordes Tricolores en Imagen */}
-                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
-                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 z-10" style={{ borderColor: VZLA_BLUE }}></div>
-                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 z-10" style={{ borderColor: VZLA_RED }}></div>
-                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
+              <div className="relative p-4 group">
+                <div className="absolute top-0 left-0 w-8 h-8 border-t-4 border-l-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
+                <div className="absolute top-0 right-0 w-8 h-8 border-t-4 border-r-4 z-10" style={{ borderColor: VZLA_BLUE }}></div>
+                <div className="absolute bottom-0 left-0 w-8 h-8 border-b-4 border-l-4 z-10" style={{ borderColor: VZLA_RED }}></div>
+                <div className="absolute bottom-0 right-0 w-8 h-8 border-b-4 border-r-4 z-10" style={{ borderColor: VZLA_YELLOW }}></div>
                 
-                <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm bg-slate-100">
+                <div className="relative w-64 h-64 md:w-72 md:h-72 overflow-hidden shadow-2xl rounded-sm">
                   <Image 
                     src={visionImg} 
                     alt="Visión Alturia" 
                     fill 
-                    className="object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100"
+                    className="object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100"
                   />
                 </div>
               </div>
             </div>
 
-            <div className="w-full lg:w-3/5 space-y-8 order-1 lg:order-2">
-              <div className="text-center">
-                <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
-                  Visión
-                  <span className="absolute -bottom-2 left-0 w-full h-1 bg-accent"></span>
-                </h2>
-              </div>
-              <p className="text-xl text-slate-700 leading-relaxed font-medium text-center lg:text-left">
+            <div className="w-full lg:w-3/5 space-y-8 text-center lg:text-left order-1 lg:order-2">
+              <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block mx-auto lg:mx-0">
+                Visión
+                <span className="absolute -bottom-2 left-0 w-full h-1 bg-accent"></span>
+              </h2>
+              <p className="text-xl text-slate-700 leading-relaxed font-medium">
                 Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios. Aspiramos a expandir nuestra cobertura en todo el territorio nacional mediante una gestión tecnológica moderna, eficiente y sostenible.
               </p>
             </div>
@@ -229,57 +272,28 @@ export default function InstitucionPage() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
-            {[
-              { 
-                icon: <Users size={32} />, 
-                title: "Accesibilidad", 
-                desc: "Garantizamos el turismo para todos, eliminando barreras y democratizando el descanso.",
-                color: "bg-[#F1D302]/10" 
-              },
-              { 
-                icon: <ShieldCheck size={32} />, 
-                title: "Compromiso Social", 
-                desc: "Priorizamos el bienestar colectivo sobre cualquier interés, construyendo país desde el servicio.",
-                color: "bg-[#06379E]/10" 
-              },
-              { 
-                icon: <Heart size={32} />, 
-                title: "Calidez Humana", 
-                desc: "Atención cercana y empática que hace sentir a cada beneficiario parte de nuestra familia.",
-                color: "bg-[#D80027]/10" 
-              },
-              { 
-                icon: <Zap size={32} />, 
-                title: "Eficiencia Operativa", 
-                desc: "Optimización constante de procesos para brindar la mejor experiencia tecnológica y logística.",
-                color: "bg-[#F1D302]/10"
-              },
-              { 
-                icon: <Flag size={32} />, 
-                title: "Identidad Nacional", 
-                desc: "Orgullo profundo por nuestras raíces, promoviendo con pasión las bellezas de Venezuela.",
-                color: "bg-[#06379E]/10"
-              },
-              { 
-                icon: <CheckCircle2 size={32} />, 
-                title: "Excelencia", 
-                desc: "Búsqueda incansable de la calidad en cada detalle de nuestras experiencias turísticas.",
-                color: "bg-[#D80027]/10"
-              },
-            ].map((valor, idx) => (
-              <div key={idx} className={`group p-10 rounded-[2.5rem] ${valor.color} border-none shadow-xl shadow-slate-200/50 hover:scale-105 transition-all duration-500`}>
-                <div className="w-16 h-16 bg-white/80 rounded-2xl flex items-center justify-center text-primary mb-8 mx-auto group-hover:rotate-12 transition-transform duration-500">
-                  {valor.icon}
+            {valores.map((valor, idx) => (
+              <div key={idx} className={`group p-10 rounded-[2.5rem] ${valor.color} border-none shadow-xl shadow-slate-200/50 hover:scale-[1.02] transition-all duration-500 flex flex-col items-center`}>
+                <div className="relative w-full aspect-video rounded-2xl overflow-hidden mb-8 shadow-md">
+                  <Image 
+                    src={valor.image} 
+                    alt={valor.title} 
+                    fill 
+                    className="object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors"></div>
                 </div>
-                <div className="text-center mb-6 space-y-3">
+                
+                <div className="text-center mb-6 space-y-3 w-full">
                   <h3 className="text-xl font-black text-slate-900 uppercase tracking-tight">
                     {valor.title}
                   </h3>
                   <div 
-                    className="w-16 h-1.5 mx-auto rounded-full transition-all group-hover:w-24"
+                    className="h-1.5 mx-auto rounded-full transition-all duration-500 w-16 group-hover:w-24"
                     style={{ backgroundColor: tricolorColors[idx % 3] }}
                   ></div>
                 </div>
+                
                 <p className="text-slate-700 font-medium leading-relaxed text-center">
                   {valor.desc}
                 </p>
@@ -289,7 +303,6 @@ export default function InstitucionPage() {
         </section>
       </main>
 
-      {/* Footer Sincronizado */}
       <footer id="contacto" className="bg-slate-900 text-white pt-20 pb-10">
         <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
           <div className="space-y-8">
