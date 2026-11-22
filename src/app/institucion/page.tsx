@@ -5,8 +5,6 @@ import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { 
   FolderOpen,
-  Target, 
-  Eye,
   ShieldCheck,
   Heart,
   Zap,
@@ -111,7 +109,7 @@ export default function InstitucionPage() {
         </div>
       </header>
 
-      <main className="pt-32 pb-24 space-y-32">
+      <main className="pt-32 pb-24 space-y-40">
         {/* Hero Section */}
         <section className="max-w-7xl mx-auto px-6 md:px-12 text-center space-y-8">
           <div className="space-y-4">
@@ -121,63 +119,87 @@ export default function InstitucionPage() {
             <div className="w-24 h-1.5 bg-accent mx-auto rounded-full"></div>
           </div>
           <p className="text-xl md:text-2xl text-slate-600 max-w-4xl mx-auto font-medium leading-relaxed">
-            Descubre los pilares que sustentan nuestra labor en la Fundación Nacional por el Turismo Social.
+            Descubre los pilares que sustentan nuestra labor en Alturia.
           </p>
         </section>
 
-        {/* Sección Misión */}
-        <section className="w-full flex flex-col lg:flex-row items-center">
-          <div className="w-full lg:w-1/2 h-[500px] lg:h-[700px] relative order-2 lg:order-1">
-            <Image 
-              src={images.mision_img.url} 
-              alt="Misión Alturia" 
-              fill 
-              className="object-cover"
-              data-ai-hint={images.mision_img.hint}
-            />
-            <div className="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
-          </div>
-          <div className="w-full lg:w-1/2 p-12 md:p-24 lg:p-32 space-y-8 order-1 lg:order-2">
-            <div className="space-y-4">
-              <span className="text-primary font-black uppercase tracking-[0.3em] text-xs">Propósito Fundamental</span>
-              <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
-                Misión
-                <span className="absolute -bottom-2 left-0 w-full h-1 bg-primary"></span>
-              </h2>
+        {/* Sección Misión: Texto Izquierda, Imagen Derecha (Pequeña y Esquinada) */}
+        <section className="max-w-7xl mx-auto px-6 md:px-12">
+          <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+            <div className="w-full lg:w-3/5 space-y-8">
+              <div className="space-y-4">
+                <span className="text-primary font-black uppercase tracking-[0.3em] text-xs">Propósito Fundamental</span>
+                <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
+                  Misión
+                  <span className="absolute -bottom-2 left-0 w-full h-1 bg-primary"></span>
+                </h2>
+              </div>
+              <p className="text-xl text-slate-700 leading-relaxed font-medium">
+                En <span className="font-black text-primary">Alturia</span> (Fundación Nacional por el Turismo Social) hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana para que nuestra gente solo se preocupe por disfrutar al máximo.
+              </p>
             </div>
-            <p className="text-xl text-slate-700 leading-relaxed font-medium">
-              En <span className="font-black text-primary">Alturia</span> hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle, impulsando las riquezas de cada región venezolana para que nuestra gente solo se preocupe por disfrutar al máximo.
-            </p>
+            
+            <div className="w-full lg:w-2/5 flex justify-center">
+              <div className="relative p-6 group">
+                {/* Bordes Esquinados Misión */}
+                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 border-primary"></div>
+                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 border-primary"></div>
+                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 border-primary"></div>
+                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4 border-primary"></div>
+                
+                <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm">
+                  <Image 
+                    src={images.mision_img.url} 
+                    alt="Misión Alturia" 
+                    fill 
+                    className="object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100"
+                    data-ai-hint={images.mision_img.hint}
+                  />
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
-        {/* Sección Visión */}
-        <section className="w-full flex flex-col lg:flex-row items-center bg-slate-950 text-white">
-          <div className="w-full lg:w-1/2 p-12 md:p-24 lg:p-32 space-y-8">
-            <div className="space-y-4">
-              <span className="text-accent font-black uppercase tracking-[0.3em] text-xs">Proyección a Futuro</span>
-              <h2 className="text-4xl md:text-5xl font-black relative inline-block">
-                Visión
-                <span className="absolute -bottom-2 left-0 w-full h-1 bg-accent"></span>
-              </h2>
+        {/* Sección Visión: Imagen Izquierda (Pequeña y Esquinada), Texto Derecha */}
+        <section className="max-w-7xl mx-auto px-6 md:px-12">
+          <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
+            <div className="w-full lg:w-2/5 flex justify-center order-2 lg:order-1">
+              <div className="relative p-6 group">
+                {/* Bordes Esquinados Visión */}
+                <div className="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 border-accent"></div>
+                <div className="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 border-accent"></div>
+                <div className="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 border-accent"></div>
+                <div className="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4 border-accent"></div>
+                
+                <div className="relative w-72 h-72 md:w-80 md:h-80 overflow-hidden shadow-2xl rounded-sm">
+                  <Image 
+                    src={images.vision_img.url} 
+                    alt="Visión Alturia" 
+                    fill 
+                    className="object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100"
+                    data-ai-hint={images.vision_img.hint}
+                  />
+                </div>
+              </div>
             </div>
-            <p className="text-xl text-slate-300 leading-relaxed font-medium">
-              Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios. Aspiramos a expandir nuestra cobertura en todo el territorio nacional mediante una gestión tecnológica moderna, eficiente y sostenible.
-            </p>
-          </div>
-          <div className="w-full lg:w-1/2 h-[500px] lg:h-[700px] relative">
-            <Image 
-              src={images.vision_img.url} 
-              alt="Visión Alturia" 
-              fill 
-              className="object-cover"
-              data-ai-hint={images.vision_img.hint}
-            />
-            <div className="absolute inset-0 bg-slate-900/40"></div>
+
+            <div className="w-full lg:w-3/5 space-y-8 order-1 lg:order-2">
+              <div className="space-y-4">
+                <span className="text-accent font-black uppercase tracking-[0.3em] text-xs">Proyección a Futuro</span>
+                <h2 className="text-4xl md:text-5xl font-black text-slate-900 relative inline-block">
+                  Visión
+                  <span className="absolute -bottom-2 left-0 w-full h-1 bg-accent"></span>
+                </h2>
+              </div>
+              <p className="text-xl text-slate-700 leading-relaxed font-medium">
+                Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa, la calidez humana y la confianza de nuestros beneficiarios. Aspiramos a expandir nuestra cobertura en todo el territorio nacional mediante una gestión tecnológica moderna, eficiente y sostenible.
+              </p>
+            </div>
           </div>
         </section>
 
-        {/* Sección Valores */}
+        {/* Sección Valores: Tarjetas Profesionales sobre el fondo */}
         <section className="max-w-7xl mx-auto px-6 md:px-12 space-y-20">
           <div className="text-center space-y-6">
             <h2 className="text-5xl md:text-6xl font-black text-slate-900">
