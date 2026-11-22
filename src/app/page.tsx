@@ -68,6 +68,9 @@ export default function AlturiaCorporatePage() {
               <a href="#inicio" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
                 Inicio
               </a>
+              <a href="#institucion" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
+                Institución
+              </a>
               <a href="#diagnostico" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
                 Diagnóstico Tecnológico
               </a>
@@ -127,7 +130,7 @@ export default function AlturiaCorporatePage() {
             <Image
               src={inicioImg}
               alt="Turismo Social Venezuela"
-              className="h-full w-auto object-contain object-right"
+              className="h-auto w-auto object-none object-right"
               priority
               quality={100}
             />
