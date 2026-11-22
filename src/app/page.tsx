@@ -161,28 +161,40 @@ export default function AlturiaCorporatePage() {
           </div>
         </section>
 
-        <section id="institucion" className="py-24 bg-background">
+        <section id="institucion" className="py-24 bg-background border-b border-slate-200">
           <div className="max-w-7xl mx-auto px-6 md:px-12">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-              <div className="space-y-8">
-                <div className="space-y-4">
-                  <h2 className="text-primary font-black text-xs uppercase tracking-[0.3em]">Sobre Nosotros</h2>
-                  <h3 className="text-4xl font-extrabold text-slate-900 tracking-tight">Misión Institucional</h3>
-                  <div className="w-20 h-1.5 bg-primary rounded-full" />
+            <div className="flex flex-col lg:flex-row items-center gap-16">
+              {/* Branding Section */}
+              <div className="flex flex-col items-center lg:items-start shrink-0">
+                <div className="relative w-80 h-32 flex items-center">
+                  <Image 
+                    src={logotipo} 
+                    alt="Alturia Branding Logo" 
+                    width={400}
+                    height={120}
+                    className="object-contain object-left opacity-95 h-full w-auto"
+                  />
+                  <div className="absolute left-24 top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
+                    <span className="font-dancing-script text-7xl font-bold tracking-tight leading-none select-none drop-shadow-xl"
+                          style={{
+                            background: 'linear-gradient(to bottom, #F1D302 33%, #06379E 33%, #06379E 66%, #D80027 66%)',
+                            WebkitBackgroundClip: 'text',
+                            WebkitTextFillColor: 'transparent',
+                          }}>
+                      Alturia
+                    </span>
+                    <span className="text-[12px] font-black uppercase tracking-[0.2em] text-slate-900 mt-2 whitespace-nowrap">
+                      Viajar bien, Sin complicaciones
+                    </span>
+                  </div>
                 </div>
-                <p className="text-slate-700 text-lg leading-relaxed font-medium">
-                  En <strong>Alturia</strong> hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles. Organizamos planes vacacionales y experiencias turísticas cuidando cada detalle para asegurar la satisfacción total de nuestros beneficiarios.
-                </p>
               </div>
-              <div className="relative aspect-video lg:aspect-square rounded-3xl overflow-hidden shadow-2xl border border-slate-200">
-                <Image
-                  src={images.mission_corporate.url}
-                  alt="Misión Alturia"
-                  fill
-                  className="object-cover"
-                  quality={90}
-                  data-ai-hint={images.mission_corporate.hint}
-                />
+
+              {/* Description Section */}
+              <div className="flex-grow">
+                <p className="text-slate-800 text-2xl md:text-3xl font-bold leading-[1.4] tracking-tight text-center lg:text-left">
+                  La <span className="text-primary">Fundación Nacional por el Turismo Social — Alturia</span> nace con el propósito fundamental de garantizar que el derecho al descanso, la recreación y el turismo sea accesible para todos los trabajadores de organismos públicos y la comunidad estudiantil de Venezuela.
+                </p>
               </div>
             </div>
           </div>
