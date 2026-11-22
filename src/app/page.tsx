@@ -1,19 +1,19 @@
+
 'use client';
 
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { 
-  Users, 
-  Handshake, 
-  Heart, 
-  Zap, 
-  Flag, 
   ChevronDown,
   MonitorCheck,
-  BrainCircuit
+  BrainCircuit,
+  FileText,
+  FolderOpen,
+  ArrowRight
 } from 'lucide-react';
 import logotipo from '@/assets/logotipo.webp';
 import inicioImg from '@/assets/inicio.jpg';
+import placeholderData from '@/app/lib/placeholder-images.json';
 
 export default function AlturiaCorporatePage() {
   const [showHeader, setShowHeader] = useState(true);
@@ -34,14 +34,6 @@ export default function AlturiaCorporatePage() {
     window.addEventListener('scroll', controlHeader);
     return () => window.removeEventListener('scroll', controlHeader);
   }, [lastScrollY]);
-
-  const values = [
-    { icon: <Users size={28} />, name: "Accesibilidad", desc: "Turismo para trabajadores y estudiantes sin barreras." },
-    { icon: <Handshake size={28} />, name: "Compromiso Social", desc: "Priorizamos el bienestar colectivo sobre el interés particular." },
-    { icon: <Heart size={28} />, name: "Calidez Humana", desc: "Atención cercana y empática en cada experiencia de viaje." },
-    { icon: <Zap size={28} />, name: "Eficiencia Operativa", desc: "Gestión moderna y tecnológica de planes vacacionales." },
-    { icon: <Flag size={28} />, name: "Identidad Nacional", desc: "Resaltamos y protegemos las riquezas de nuestra nación." },
-  ];
 
   const DRIVE_LINK = "https://drive.google.com/drive/folders/1E5RRXgq-AxRK4xADrc7ZfjgwS5y_wEMl";
 
@@ -84,11 +76,11 @@ export default function AlturiaCorporatePage() {
               <a href="#inicio" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
                 Inicio
               </a>
-              <a href="#institucion" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
+              <a href="/institucion" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
                 Institución
               </a>
               <a href="#diagnostico" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
-                Diagnóstico Tecnológico
+                Diagnóstico
               </a>
               <div className="relative group">
                 <button className="flex items-center gap-1 text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors group">
@@ -98,36 +90,24 @@ export default function AlturiaCorporatePage() {
                 <div className="absolute top-full right-0 lg:left-0 mt-2 w-52 bg-white border border-slate-200 shadow-xl rounded-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all transform origin-top scale-95 group-hover:scale-100 py-2">
                   <a href="#tecnicas" className="flex items-center gap-3 px-4 py-3 text-[11px] font-black uppercase tracking-widest text-slate-800 hover:bg-slate-50 hover:text-primary transition-colors">
                     <MonitorCheck size={16} className="text-primary" />
-                    Habilidades Técnicas
+                    Técnicas
                   </a>
                   <a href="#blandas" className="flex items-center gap-3 px-4 py-3 text-[11px] font-black uppercase tracking-widest text-slate-800 hover:bg-slate-50 hover:text-primary transition-colors">
                     <BrainCircuit size={16} className="text-primary" />
-                    Habilidades Blandas
+                    Blandas
                   </a>
                 </div>
               </div>
-              <a href="#soporte" className="nav-link-underline text-[13px] font-black uppercase tracking-[0.2em] text-slate-900 hover:text-primary transition-colors">
-                Soporte Técnico
-              </a>
             </nav>
             <div className="flex items-center gap-4">
               <a 
                 href={DRIVE_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 bg-slate-200 hover:bg-slate-300 text-slate-900 text-[12px] font-black px-5 py-3 rounded-full transition-all uppercase tracking-widest shadow-sm"
+                className="bg-primary text-white text-[12px] font-black px-8 py-3.5 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em]"
               >
-                <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M15.42 2H8.58L2 13.4L5.42 19.4H18.58L22 13.4L15.42 2Z" fill="#0066DA" stroke="#0066DA" strokeWidth="0.5" strokeLinejoin="round"/>
-                  <path d="M12 9.5L8.58 15.4H15.42L12 9.5Z" fill="white"/>
-                  <path d="M8.58 15.4H15.42L18.58 19.4H5.42L8.58 15.4Z" fill="#00AC47"/>
-                  <path d="M12 9.5L15.42 15.4L18.58 13.4L15.42 2L12 9.5Z" fill="#FFBA00"/>
-                </svg>
-                Drive
+                Drive Proyecto
               </a>
-              <button className="bg-primary text-white text-[12px] font-black px-8 py-3.5 rounded-full shadow-lg shadow-primary/30 hover:bg-primary/90 hover:scale-105 transition-all uppercase tracking-[0.2em]">
-                Contacto
-              </button>
             </div>
           </div>
         </div>
@@ -147,14 +127,30 @@ export default function AlturiaCorporatePage() {
             <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-transparent z-10 w-[70%]" />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/50 via-transparent to-slate-950/20 z-10" />
             <div className="absolute inset-0 z-20 flex items-center px-6 md:px-12 lg:px-24">
-              <div className="max-w-4xl space-y-6">
-                <h1 className="text-5xl md:text-7xl lg:text-9xl font-black text-white leading-[0.9] tracking-tighter">
+              <div className="max-w-4xl space-y-8">
+                <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-[1.1] tracking-tighter">
                   Tu mejor opción <br />
                   para descubrir el mundo.
                 </h1>
-                <p className="text-xl md:text-2xl text-white font-medium max-w-2xl leading-relaxed opacity-95">
+                <p className="text-lg md:text-xl text-white font-medium max-w-2xl leading-relaxed opacity-95">
                   En Alturia hacemos que cada experiencia sea única, memorable y que genere recuerdos.
                 </p>
+                
+                <div className="flex flex-wrap gap-4 pt-4">
+                  <a href="#diagnostico" className="flex items-center gap-3 bg-white text-slate-900 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-primary hover:text-white transition-all group">
+                    <FileText size={18} />
+                    Diagnóstico
+                    <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
+                  </a>
+                  <a href="#habilidades" className="flex items-center gap-3 bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:bg-white hover:text-slate-900 transition-all group">
+                    <BrainCircuit size={18} />
+                    Habilidades
+                  </a>
+                  <a href={DRIVE_LINK} target="_blank" className="flex items-center gap-3 bg-accent text-white px-8 py-4 rounded-full font-black uppercase tracking-widest text-[11px] hover:brightness-110 transition-all shadow-lg shadow-accent/20">
+                    <FolderOpen size={18} />
+                    Carpeta Drive
+                  </a>
+                </div>
               </div>
             </div>
           </div>
@@ -163,7 +159,6 @@ export default function AlturiaCorporatePage() {
         <section id="institucion" className="py-24 bg-background border-b border-slate-200 overflow-hidden">
           <div className="max-w-[100rem] mx-auto px-6 md:px-12">
             <div className="flex flex-col lg:flex-row items-center justify-center gap-12 lg:gap-20">
-              {/* Branding Block */}
               <div className="shrink-0">
                 <div className="relative flex items-center w-80 h-32">
                   <Image 
@@ -186,7 +181,6 @@ export default function AlturiaCorporatePage() {
                 </div>
               </div>
 
-              {/* Text Block - Widened to force max 4 lines */}
               <div className="max-w-6xl">
                 <p className="text-slate-800 text-2xl md:text-3xl font-bold leading-[1.3] tracking-tight text-center lg:text-left">
                   La <span className="text-primary">Fundación Nacional por el Turismo Social — Alturia</span> nace con el propósito fundamental de garantizar que el derecho al descanso, la recreación y el turismo sea accesible para todos los trabajadores de organismos públicos y la comunidad estudiantil de Venezuela.
@@ -195,41 +189,85 @@ export default function AlturiaCorporatePage() {
             </div>
           </div>
         </section>
-
-        <section id="valores" className="py-24 bg-slate-200/40">
-          <div className="max-w-7xl mx-auto px-6 md:px-12">
-            <div className="text-center max-w-3xl mx-auto space-y-4 mb-20">
-              <h2 className="text-primary font-black text-xs uppercase tracking-[0.3em]">Cultura</h2>
-              <h3 className="text-4xl font-extrabold text-slate-900 tracking-tight">Valores Corporativos</h3>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8">
-              {values.map((v, i) => (
-                <div key={i} className="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:border-primary hover:-translate-y-2 transition-all duration-300 group">
-                  <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all duration-300">
-                    {v.icon}
-                  </div>
-                  <h4 className="text-lg font-black text-slate-900 mb-3">{v.name}</h4>
-                  <p className="text-slate-600 text-sm leading-relaxed">{v.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
       </main>
 
-      <footer className="bg-slate-900 text-white py-12">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-6">
-          <div className="relative w-32 h-10">
-            <Image 
-              src={logotipo} 
-              alt="Alturia Footer Logo" 
-              fill
-              className="object-contain object-left brightness-0 invert"
-            />
+      <footer className="bg-slate-900 text-white pt-20 pb-10">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+          
+          {/* Lado Izquierdo: Alturia Branding */}
+          <div className="space-y-8">
+            <div className="relative flex items-center w-72 h-20 brightness-0 invert opacity-90">
+              <Image 
+                src={logotipo} 
+                alt="Alturia Footer Logo" 
+                width={300}
+                height={100}
+                className="object-contain object-left h-full w-auto"
+              />
+              <div className="absolute left-[110px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
+                <span className="font-dancing-script text-4xl font-bold tracking-tight leading-none">
+                  Alturia
+                </span>
+                <span className="text-[10px] font-black uppercase tracking-[0.1em] whitespace-nowrap">
+                  Viajar bien, Sin complicaciones
+                </span>
+              </div>
+            </div>
+            <p className="text-slate-400 text-sm max-w-sm leading-relaxed">
+              Dedicados a democratizar el turismo en Venezuela, brindando experiencias memorables a quienes construyen el país.
+            </p>
+            <div className="pt-4 border-t border-slate-800">
+              <p className="text-[11px] text-slate-500 font-black uppercase tracking-[0.3em]">
+                © 2024 Alturia. Todos los derechos reservados.
+              </p>
+            </div>
           </div>
-          <p className="text-[10px] text-slate-500 font-black uppercase tracking-[0.3em]">
-            © 2024 Alturia. Viajar bien, sin complicaciones.
-          </p>
+
+          {/* Lado Derecho: Info Universitaria */}
+          <div className="bg-slate-800/40 p-10 rounded-3xl border border-slate-700/50 space-y-8">
+            <div className="flex items-start gap-6">
+              <div className="w-16 h-16 bg-white rounded-xl flex items-center justify-center shrink-0 p-2 overflow-hidden">
+                <Image 
+                  src={placeholderData.uneti_logo.url} 
+                  alt="UNETI Logo" 
+                  width={64}
+                  height={64}
+                  className="object-contain"
+                  data-ai-hint="university technology logo"
+                />
+              </div>
+              <div className="space-y-2">
+                <h4 className="text-lg font-black text-white leading-tight">
+                  Universidad Nacional Experimental de las Telecomunicaciones e Informática (UNETI)
+                </h4>
+                <p className="text-primary text-[11px] font-bold uppercase tracking-widest">
+                  Proyecto Sociotecnológico I • Soporte Técnico
+                </p>
+              </div>
+            </div>
+
+            <div className="space-y-6 pt-4 border-t border-slate-700/50">
+              <div>
+                <span className="text-[10px] text-slate-500 font-black uppercase tracking-widest block mb-2">Autores</span>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div className="bg-slate-900/50 p-3 rounded-lg border border-slate-700/30">
+                    <p className="text-[12px] font-bold text-slate-200">Omer Primera</p>
+                    <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. 28.456.174</p>
+                  </div>
+                  <div className="bg-slate-900/50 p-3 rounded-lg border border-slate-700/30">
+                    <p className="text-[12px] font-bold text-slate-200">Alejandro Reyes</p>
+                    <p className="text-[10px] text-slate-400 font-medium tracking-wider">C.I. 31.467.581</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="text-[11px] text-slate-400 leading-relaxed font-medium">
+                Sede Central • Venezuela <br />
+                Aragua, Carabobo y Yaracuy
+              </div>
+            </div>
+          </div>
+
         </div>
       </footer>
     </div>

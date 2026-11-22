@@ -8,12 +8,8 @@
     "url": "https://picsum.photos/seed/alturia_hero/1920/1080",
     "hint": "venezuela tepuy landscape"
   },
-  "mission_corporate": {
-    "url": "https://picsum.photos/seed/alturia_mission/800/600",
-    "hint": "corporate office venezuela"
-  },
-  "vision_corporate": {
-    "url": "https://picsum.photos/seed/alturia_vision/800/600",
-    "hint": "modern architecture city"
+  "uneti_logo": {
+    "url": "https://picsum.photos/seed/uneti/200/200",
+    "hint": "university technology logo"
   }
 }
