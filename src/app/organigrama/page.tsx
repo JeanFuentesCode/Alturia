@@ -1,19 +1,14 @@
-
 'use client';
 
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { 
-  FolderOpen,
   ChevronDown,
-  Download,
-  Maximize2,
   Menu,
   X
 } from 'lucide-react';
 
 import logotipo from '@/assets/logotipo.webp';
-import unetiLogo from '@/assets/uneti.png';
 
 export default function OrganigramaPage() {
   const [showHeader, setShowHeader] = useState(true);
@@ -44,7 +39,6 @@ export default function OrganigramaPage() {
     }
   }, [isMobileMenuOpen]);
 
-  const DRIVE_LINK = "https://drive.google.com/drive/folders/1E5RRXgq-AxRK4xADrc7ZfjgwS5y_wEMl";
   const ORGANIGRAMA_EMBED_LINK = "https://drive.google.com/file/d/1u64M1lO_pRdFZzXSltZaFWkGzfy4XWsg/preview";
 
   return (
@@ -57,7 +51,12 @@ export default function OrganigramaPage() {
         <div className="w-full px-6 md:px-12 flex items-center justify-between">
           <a href="/" className="relative flex items-center h-16 md:h-20">
             <Image src={logotipo} alt="Alturia Logo" width={300} height={100} className="object-contain h-full w-auto" />
-            <span className="font-dancing-script text-2xl md:text-4xl font-bold text-primary ml-2">Alturia</span>
+            <div className="absolute left-[65px] md:left-[110px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
+              <span className="font-dancing-script text-2xl md:text-4xl font-bold text-primary">Alturia</span>
+              <span className="text-[6px] md:text-[8px] font-semibold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap">
+                Viajar bien, Sin complicaciones
+              </span>
+            </div>
           </a>
           <div className="flex items-center gap-4">
             <nav className="hidden xl:flex items-center gap-6">
@@ -77,13 +76,13 @@ export default function OrganigramaPage() {
             <Image src={logotipo} alt="Alturia Logo" width={200} height={60} className="object-contain h-full w-auto" />
             <span className="font-dancing-script text-2xl font-bold ml-2 text-primary">Alturia</span>
           </div>
-          <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-slate-900"><X size={32} /></button>
+          <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-slate-950"><X size={32} /></button>
         </div>
         <div className="p-8 flex flex-col space-y-6 bg-white flex-grow overflow-y-auto">
-          <a href="/" className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Inicio</a>
-          <a href="/institucion" className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Identidad</a>
-          <a href="/organigrama" className="text-2xl font-black text-primary uppercase tracking-tighter">Organigrama</a>
-          <a href="/sedes" className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Nuestras Sedes</a>
+          <a href="/" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Inicio</a>
+          <a href="/institucion" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Identidad</a>
+          <a href="/organigrama" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-primary uppercase tracking-tighter">Organigrama</a>
+          <a href="/sedes" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Nuestras Sedes</a>
         </div>
       </div>
 

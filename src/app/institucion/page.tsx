@@ -1,4 +1,3 @@
-
 'use client';
 
 import React, { useState, useEffect } from 'react';
@@ -11,7 +10,6 @@ import {
 } from 'lucide-react';
 
 import logotipo from '@/assets/logotipo.webp';
-import unetiLogo from '@/assets/uneti.png';
 import misionImg from '@/assets/mision.jpg';
 import visionImg from '@/assets/vision.jpg';
 
@@ -50,13 +48,6 @@ export default function InstitucionPage() {
     }
   }, [isMobileMenuOpen]);
 
-  const DRIVE_LINK = "https://drive.google.com/drive/folders/1E5RRXgq-AxRK4xADrc7ZfjgwS5y_wEMl";
-  const VZLA_YELLOW = "#F1D302";
-  const VZLA_BLUE = "#06379E";
-  const VZLA_RED = "#D80027";
-
-  const tricolorColors = [VZLA_YELLOW, VZLA_BLUE, VZLA_RED];
-
   const valores = [
     { title: "Accesibilidad", desc: "Garantizamos el turismo para todos, eliminando barreras y democratizando el descanso.", color: "bg-[#F1D302]/10", image: imgAccesibilidad },
     { title: "Compromiso Social", desc: "Priorizamos el bienestar colectivo sobre cualquier interés, construyendo país desde el servicio.", color: "bg-[#06379E]/10", image: imgCompromisoSocial },
@@ -78,6 +69,9 @@ export default function InstitucionPage() {
               <Image src={logotipo} alt="Alturia Logo" width={300} height={100} className="object-contain h-full w-auto" />
               <div className="absolute left-[65px] md:left-[110px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
                 <span className="font-dancing-script text-2xl md:text-4xl font-bold tracking-tight text-primary">Alturia</span>
+                <span className="text-[6px] md:text-[8px] font-semibold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap">
+                  Viajar bien, Sin complicaciones
+                </span>
               </div>
             </div>
           </a>
@@ -107,14 +101,14 @@ export default function InstitucionPage() {
             <Image src={logotipo} alt="Alturia Logo" width={200} height={60} className="object-contain h-full w-auto" />
             <span className="font-dancing-script text-2xl font-bold ml-2 text-primary">Alturia</span>
           </div>
-          <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-slate-900"><X size={32} /></button>
+          <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-slate-950"><X size={32} /></button>
         </div>
         <div className="flex-grow overflow-y-auto p-8 flex flex-col space-y-8 bg-white">
           <nav className="flex flex-col space-y-6">
-            <a href="/" className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Inicio</a>
-            <a href="/institucion" className="text-2xl font-black text-primary uppercase tracking-tighter">Identidad</a>
-            <a href="/organigrama" className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Organigrama</a>
-            <a href="/sedes" className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Nuestras Sedes</a>
+            <a href="/" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Inicio</a>
+            <a href="/institucion" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-primary uppercase tracking-tighter">Identidad</a>
+            <a href="/organigrama" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Organigrama</a>
+            <a href="/sedes" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Nuestras Sedes</a>
             <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Contacto</a>
           </nav>
         </div>

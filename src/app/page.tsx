@@ -1,4 +1,3 @@
-
 'use client';
 
 import React, { useState, useEffect } from 'react';
@@ -36,7 +35,6 @@ export default function AlturiaCorporatePage() {
     return () => window.removeEventListener('scroll', controlHeader);
   }, [lastScrollY]);
 
-  // Bloquear scroll cuando el menú está abierto
   useEffect(() => {
     if (isMobileMenuOpen) {
       document.body.style.overflow = 'hidden';
@@ -74,7 +72,7 @@ export default function AlturiaCorporatePage() {
                       }}>
                   Alturia
                 </span>
-                <span className="text-[7px] md:text-[10px] font-black uppercase tracking-[0.1em] text-slate-900 whitespace-nowrap">
+                <span className="text-[6px] md:text-[8px] font-semibold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap">
                   Viajar bien, Sin complicaciones
                 </span>
               </div>
@@ -95,9 +93,6 @@ export default function AlturiaCorporatePage() {
                   <a href="/sedes" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary">Nuestras Sedes</a>
                 </div>
               </div>
-              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary">Diagnóstico Tecnológico</a>
-              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary">Habilidades</a>
-              <a href="#" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary">Soporte Técnico</a>
               <a href="#contacto" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">Contacto</a>
             </nav>
 
@@ -117,14 +112,14 @@ export default function AlturiaCorporatePage() {
         </div>
       </header>
 
-      {/* Menu Móvil Rediseñado (Pantalla Completa) */}
+      {/* Menú Móvil Overlay */}
       <div className={`fixed inset-0 bg-white z-[9999] flex flex-col transition-transform duration-500 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
         <div className="flex items-center justify-between p-6 border-b border-slate-100 h-24">
           <div className="relative flex items-center h-16">
             <Image src={logotipo} alt="Alturia Logo" width={200} height={60} className="object-contain h-full w-auto" />
             <span className="font-dancing-script text-2xl font-bold ml-2 text-primary">Alturia</span>
           </div>
-          <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-slate-900" aria-label="Close menu">
+          <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-slate-950" aria-label="Close menu">
             <X size={32} />
           </button>
         </div>
@@ -132,7 +127,6 @@ export default function AlturiaCorporatePage() {
         <div className="flex-grow overflow-y-auto p-8 flex flex-col space-y-8 bg-white">
           <nav className="flex flex-col space-y-6">
             <a href="/" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter border-b-4 border-slate-50 pb-2">Inicio</a>
-            
             <div className="space-y-4">
               <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]">Nosotros</p>
               <div className="flex flex-col space-y-4 pl-4 border-l-2 border-primary/20">
@@ -141,13 +135,8 @@ export default function AlturiaCorporatePage() {
                 <a href="/sedes" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-bold text-slate-800">Nuestras Sedes</a>
               </div>
             </div>
-
-            <a href="#" className="text-lg font-black text-slate-950 uppercase tracking-tighter">Diagnóstico</a>
-            <a href="#" className="text-lg font-black text-slate-950 uppercase tracking-tighter">Habilidades</a>
-            <a href="#" className="text-lg font-black text-slate-950 uppercase tracking-tighter">Soporte</a>
             <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-lg font-black text-slate-950 uppercase tracking-tighter">Contacto</a>
           </nav>
-
           <div className="pt-8">
             <a href={DRIVE_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-3 bg-primary text-white w-full py-5 rounded-2xl font-black uppercase tracking-widest text-xs shadow-xl shadow-primary/20">
               <FolderOpen size={20} /> Abrir Google Drive
@@ -254,7 +243,7 @@ export default function AlturiaCorporatePage() {
                 <span className="font-dancing-script text-3xl md:text-4xl font-bold tracking-tight leading-none">
                   Alturia
                 </span>
-                <span className="text-[8px] md:text-[10px] font-black uppercase tracking-[0.1em] whitespace-nowrap">
+                <span className="text-[7px] md:text-[9px] font-semibold uppercase tracking-[0.2em] text-slate-400 whitespace-nowrap">
                   Viajar bien, Sin complicaciones
                 </span>
               </div>
