@@ -3,7 +3,6 @@
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { 
-  FolderOpen,
   ChevronDown,
   Menu,
   X
@@ -68,8 +67,8 @@ export default function InstitucionPage() {
             <div className="relative w-48 md:w-80 h-full flex items-center">
               <Image src={logotipo} alt="Alturia Logo" width={300} height={100} className="object-contain h-full w-auto" />
               <div className="absolute left-[65px] md:left-[110px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
-                <span className="font-dancing-script text-2xl md:text-4xl font-bold tracking-tight text-primary">Alturia</span>
-                <span className="text-[6px] md:text-[8px] font-semibold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap">
+                <span className="font-dancing-script text-2xl md:text-4xl font-bold text-primary">Alturia</span>
+                <span className="text-[5px] md:text-[7px] font-semibold uppercase tracking-[0.25em] text-slate-500 whitespace-nowrap">
                   Viajar bien, Sin complicaciones
                 </span>
               </div>
@@ -77,7 +76,7 @@ export default function InstitucionPage() {
           </a>
           
           <div className="flex items-center gap-4">
-            <nav className="hidden xl:flex items-center gap-6">
+            <nav className="hidden xl:flex items-center gap-8">
               <a href="/" className="text-[11px] font-black uppercase tracking-widest text-slate-900">Inicio</a>
               <div className="relative group py-4">
                 <button className="text-[11px] font-black uppercase tracking-widest text-primary flex items-center gap-1">Nosotros <ChevronDown size={12} /></button>
@@ -94,9 +93,9 @@ export default function InstitucionPage() {
         </div>
       </header>
 
-      {/* Menú Móvil Overlay */}
+      {/* Menú Móvil Overlay - Fondo Sólido */}
       <div className={`fixed inset-0 bg-white z-[9999] flex flex-col transition-transform duration-500 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
-        <div className="flex items-center justify-between p-6 border-b border-slate-100 h-24">
+        <div className="flex items-center justify-between p-6 border-b border-slate-100 h-24 bg-white">
           <div className="relative flex items-center h-16">
             <Image src={logotipo} alt="Alturia Logo" width={200} height={60} className="object-contain h-full w-auto" />
             <span className="font-dancing-script text-2xl font-bold ml-2 text-primary">Alturia</span>
@@ -104,28 +103,33 @@ export default function InstitucionPage() {
           <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-slate-950"><X size={32} /></button>
         </div>
         <div className="flex-grow overflow-y-auto p-8 flex flex-col space-y-8 bg-white">
-          <nav className="flex flex-col space-y-6">
-            <a href="/" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Inicio</a>
-            <a href="/institucion" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-primary uppercase tracking-tighter">Identidad</a>
-            <a href="/organigrama" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Organigrama</a>
-            <a href="/sedes" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Nuestras Sedes</a>
-            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-2xl font-black text-slate-950 uppercase tracking-tighter">Contacto</a>
+          <nav className="flex flex-col space-y-8">
+            <a href="/" onClick={() => setIsMobileMenuOpen(false)} className="text-3xl font-black text-slate-950 uppercase tracking-tighter border-b-4 border-primary pb-2 w-fit">Inicio</a>
+            <div className="space-y-6">
+              <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]">Nosotros</p>
+              <div className="flex flex-col space-y-6 pl-4 border-l-4 border-primary/20">
+                <a href="/institucion" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-primary">Identidad</a>
+                <a href="/organigrama" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-slate-800">Organigrama</a>
+                <a href="/sedes" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-slate-800">Nuestras Sedes</a>
+              </div>
+            </div>
+            <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-3xl font-black text-slate-950 uppercase tracking-tighter">Contacto</a>
           </nav>
         </div>
       </div>
 
-      <main className="pt-32 pb-16 md:pb-24 space-y-24 md:space-y-40">
-        <section className="max-w-7xl mx-auto px-6 md:px-12 text-center space-y-6">
+      <main className="pt-32 pb-24 space-y-24 md:space-y-40">
+        <section className="max-w-7xl mx-auto px-6 text-center space-y-6">
           <h1 className="text-4xl md:text-8xl font-black tracking-tighter text-slate-950">Nuestra <span className="text-primary">Identidad</span></h1>
           <div className="w-24 h-1.5 bg-accent mx-auto rounded-full"></div>
           <p className="text-lg md:text-2xl text-slate-600 max-w-4xl mx-auto font-medium">Descubre los pilares que sustentan nuestra labor en Alturia.</p>
         </section>
 
-        <section className="max-w-7xl mx-auto px-6 md:px-12">
+        <section className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-24 text-center lg:text-left">
             <div className="w-full lg:w-3/5 space-y-6">
               <h2 className="text-4xl md:text-6xl font-black text-slate-900">Misión</h2>
-              <p className="text-base md:text-xl text-slate-700 leading-relaxed font-medium">
+              <p className="text-lg md:text-xl text-slate-700 leading-relaxed font-medium">
                 En <span className="font-black text-primary">Alturia</span> hacemos que el descanso y la recreación sean fáciles, cómodos y accesibles para los trabajadores del sector público y la comunidad estudiantil.
               </p>
             </div>
@@ -137,11 +141,11 @@ export default function InstitucionPage() {
           </div>
         </section>
 
-        <section className="max-w-7xl mx-auto px-6 md:px-12">
-          <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-24 text-center lg:text-left lg:flex-row-reverse">
+        <section className="max-w-7xl mx-auto px-6">
+          <div className="flex flex-col lg:flex-row-reverse items-center gap-12 lg:gap-24 text-center lg:text-left">
             <div className="w-full lg:w-3/5 space-y-6">
               <h2 className="text-4xl md:text-6xl font-black text-slate-900">Visión</h2>
-              <p className="text-base md:text-xl text-slate-700 leading-relaxed font-medium">
+              <p className="text-lg md:text-xl text-slate-700 leading-relaxed font-medium">
                 Consolidarnos como la institución de referencia en turismo social en Venezuela, reconocidos por la excelencia operativa y la calidez humana.
               </p>
             </div>
@@ -153,7 +157,7 @@ export default function InstitucionPage() {
           </div>
         </section>
 
-        <section className="max-w-7xl mx-auto px-6 md:px-12 space-y-12">
+        <section className="max-w-7xl mx-auto px-6 space-y-12">
           <div className="text-center space-y-4">
             <h2 className="text-4xl md:text-7xl font-black text-slate-900">Valores <span className="text-primary">Corporativos</span></h2>
             <p className="text-slate-500 uppercase tracking-[0.4em] text-xs font-black">Nuestra esencia en cada acción</p>
