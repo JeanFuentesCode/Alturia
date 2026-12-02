@@ -5,7 +5,8 @@ import Image from 'next/image';
 import { 
   Menu,
   X,
-  ChevronDown
+  ChevronDown,
+  ShieldCheck
 } from 'lucide-react';
 
 import logotipo from '@/assets/logotipo.webp';
@@ -46,6 +47,7 @@ export default function SedesPage() {
   }, [isMobileMenuOpen]);
 
   const tricolorColors = ["#F1D302", "#06379E", "#D80027"];
+  const DRIVE_LINK = "https://drive.google.com/drive/folders/1E5RRXgq-AxRK4xADrc7ZfjgwS5y_wEMl";
 
   const sedes = [
     { id: "caracas", name: "Distrito Capital", type: "Sede Principal", desc: "Ubicada en el corazón de la capital, nuestra sede principal coordina las operaciones nacionales y lidera los proyectos de innovación tecnológica.", image: imgCaracas },
@@ -61,14 +63,18 @@ export default function SedesPage() {
           showHeader ? 'translate-y-0' : '-translate-y-full'
         }`}
       >
-        <div className="w-full px-6 flex items-center justify-between">
+        <div className="w-full px-4 md:px-12 flex items-center justify-between">
           <a href="/" className="relative flex items-center h-16 md:h-20">
-            <Image src={logotipo} alt="Alturia Logo" width={240} height={80} className="object-contain h-full w-auto" />
-            <div className="absolute left-[50px] md:left-[80px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
-              <span className="font-dancing-script text-xl md:text-3xl font-bold text-primary">Alturia</span>
-              <span className="text-[5px] md:text-[7px] font-semibold uppercase tracking-[0.25em] text-slate-500 whitespace-nowrap">
-                Viajar bien, Sin complicaciones
-              </span>
+            <div className="relative w-48 md:w-80 h-full flex items-center">
+              <Image src={logotipo} alt="Alturia Logo" width={240} height={80} className="object-contain h-full w-auto" />
+              <div className="absolute left-[50px] md:left-[80px] top-1/2 -translate-y-1/2 flex flex-col pointer-events-none items-start">
+                <span className="font-dancing-script text-xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-[#F1D302] via-[#06379E] to-[#D80027] bg-clip-text text-transparent drop-shadow-sm">
+                  Alturia
+                </span>
+                <span className="text-[7px] md:text-[9px] font-bold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap mt-1">
+                  Viajar bien, Sin complicaciones
+                </span>
+              </div>
             </div>
           </a>
           <div className="flex items-center gap-4">
@@ -85,6 +91,9 @@ export default function SedesPage() {
                   <a href="/sedes" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-primary hover:bg-slate-50 transition-colors">Nuestras Sedes</a>
                 </div>
               </div>
+              <a href={DRIVE_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[11px] font-black uppercase tracking-[0.15em] text-primary hover:text-primary/80 transition-colors">
+                <ShieldCheck size={14} /> Soporte Técnico
+              </a>
               <a href="#contacto" className="text-[11px] font-black uppercase tracking-widest text-slate-900">Contacto</a>
             </nav>
             <button onClick={() => setIsMobileMenuOpen(true)} className="xl:hidden p-2 text-slate-900"><Menu size={28} /></button>
@@ -92,12 +101,12 @@ export default function SedesPage() {
         </div>
       </header>
 
-      {/* Menú Móvil - Fondo Sólido */}
+      {/* Menú Móvil Overlay */}
       <div className={`fixed inset-0 bg-white z-[9999] flex flex-col transition-transform duration-500 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
         <div className="flex items-center justify-between p-6 border-b h-24 bg-white">
           <div className="flex items-center h-16">
             <Image src={logotipo} alt="Alturia Logo" width={180} height={50} className="object-contain h-full w-auto" />
-            <span className="font-dancing-script text-xl font-bold ml-2 text-primary">Alturia</span>
+            <span className="font-dancing-script text-xl font-bold ml-2 bg-gradient-to-r from-[#F1D302] via-[#06379E] to-[#D80027] bg-clip-text text-transparent">Alturia</span>
           </div>
           <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-slate-950"><X size={32} /></button>
         </div>
@@ -112,6 +121,9 @@ export default function SedesPage() {
                 <a href="/sedes" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-primary">Nuestras Sedes</a>
               </div>
             </div>
+            <a href={DRIVE_LINK} target="_blank" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-primary uppercase tracking-tight flex items-center gap-2">
+              <ShieldCheck size={20} /> Soporte Técnico
+            </a>
             <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-3xl font-black text-slate-950 uppercase tracking-tighter">Contacto</a>
           </nav>
         </div>
