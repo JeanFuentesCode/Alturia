@@ -71,7 +71,7 @@ export default function SedesPage() {
                 <span className="font-dancing-script text-xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-[#F1D302] via-[#06379E] to-[#D80027] bg-clip-text text-transparent drop-shadow-sm">
                   Alturia
                 </span>
-                <span className="text-[7px] md:text-[9px] font-bold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap mt-1">
+                <span className="text-[9px] md:text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap mt-1">
                   Viajar bien, Sin complicaciones
                 </span>
               </div>
@@ -80,6 +80,7 @@ export default function SedesPage() {
           <div className="flex items-center gap-4">
             <nav className="hidden xl:flex items-center gap-8">
               <a href="/" className="text-[11px] font-black uppercase tracking-widest text-slate-900">Inicio</a>
+              
               <div className="relative group py-4">
                 <button className="flex items-center gap-1 text-[11px] font-black uppercase tracking-[0.15em] text-primary transition-colors">
                   Nosotros
@@ -91,6 +92,18 @@ export default function SedesPage() {
                   <a href="/sedes" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-primary hover:bg-slate-50 transition-colors">Nuestras Sedes</a>
                 </div>
               </div>
+
+              <div className="relative group py-4">
+                <button className="flex items-center gap-1 text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">
+                  Habilidades
+                  <ChevronDown size={12} className="group-hover:rotate-180 transition-transform duration-300" />
+                </button>
+                <div className="absolute left-0 top-full hidden group-hover:block w-48 bg-white border border-slate-200 shadow-xl rounded-2xl overflow-hidden py-2 animate-in fade-in slide-in-from-top-2">
+                  <a href="#tecnicas" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">Habilidades Técnicas</a>
+                  <a href="#blandas" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary transition-colors">Habilidades Blandas</a>
+                </div>
+              </div>
+
               <a href={DRIVE_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[11px] font-black uppercase tracking-[0.15em] text-primary hover:text-primary/80 transition-colors">
                 <ShieldCheck size={14} /> Soporte Técnico
               </a>
@@ -103,15 +116,15 @@ export default function SedesPage() {
 
       {/* Menú Móvil Overlay */}
       <div className={`fixed inset-0 bg-white z-[9999] flex flex-col transition-transform duration-500 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
-        <div className="flex items-center justify-between p-6 border-b h-24 bg-white">
+        <div className="flex items-center justify-between p-6 border-b h-24 bg-white shrink-0">
           <div className="flex items-center h-16">
             <Image src={logotipo} alt="Alturia Logo" width={180} height={50} className="object-contain h-full w-auto" />
             <span className="font-dancing-script text-xl font-bold ml-2 bg-gradient-to-r from-[#F1D302] via-[#06379E] to-[#D80027] bg-clip-text text-transparent">Alturia</span>
           </div>
           <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-slate-950"><X size={32} /></button>
         </div>
-        <div className="p-8 flex flex-col space-y-8 flex-grow bg-white overflow-y-auto">
-          <nav className="flex flex-col space-y-8">
+        <div className="p-8 flex flex-col space-y-10 flex-grow bg-white overflow-y-auto">
+          <nav className="flex flex-col space-y-10">
             <a href="/" onClick={() => setIsMobileMenuOpen(false)} className="text-3xl font-black text-slate-950 uppercase tracking-tighter border-b-4 border-primary pb-2 w-fit">Inicio</a>
             <div className="space-y-6">
               <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]">Nosotros</p>
@@ -119,6 +132,13 @@ export default function SedesPage() {
                 <a href="/institucion" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-slate-800">Identidad</a>
                 <a href="/organigrama" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-slate-800">Organigrama</a>
                 <a href="/sedes" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-primary">Nuestras Sedes</a>
+              </div>
+            </div>
+            <div className="space-y-6">
+              <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]">Habilidades</p>
+              <div className="flex flex-col space-y-6 pl-4 border-l-4 border-[#F1D302]/20">
+                <a href="#tecnicas" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-slate-800 uppercase tracking-tight">Habilidades Técnicas</a>
+                <a href="#blandas" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-slate-800 uppercase tracking-tight">Habilidades Blandas</a>
               </div>
             </div>
             <a href={DRIVE_LINK} target="_blank" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-primary uppercase tracking-tight flex items-center gap-2">
@@ -143,18 +163,20 @@ export default function SedesPage() {
           {sedes.map((sede, idx) => (
             <div key={sede.id} className={`flex flex-col ${idx % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} items-center gap-10`}>
               <div className="w-full lg:w-3/5 space-y-6 text-center lg:text-left">
-                <h2 className="text-4xl md:text-6xl font-black text-slate-900 relative inline-block">
-                  {sede.name}
-                  <span className="absolute -bottom-2 left-0 w-full h-1" style={{ backgroundColor: tricolorColors[idx % 3] }}></span>
-                </h2>
-                <p className="text-lg md:text-xl text-slate-700 leading-relaxed font-medium">
+                <div className="flex flex-col items-center lg:items-start">
+                  <h2 className="text-4xl md:text-6xl font-black text-slate-900 relative inline-block mx-auto lg:mx-0">
+                    {sede.name}
+                    <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 w-full h-1" style={{ backgroundColor: tricolorColors[idx % 3] }}></span>
+                  </h2>
+                </div>
+                <p className="text-base md:text-xl text-slate-700 leading-relaxed font-medium">
                   {sede.desc}
                 </p>
               </div>
               <div className="w-full lg:w-2/5 flex justify-center">
-                <div className="relative aspect-[4/3] w-full max-w-md overflow-hidden rounded-[2.5rem] shadow-2xl group">
+                <div className="relative aspect-[4/3] w-full max-w-md overflow-hidden rounded-[2.5rem] shadow-2xl group border-8 border-white">
                   <Image src={sede.image} alt={sede.name} fill className="object-cover transition-transform duration-700 group-hover:scale-110" />
-                  <div className="absolute inset-0 border-[12px] border-white/10 pointer-events-none rounded-[2.5rem]"></div>
+                  <div className="absolute inset-0 border-4 pointer-events-none rounded-[2rem]" style={{ borderColor: tricolorColors[idx % 3] + '40' }}></div>
                 </div>
               </div>
             </div>

@@ -73,7 +73,7 @@ export default function InstitucionPage() {
                 <span className="font-dancing-script text-2xl md:text-5xl font-bold tracking-tight leading-none bg-gradient-to-r from-[#F1D302] via-[#06379E] to-[#D80027] bg-clip-text text-transparent drop-shadow-sm">
                   Alturia
                 </span>
-                <span className="text-[7px] md:text-[9px] font-bold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap mt-1">
+                <span className="text-[9px] md:text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap mt-1">
                   Viajar bien, Sin complicaciones
                 </span>
               </div>
@@ -83,6 +83,7 @@ export default function InstitucionPage() {
           <div className="flex items-center gap-4">
             <nav className="hidden xl:flex items-center gap-8">
               <a href="/" className="text-[11px] font-black uppercase tracking-widest text-slate-900">Inicio</a>
+              
               <div className="relative group py-4">
                 <button className="text-[11px] font-black uppercase tracking-widest text-primary flex items-center gap-1">Nosotros <ChevronDown size={12} /></button>
                 <div className="absolute left-0 top-full hidden group-hover:block w-48 bg-white border border-slate-200 shadow-xl rounded-xl py-2">
@@ -91,6 +92,15 @@ export default function InstitucionPage() {
                   <a href="/sedes" className="block px-6 py-3 text-[10px] font-bold text-slate-700">Nuestras Sedes</a>
                 </div>
               </div>
+
+              <div className="relative group py-4">
+                <button className="text-[11px] font-black uppercase tracking-widest text-slate-900 flex items-center gap-1">Habilidades <ChevronDown size={12} /></button>
+                <div className="absolute left-0 top-full hidden group-hover:block w-48 bg-white border border-slate-200 shadow-xl rounded-xl py-2">
+                  <a href="#tecnicas" className="block px-6 py-3 text-[10px] font-bold text-slate-700 hover:text-primary">Habilidades Técnicas</a>
+                  <a href="#blandas" className="block px-6 py-3 text-[10px] font-bold text-slate-700 hover:text-primary">Habilidades Blandas</a>
+                </div>
+              </div>
+
               <a href={DRIVE_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[11px] font-black uppercase tracking-[0.15em] text-primary hover:text-primary/80 transition-colors">
                 <ShieldCheck size={14} /> Soporte Técnico
               </a>
@@ -103,15 +113,15 @@ export default function InstitucionPage() {
 
       {/* Menú Móvil Overlay */}
       <div className={`fixed inset-0 bg-white z-[9999] flex flex-col transition-transform duration-500 ease-in-out ${isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
-        <div className="flex items-center justify-between p-6 border-b border-slate-100 h-24 bg-white">
+        <div className="flex items-center justify-between p-6 border-b border-slate-100 h-24 bg-white shrink-0">
           <div className="relative flex items-center h-16">
             <Image src={logotipo} alt="Alturia Logo" width={200} height={60} className="object-contain h-full w-auto" />
             <span className="font-dancing-script text-2xl font-bold ml-2 bg-gradient-to-r from-[#F1D302] via-[#06379E] to-[#D80027] bg-clip-text text-transparent">Alturia</span>
           </div>
           <button onClick={() => setIsMobileMenuOpen(false)} className="p-2 text-slate-950"><X size={32} /></button>
         </div>
-        <div className="flex-grow overflow-y-auto p-8 flex flex-col space-y-8 bg-white">
-          <nav className="flex flex-col space-y-8">
+        <div className="flex-grow overflow-y-auto p-8 flex flex-col space-y-10 bg-white">
+          <nav className="flex flex-col space-y-10">
             <a href="/" onClick={() => setIsMobileMenuOpen(false)} className="text-3xl font-black text-slate-950 uppercase tracking-tighter border-b-4 border-primary pb-2 w-fit">Inicio</a>
             <div className="space-y-6">
               <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]">Nosotros</p>
@@ -119,6 +129,13 @@ export default function InstitucionPage() {
                 <a href="/institucion" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-primary">Identidad</a>
                 <a href="/organigrama" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-slate-800">Organigrama</a>
                 <a href="/sedes" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-slate-800">Nuestras Sedes</a>
+              </div>
+            </div>
+            <div className="space-y-6">
+              <p className="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em]">Habilidades</p>
+              <div className="flex flex-col space-y-6 pl-4 border-l-4 border-[#F1D302]/20">
+                <a href="#tecnicas" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-slate-800 uppercase tracking-tight">Habilidades Técnicas</a>
+                <a href="#blandas" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-slate-800 uppercase tracking-tight">Habilidades Blandas</a>
               </div>
             </div>
             <a href={DRIVE_LINK} target="_blank" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-primary uppercase tracking-tight flex items-center gap-2">
