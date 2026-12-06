@@ -7,7 +7,8 @@ import {
   Menu,
   X,
   ShieldCheck,
-  Maximize2
+  Maximize2,
+  Package
 } from 'lucide-react';
 
 import logotipo from '@/assets/logotipo.webp';
@@ -59,7 +60,7 @@ export default function OrganigramaPage() {
                 <span className="font-dancing-script text-2xl md:text-5xl font-bold tracking-tight leading-none bg-gradient-to-r from-[#F1D302] via-[#06379E] to-[#D80027] bg-clip-text text-transparent drop-shadow-sm">
                   Alturia
                 </span>
-                <span className="text-[9px] md:text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap mt-1">
+                <span className="text-[9px] md:text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap mt-1">
                   Viajar bien, Sin complicaciones
                 </span>
               </div>
@@ -85,6 +86,8 @@ export default function OrganigramaPage() {
                   <a href="#blandas" className="block px-6 py-3 text-[10px] font-bold text-slate-700 hover:text-primary">Habilidades Blandas</a>
                 </div>
               </div>
+
+              <a href="/inventario" className="text-[11px] font-black uppercase tracking-widest text-slate-900">Inventario</a>
 
               <a href={DRIVE_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[11px] font-black uppercase tracking-[0.15em] text-primary hover:text-primary/80 transition-colors">
                 <ShieldCheck size={14} /> Soporte Técnico
@@ -123,6 +126,9 @@ export default function OrganigramaPage() {
                 <a href="#blandas" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-slate-800 uppercase tracking-tight">Habilidades Blandas</a>
               </div>
             </div>
+
+            <a href="/inventario" onClick={() => setIsMobileMenuOpen(false)} className="text-3xl font-black text-slate-950 uppercase tracking-tighter">Inventario</a>
+
             <a href={DRIVE_LINK} target="_blank" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-primary uppercase tracking-tight flex items-center gap-2">
               <ShieldCheck size={20} /> Soporte Técnico
             </a>

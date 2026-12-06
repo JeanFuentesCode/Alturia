@@ -8,7 +8,7 @@ import {
   Menu,
   X,
   ShieldCheck,
-  BrainCircuit
+  Package
 } from 'lucide-react';
 import logotipo from '@/assets/logotipo.webp';
 import unetiLogo from '@/assets/uneti.png';
@@ -67,7 +67,7 @@ export default function AlturiaCorporatePage() {
                 <span className="font-dancing-script text-2xl md:text-5xl font-bold tracking-tight leading-none bg-gradient-to-r from-[#F1D302] via-[#06379E] to-[#D80027] bg-clip-text text-transparent drop-shadow-sm">
                   Alturia
                 </span>
-                <span className="text-[9px] md:text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap mt-1">
+                <span className="text-[9px] md:text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-500 whitespace-nowrap mt-1">
                   Viajar bien, Sin complicaciones
                 </span>
               </div>
@@ -100,6 +100,8 @@ export default function AlturiaCorporatePage() {
                   <a href="#blandas" className="block px-6 py-3 text-[10px] font-bold uppercase tracking-widest text-slate-700 hover:bg-slate-50 hover:text-primary">Habilidades Blandas</a>
                 </div>
               </div>
+
+              <a href="/inventario" className="nav-link-underline text-[11px] font-black uppercase tracking-[0.15em] text-slate-900 hover:text-primary transition-colors">Inventario</a>
 
               <a href={DRIVE_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-[11px] font-black uppercase tracking-[0.15em] text-primary hover:text-primary/80 transition-colors">
                 <ShieldCheck size={14} /> Soporte Técnico
@@ -155,16 +157,13 @@ export default function AlturiaCorporatePage() {
               </div>
             </div>
 
+            <a href="/inventario" onClick={() => setIsMobileMenuOpen(false)} className="text-3xl font-black text-slate-950 uppercase tracking-tighter">Inventario</a>
+
             <a href={DRIVE_LINK} target="_blank" onClick={() => setIsMobileMenuOpen(false)} className="text-xl font-bold text-primary uppercase tracking-tight flex items-center gap-2">
               <ShieldCheck size={20} /> Soporte Técnico
             </a>
             <a href="#contacto" onClick={() => setIsMobileMenuOpen(false)} className="text-3xl font-black text-slate-950 uppercase tracking-tighter">Contacto</a>
           </nav>
-          <div className="pt-8">
-            <a href={DRIVE_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-3 bg-primary text-white w-full py-5 rounded-2xl font-black uppercase tracking-widest text-sm shadow-xl shadow-primary/20">
-              <FolderOpen size={20} /> Abrir Google Drive
-            </a>
-          </div>
         </div>
       </div>
 
